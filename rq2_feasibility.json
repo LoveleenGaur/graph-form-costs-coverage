@@ -1,0 +1,265 @@
+{
+  "generated_utc": "2026-08-31T11:05:16.985917+00:00",
+  "criteria": {
+    "min_brand_both_sides_rate": 0.3,
+    "min_vocab_offer_rate": 0.2
+  },
+  "sources": {
+    "wdc2022_pairwise_sample": {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/sample_pairwise.json",
+      "status": 200,
+      "bytes": 55960,
+      "format": "jsonl",
+      "n_records": 50,
+      "field_fill": {
+        "id_left": 1.0,
+        "brand_left": 1.0,
+        "title_left": 1.0,
+        "description_left": 1.0,
+        "price_left": 1.0,
+        "priceCurrency_left": 1.0,
+        "cluster_id_left": 1.0,
+        "id_right": 1.0,
+        "brand_right": 1.0,
+        "title_right": 1.0,
+        "description_right": 1.0,
+        "price_right": 1.0,
+        "priceCurrency_right": 1.0,
+        "cluster_id_right": 1.0,
+        "pair_id": 1.0,
+        "label": 1.0,
+        "is_hard_negative": 1.0
+      },
+      "example": "{\"id_left\": 75937316, \"brand_left\": null, \"title_left\": \"Cruzer Force USB flash drive 16 GB USB Type-A 2.0 Chrome\", \"description_left\": \"Product colour: ChromeForm factor: CapHousing material: MetalSecurity algorithms: 128-bit AESFingerprint reader: NPassword protection: YPIN-secured access: NOperating temperature (T-T): 0 - 45 °CStorage temperature (T-T): -10 - 70 °CWidth: 34.4 mmDepth: 12 mmHeig"
+    },
+    "wdc2022_corpus_sample": {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/sample_corpus.json",
+      "status": 200,
+      "bytes": 36333,
+      "format": "jsonl",
+      "n_records": 50,
+      "field_fill": {
+        "id": 1.0,
+        "brand": 1.0,
+        "title": 1.0,
+        "description": 1.0,
+        "price": 1.0,
+        "priceCurrency": 1.0,
+        "cluster_id": 1.0,
+        "url": 1.0
+      },
+      "example": "{\"id\": 3, \"brand\": null, \"title\": \"Hand Control Wall Cutter Machine, 12 inch, 6150W\", \"description\": \"Competitive price hand control cutter machine with 6150W, 220V, 50Hz powerful motor, cutting depth up to 12 inch (300mm), 400 r/min no-load speed, 31 inch (800mm) thickened diamond saw blade, reinforced track, labor-saving handle for easy operation.\", \"price\": \"1728.46\", \"priceCurrency\": \"USD\", \"c"
+    },
+    "wdc2020_shoes_sample": {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/v2/samples/shoes_train_xlarge_sample.json",
+      "status": 200,
+      "bytes": 35485,
+      "format": "jsonl",
+      "n_records": 25,
+      "field_fill": {
+        "brand_left": 1.0,
+        "brand_right": 1.0,
+        "category_left": 1.0,
+        "category_right": 1.0,
+        "cluster_id_left": 1.0,
+        "cluster_id_right": 1.0,
+        "description_left": 1.0,
+        "description_right": 1.0,
+        "id_left": 1.0,
+        "id_right": 1.0,
+        "identifiers_left": 1.0,
+        "identifiers_right": 1.0,
+        "keyValuePairs_left": 1.0,
+        "keyValuePairs_right": 1.0,
+        "label": 1.0,
+        "pair_id": 1.0,
+        "price_left": 1.0,
+        "price_right": 1.0,
+        "specTableContent_left": 1.0,
+        "specTableContent_right": 1.0,
+        "title_left": 1.0,
+        "title_right": 1.0
+      },
+      "example": "{\"brand_left\": null, \"brand_right\": null, \"category_left\": \"Shoes\", \"category_right\": \"Shoes\", \"cluster_id_left\": 14154190, \"cluster_id_right\": 3222506, \"description_left\": null, \"description_right\": null, \"id_left\": 10544711, \"id_right\": 13574324, \"identifiers_left\": [{\"/mpn\": \"[537384111]\"}], \"identifiers_right\": [{\"/mpn\": \"[819477010]\"}], \"keyValuePairs_left\": null, \"keyValuePairs_right\": null,"
+    },
+    "wdc2020_computers_sample": {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/v2/samples/computers_train_xlarge_sample.json",
+      "status": 200,
+      "bytes": 41407,
+      "format": "jsonl",
+      "n_records": 25,
+      "field_fill": {
+        "brand_left": 1.0,
+        "brand_right": 1.0,
+        "category_left": 1.0,
+        "category_right": 1.0,
+        "cluster_id_left": 1.0,
+        "cluster_id_right": 1.0,
+        "description_left": 1.0,
+        "description_right": 1.0,
+        "id_left": 1.0,
+        "id_right": 1.0,
+        "identifiers_left": 1.0,
+        "identifiers_right": 1.0,
+        "keyValuePairs_left": 1.0,
+        "keyValuePairs_right": 1.0,
+        "label": 1.0,
+        "pair_id": 1.0,
+        "price_left": 1.0,
+        "price_right": 1.0,
+        "specTableContent_left": 1.0,
+        "specTableContent_right": 1.0,
+        "title_left": 1.0,
+        "title_right": 1.0
+      },
+      "example": "{\"brand_left\": \"hp enterprise\", \"brand_right\": \"hp enterprise\", \"category_left\": \"Computers_and_Accessories\", \"category_right\": \"Computers_and_Accessories\", \"cluster_id_left\": 728210, \"cluster_id_right\": 288216, \"description_left\": \"description 5 x storageworks 450gb 10k fibre channel40 pin 2gb s hotswap fcal hard drive part number s option part ap729a option part ap729b spare part 518736 001 asse"
+    }
+  },
+  "vocabulary": {
+    "normalised_colours": 17,
+    "normalised_materials": 50,
+    "brands": 46,
+    "product_types": 151,
+    "colour_examples": [
+      "beige",
+      "black",
+      "blue",
+      "brown",
+      "gold",
+      "gray",
+      "green",
+      "ivory",
+      "light brown",
+      "multi",
+      "pink",
+      "purple",
+      "silver",
+      "white",
+      "yellow"
+    ],
+    "material_examples": [
+      "acrylic",
+      "alloy steel",
+      "aluminum",
+      "brass",
+      "canvas",
+      "cast iron",
+      "ceramic",
+      "clay",
+      "cotton",
+      "engineered wood",
+      "fabric",
+      "faux leather",
+      "feathers",
+      "foam",
+      "glass"
+    ]
+  },
+  "measurements": {
+    "wdc2022_pairwise_sample": {
+      "brand_field_fill": {
+        "brand_right": 0.4,
+        "brand_left": 0.4
+      },
+      "pairs_with_brand_both_sides": 8,
+      "brand_both_sides_rate": 0.16,
+      "offers_with_vocab_term": 27,
+      "vocab_offer_rate": 0.54,
+      "top_matching_terms": {
+        "black": 16,
+        "steel": 15,
+        "white": 7,
+        "aluminum": 6,
+        "blue": 5,
+        "glass": 5,
+        "oak": 4,
+        "paper": 2,
+        "canvas": 2,
+        "yellow": 2,
+        "nylon": 1,
+        "silver": 1,
+        "ceramic": 1,
+        "multi": 1,
+        "metal": 1
+      }
+    },
+    "wdc2022_corpus_sample": {
+      "brand_field_fill": {
+        "brand": 0.54
+      },
+      "brand_both_sides_rate": null,
+      "note_brand": "no *_left / *_right brand fields; this file is a corpus, not a pair file",
+      "offers_with_vocab_term": 23,
+      "vocab_offer_rate": 0.46,
+      "top_matching_terms": {
+        "black": 10,
+        "leather": 8,
+        "gold": 8,
+        "white": 7,
+        "pink": 4,
+        "yellow": 4,
+        "multi": 4,
+        "brass": 3,
+        "stone": 3,
+        "steel": 3,
+        "synthetic": 2,
+        "rubber": 2,
+        "glass": 2,
+        "iron": 2,
+        "silver": 1
+      }
+    },
+    "wdc2020_shoes_sample": {
+      "brand_field_fill": {
+        "brand_left": 0.12,
+        "brand_right": 0.12
+      },
+      "pairs_with_brand_both_sides": 2,
+      "brand_both_sides_rate": 0.08,
+      "offers_with_vocab_term": 17,
+      "vocab_offer_rate": 0.68,
+      "top_matching_terms": {
+        "white": 12,
+        "synthetic": 8,
+        "black": 8,
+        "foam": 5,
+        "leather": 5,
+        "textile": 4,
+        "nylon": 3,
+        "rubber": 3,
+        "pink": 2,
+        "brown": 2,
+        "microfiber": 2,
+        "plush": 2,
+        "blue": 2,
+        "multi": 2,
+        "gold": 2
+      }
+    },
+    "wdc2020_computers_sample": {
+      "brand_field_fill": {
+        "brand_left": 0.84,
+        "brand_right": 0.56
+      },
+      "pairs_with_brand_both_sides": 13,
+      "brand_both_sides_rate": 0.52,
+      "offers_with_vocab_term": 5,
+      "vocab_offer_rate": 0.2,
+      "top_matching_terms": {
+        "metal": 2,
+        "silk": 1,
+        "silver": 1,
+        "white": 1,
+        "purple": 1,
+        "black": 1
+      }
+    }
+  },
+  "verdict": {
+    "best_brand_both_sides_rate": 0.52,
+    "best_vocab_offer_rate": 0.68,
+    "criterion_1_brand": true,
+    "criterion_2_vocabulary": true,
+    "result": "VIABLE"
+  }
+}

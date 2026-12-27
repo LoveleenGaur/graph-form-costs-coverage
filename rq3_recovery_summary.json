@@ -1,0 +1,115 @@
+{
+  "generated_utc": "2026-09-01T18:13:41.532566+00:00",
+  "recovery_population": 15,
+  "note": "Descriptive only, per amendment 003. n = 15 supports no inferential test. C1 is reported as the base rate: a model naming the material without being told is inferring it from the image or the product name, not using the graph.",
+  "by_condition": {
+    "qwen2vl-2b|C1_prompt_only|strict": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 2,
+      "usage_rate": 0.0833,
+      "products_using_at_least_one": 2,
+      "product_rate": 0.1333
+    },
+    "qwen2vl-2b|C1_prompt_only|lenient": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 3,
+      "usage_rate": 0.125,
+      "products_using_at_least_one": 3,
+      "product_rate": 0.2
+    },
+    "qwen2vl-2b|C2_flat|strict": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 19,
+      "usage_rate": 0.7917,
+      "products_using_at_least_one": 12,
+      "product_rate": 0.8
+    },
+    "qwen2vl-2b|C2_flat|lenient": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 19,
+      "usage_rate": 0.7917,
+      "products_using_at_least_one": 12,
+      "product_rate": 0.8
+    },
+    "qwen2vl-2b|C3_kg_grounded|strict": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 23,
+      "usage_rate": 0.9583,
+      "products_using_at_least_one": 14,
+      "product_rate": 0.9333
+    },
+    "qwen2vl-2b|C3_kg_grounded|lenient": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 23,
+      "usage_rate": 0.9583,
+      "products_using_at_least_one": 14,
+      "product_rate": 0.9333
+    },
+    "smolvlm-500m|C1_prompt_only|strict": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 0,
+      "usage_rate": 0.0,
+      "products_using_at_least_one": 0,
+      "product_rate": 0.0
+    },
+    "smolvlm-500m|C1_prompt_only|lenient": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 0,
+      "usage_rate": 0.0,
+      "products_using_at_least_one": 0,
+      "product_rate": 0.0
+    },
+    "smolvlm-500m|C2_flat|strict": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 10,
+      "usage_rate": 0.4167,
+      "products_using_at_least_one": 8,
+      "product_rate": 0.5333
+    },
+    "smolvlm-500m|C2_flat|lenient": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 10,
+      "usage_rate": 0.4167,
+      "products_using_at_least_one": 8,
+      "product_rate": 0.5333
+    },
+    "smolvlm-500m|C3_kg_grounded|strict": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 10,
+      "usage_rate": 0.4167,
+      "products_using_at_least_one": 8,
+      "product_rate": 0.5333
+    },
+    "smolvlm-500m|C3_kg_grounded|lenient": {
+      "n_products": 15,
+      "recovered_attributes_available": 24,
+      "recovered_attributes_used": 11,
+      "usage_rate": 0.4583,
+      "products_using_at_least_one": 9,
+      "product_rate": 0.6
+    }
+  },
+  "readings": {
+    "qwen2vl-2b": {
+      "c1_base_rate": 0.0833,
+      "c2": 0.7917,
+      "c3": 0.9583
+    },
+    "smolvlm-500m": {
+      "c1_base_rate": 0.0,
+      "c2": 0.4167,
+      "c3": 0.4167
+    }
+  }
+}

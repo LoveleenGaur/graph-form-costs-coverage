@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-08-31T11:05:16.954737+00:00",
+  "criteria": {
+    "min_users": 30,
+    "min_products_per_user": 3,
+    "min_median_profile_chars": 200,
+    "rationale": "build_07's threshold counted users with 2+ products, which leaves a one-review profile after holdout. These criteria measure profile depth instead."
+  },
+  "n_reviews": 2347,
+  "n_users": 2213,
+  "products_per_user_distribution": {
+    "1": 2118,
+    "2": 75,
+    "3": 10,
+    "4": 4,
+    "5": 6
+  },
+  "users_with_2plus": 95,
+  "users_qualifying": 20,
+  "median_profile_chars": 752,
+  "profile_chars_quartiles": {
+    "min": 8,
+    "q1": 210,
+    "median": 752,
+    "q3": 1274,
+    "max": 1846
+  },
+  "verdict": "FALL_BACK_TO_ITEM_LEVEL",
+  "reasons": [
+    "only 20 users with 3+ products"
+  ]
+}

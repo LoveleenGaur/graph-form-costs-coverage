@@ -1,0 +1,91 @@
+{
+  "generated_utc": "2026-09-01T18:47:24.468576+00:00",
+  "products_with_reviews": 306,
+  "products_with_salient_attributes": 110,
+  "salient_attribute_kinds": {
+    "brand": 68,
+    "colour": 28,
+    "material": 22,
+    "style": 21,
+    "fabric": 2,
+    "pattern": 2
+  },
+  "condition_means": {
+    "qwen2vl-2b|C1_prompt_only": {
+      "n": 110,
+      "mean": 0.6023
+    },
+    "qwen2vl-2b|C2_flat": {
+      "n": 110,
+      "mean": 0.9417
+    },
+    "qwen2vl-2b|C3_kg_grounded": {
+      "n": 110,
+      "mean": 0.925
+    },
+    "smolvlm-500m|C1_prompt_only": {
+      "n": 110,
+      "mean": 0.325
+    },
+    "smolvlm-500m|C2_flat": {
+      "n": 110,
+      "mean": 0.6811
+    },
+    "smolvlm-500m|C3_kg_grounded": {
+      "n": 110,
+      "mean": 0.6742
+    }
+  },
+  "contrasts": {
+    "qwen2vl-2b|C2_flat_vs_C1_prompt_only": {
+      "n": 110,
+      "mean_diff": 0.3393939393939394,
+      "d": 0.7200233226085471,
+      "test": "wilcoxon",
+      "p": 3.291701450888061e-09,
+      "p_bonferroni": 9.875104352664183e-09
+    },
+    "qwen2vl-2b|C3_kg_grounded_vs_C1_prompt_only": {
+      "n": 110,
+      "mean_diff": 0.32272727272727275,
+      "d": 0.6359460692583464,
+      "test": "wilcoxon",
+      "p": 6.357335173309406e-08,
+      "p_bonferroni": 1.9072005519928217e-07
+    },
+    "qwen2vl-2b|C3_kg_grounded_vs_C2_flat": {
+      "n": 110,
+      "mean_diff": -0.016666666666666666,
+      "d": -0.11398094899678361,
+      "test": "wilcoxon",
+      "p": 0.2692941367197367,
+      "p_bonferroni": 0.80788241015921
+    },
+    "smolvlm-500m|C2_flat_vs_C1_prompt_only": {
+      "n": 110,
+      "mean_diff": 0.356060606060606,
+      "d": 0.5489349313969911,
+      "test": "wilcoxon",
+      "p": 4.545408803373402e-06,
+      "p_bonferroni": 1.3636226410120207e-05
+    },
+    "smolvlm-500m|C3_kg_grounded_vs_C1_prompt_only": {
+      "n": 110,
+      "mean_diff": 0.34924242424242424,
+      "d": 0.541334196000587,
+      "test": "wilcoxon",
+      "p": 2.571722489523087e-06,
+      "p_bonferroni": 7.715167468569262e-06
+    },
+    "smolvlm-500m|C3_kg_grounded_vs_C2_flat": {
+      "n": 110,
+      "mean_diff": -0.006818181818181818,
+      "d": -0.024574360253597348,
+      "test": "wilcoxon",
+      "p": 0.7455017437381837,
+      "p_bonferroni": 1.0
+    }
+  },
+  "limitation": "Reviews are written after purchase. What a reviewer mentions is not necessarily what a prospective buyer wanted surfaced beforehand. This is an offline proxy for adaptation relevance, not a measure of it.",
+  "verdict": "ANALYSED"
+}

@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-08-30T22:24:20.235888+00:00",
+  "merged": {
+    "http://purl.org/goodrelations/v1": {
+      "fetched_from": "http://purl.org/goodrelations/v1",
+      "n_triples": 1834
+    },
+    "http://www.w3.org/ns/prov#": {
+      "fetched_from": "http://www.w3.org/ns/prov-o#",
+      "n_triples": 1146
+    },
+    "http://www.w3.org/2004/02/skos/core#": {
+      "fetched_from": "http://www.w3.org/2004/02/skos/core#",
+      "n_triples": 252
+    }
+  },
+  "pruning_rounds": [
+    {
+      "round": 1,
+      "datatype": "http://www.w3.org/2001/XMLSchema#time",
+      "triples_removed": 2,
+      "subjects_touched": {
+        "http://purl.org/goodrelations/v1#opens": 1,
+        "http://purl.org/goodrelations/v1#closes": 1
+      },
+      "bundle_size_after": 3353
+    }
+  ],
+  "pruned_datatypes": [
+    "http://www.w3.org/2001/XMLSchema#time"
+  ],
+  "reasoner": {
+    "engine": "HermiT",
+    "consistent": true,
+    "classes": 85,
+    "object_properties": 125,
+    "data_properties": 59
+  },
+  "oops": {
+    "http_status": 200,
+    "response_chars": 526,
+    "response_head": "<rdf:RDF\nxmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"\nxmlns:oops=\"http://www.oeg-upm.net/oops#\" > \n<rdf:Description rdf:about=\"http://www.oeg-upm.net/oops/unexpected_error\">\n    <oops:hasTitle rdf:datatype=\"http://www.w3.org/2001/XMLSchema#string\">OOPS! something went wrong.</oops:hasTitle>\n    <oops:hasMessage rdf:datatype=\"http://www.w3.org/2001/XMLSchema#string\">There was an unexpected error.</oops:hasMessage>\n    <rdf:type rdf:resource=\"http://www.oeg-upm.net/oops#response\"/>\n</rdf:Description>\n</rdf:RDF>\n"
+  },
+  "bundle_triples_before_pruning": 3355,
+  "bundle_triples_after_pruning": 3353,
+  "mpkg_triples_lost_to_pruning": 8
+}

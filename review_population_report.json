@@ -1,0 +1,258 @@
+{
+  "generated_utc": "2026-08-31T05:52:45.211815+00:00",
+  "config": {
+    "max_lines_per_file": 6000000,
+    "max_reviews_per_product": 20,
+    "user_id_policy": "kept as published; see script docstring"
+  },
+  "categories": {
+    "Grocery and Gourmet Food": {
+      "file": "raw/review_categories/Grocery_and_Gourmet_Food.jsonl",
+      "products_targeted": 106,
+      "products_with_reviews": 100,
+      "product_coverage": 0.9434,
+      "reviews_collected": 1124,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 192.8
+    },
+    "Home and Kitchen": {
+      "file": "raw/review_categories/Home_and_Kitchen.jsonl",
+      "products_targeted": 96,
+      "products_with_reviews": 45,
+      "product_coverage": 0.4688,
+      "reviews_collected": 142,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 200.7
+    },
+    "Clothing Shoes and Jewelry": {
+      "file": "raw/review_categories/Clothing_Shoes_and_Jewelry.jsonl",
+      "products_targeted": 46,
+      "products_with_reviews": 27,
+      "product_coverage": 0.587,
+      "reviews_collected": 75,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 172.7
+    },
+    "Health and Household": {
+      "file": "raw/review_categories/Health_and_Household.jsonl",
+      "products_targeted": 36,
+      "products_with_reviews": 28,
+      "product_coverage": 0.7778,
+      "reviews_collected": 237,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 195.5
+    },
+    "Tools and Home Improvement": {
+      "file": "raw/review_categories/Tools_and_Home_Improvement.jsonl",
+      "products_targeted": 24,
+      "products_with_reviews": 22,
+      "product_coverage": 0.9167,
+      "reviews_collected": 93,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 201.6
+    },
+    "Patio Lawn and Garden": {
+      "file": "raw/review_categories/Patio_Lawn_and_Garden.jsonl",
+      "products_targeted": 24,
+      "products_with_reviews": 21,
+      "product_coverage": 0.875,
+      "reviews_collected": 139,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 196.5
+    },
+    "Electronics": {
+      "file": "raw/review_categories/Electronics.jsonl",
+      "products_targeted": 12,
+      "products_with_reviews": 10,
+      "product_coverage": 0.8333,
+      "reviews_collected": 147,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 232.5
+    },
+    "Beauty and Personal Care": {
+      "file": "raw/review_categories/Beauty_and_Personal_Care.jsonl",
+      "products_targeted": 12,
+      "products_with_reviews": 11,
+      "product_coverage": 0.9167,
+      "reviews_collected": 76,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 196.6
+    },
+    "Unknown": {
+      "file": "raw/review_categories/Unknown.jsonl",
+      "products_targeted": 12,
+      "products_with_reviews": 11,
+      "product_coverage": 0.9167,
+      "reviews_collected": 75,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 201.7
+    },
+    "Office Products": {
+      "file": "raw/review_categories/Office_Products.jsonl",
+      "products_targeted": 9,
+      "products_with_reviews": 8,
+      "product_coverage": 0.8889,
+      "reviews_collected": 62,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 168.5
+    },
+    "Industrial and Scientific": {
+      "file": "raw/review_categories/Industrial_and_Scientific.jsonl",
+      "products_targeted": 5,
+      "products_with_reviews": 5,
+      "product_coverage": 1.0,
+      "reviews_collected": 51,
+      "lines_scanned": 5183005,
+      "truncated": false,
+      "elapsed_s": 160.9
+    },
+    "Baby Products": {
+      "file": "raw/review_categories/Baby_Products.jsonl",
+      "products_targeted": 3,
+      "products_with_reviews": 3,
+      "product_coverage": 1.0,
+      "reviews_collected": 41,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 203.1
+    },
+    "Pet Supplies": {
+      "file": "raw/review_categories/Pet_Supplies.jsonl",
+      "products_targeted": 3,
+      "products_with_reviews": 3,
+      "product_coverage": 1.0,
+      "reviews_collected": 11,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 200.5
+    },
+    "Sports and Outdoors": {
+      "file": "raw/review_categories/Sports_and_Outdoors.jsonl",
+      "products_targeted": 3,
+      "products_with_reviews": 3,
+      "product_coverage": 1.0,
+      "reviews_collected": 25,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 193.6
+    },
+    "Arts Crafts and Sewing": {
+      "file": "raw/review_categories/Arts_Crafts_and_Sewing.jsonl",
+      "products_targeted": 2,
+      "products_with_reviews": 2,
+      "product_coverage": 1.0,
+      "reviews_collected": 9,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 185.9
+    },
+    "Toys and Games": {
+      "file": "raw/review_categories/Toys_and_Games.jsonl",
+      "products_targeted": 2,
+      "products_with_reviews": 2,
+      "product_coverage": 1.0,
+      "reviews_collected": 7,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 190.8
+    },
+    "Video Games": {
+      "file": "raw/review_categories/Video_Games.jsonl",
+      "products_targeted": 1,
+      "products_with_reviews": 1,
+      "product_coverage": 1.0,
+      "reviews_collected": 20,
+      "lines_scanned": 4624615,
+      "truncated": false,
+      "elapsed_s": 160.1
+    },
+    "All Beauty": {
+      "file": "raw/review_categories/All_Beauty.jsonl",
+      "products_targeted": 1,
+      "products_with_reviews": 1,
+      "product_coverage": 1.0,
+      "reviews_collected": 2,
+      "lines_scanned": 701528,
+      "truncated": false,
+      "elapsed_s": 22.6
+    },
+    "Cell Phones and Accessories": {
+      "file": "raw/review_categories/Cell_Phones_and_Accessories.jsonl",
+      "products_targeted": 1,
+      "products_with_reviews": 1,
+      "product_coverage": 1.0,
+      "reviews_collected": 2,
+      "lines_scanned": 6000001,
+      "truncated": true,
+      "elapsed_s": 193.7
+    },
+    "Amazon Fashion": {
+      "file": "raw/review_categories/Amazon_Fashion.jsonl",
+      "products_targeted": 1,
+      "products_with_reviews": 1,
+      "product_coverage": 1.0,
+      "reviews_collected": 2,
+      "lines_scanned": 2500939,
+      "truncated": false,
+      "elapsed_s": 75.0
+    },
+    "Musical Instruments": {
+      "file": "raw/review_categories/Musical_Instruments.jsonl",
+      "products_targeted": 1,
+      "products_with_reviews": 1,
+      "product_coverage": 1.0,
+      "reviews_collected": 7,
+      "lines_scanned": 3017439,
+      "truncated": false,
+      "elapsed_s": 104.9
+    }
+  },
+  "n_products": 400,
+  "products_per_category": {
+    "Tools and Home Improvement": 24,
+    "Patio Lawn and Garden": 24,
+    "Home and Kitchen": 96,
+    "Clothing Shoes and Jewelry": 46,
+    "Electronics": 12,
+    "Health and Household": 36,
+    "Beauty and Personal Care": 12,
+    "Grocery and Gourmet Food": 106,
+    "Unknown": 12,
+    "Industrial and Scientific": 5,
+    "Video Games": 1,
+    "Baby Products": 3,
+    "Arts Crafts and Sewing": 2,
+    "Pet Supplies": 3,
+    "All Beauty": 1,
+    "Cell Phones and Accessories": 1,
+    "Amazon Fashion": 1,
+    "Sports and Outdoors": 3,
+    "Musical Instruments": 1,
+    "Toys and Games": 2,
+    "Office Products": 9
+  },
+  "unresolved_categories": {},
+  "attached": {
+    "reviews": 2347,
+    "products_with_reviews": 306,
+    "product_coverage": 0.765,
+    "mean_review_chars": 197.6,
+    "median_review_chars": 110,
+    "triples_added": 14082
+  },
+  "rq4": {
+    "distinct_users": 2213,
+    "users_with_2plus_sampled_products": 98,
+    "note": "RQ4 profiles need a user who reviewed more than one sampled product. With 400 products drawn from 9,345 eligible, that overlap is expected to be small. Measured here rather than assumed."
+  }
+}

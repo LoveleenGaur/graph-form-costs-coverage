@@ -1,0 +1,106 @@
+{
+  "generated_utc": "2026-09-02T11:58:48.207778+00:00",
+  "n_scored": 3200,
+  "n_errored_generations": 0,
+  "stale_c3_rows": 0,
+  "lexicon_size": 354,
+  "lexicon_by_attribute": {
+    "brand": 45,
+    "material": 65,
+    "colour": 102,
+    "shape": 9,
+    "finish": 9,
+    "style": 94,
+    "fabric": 23,
+    "pattern": 7
+  },
+  "h4_recovery_population": 15,
+  "metric_definitions": {
+    "coverage": "proportion of the product's metadata attributes appearing in the generated text",
+    "metadata_unsupported_rate": "proportion of lexicon values mentioned in the text that the metadata record does not support. NOT a hallucination rate: the model sees the image and may correctly describe attributes the record omits.",
+    "contradiction_rate": "proportion of mentions, counted only over attribute types the record DECLARES, that disagree with the declared value. The closest this design gets to hallucination without human judgment."
+  },
+  "summary": {
+    "qwen2vl-2b|C1_prompt_only|build_10c": {
+      "n": 400,
+      "coverage_strict": 0.1573,
+      "coverage_lenient": 0.1629,
+      "metadata_unsupported_rate_strict": 0.7664,
+      "contradiction_rate_strict": 0.4865,
+      "contradiction_rate_lenient": 0.4974,
+      "task_compliance": 1.0,
+      "output_words": 149.175
+    },
+    "qwen2vl-2b|C2_flat|build_10c": {
+      "n": 400,
+      "coverage_strict": 0.5412,
+      "coverage_lenient": 0.5617,
+      "metadata_unsupported_rate_strict": 0.609,
+      "contradiction_rate_strict": 0.3212,
+      "contradiction_rate_lenient": 0.3264,
+      "task_compliance": 1.0,
+      "output_words": 157.1275
+    },
+    "qwen2vl-2b|C3_kg_grounded|build_10c": {
+      "n": 400,
+      "coverage_strict": 0.5344,
+      "coverage_lenient": 0.5537,
+      "metadata_unsupported_rate_strict": 0.6139,
+      "contradiction_rate_strict": 0.3309,
+      "contradiction_rate_lenient": 0.341,
+      "task_compliance": 0.9975,
+      "output_words": 155.505
+    },
+    "qwen2vl-2b|C4_graph_jsonld|build_10d": {
+      "n": 400,
+      "coverage_strict": 0.4666,
+      "coverage_lenient": 0.4898,
+      "metadata_unsupported_rate_strict": 0.58,
+      "contradiction_rate_strict": 0.2982,
+      "contradiction_rate_lenient": 0.3075,
+      "task_compliance": 0.995,
+      "output_words": 121.0475
+    },
+    "smolvlm-500m|C1_prompt_only|build_10": {
+      "n": 400,
+      "coverage_strict": 0.0988,
+      "coverage_lenient": 0.105,
+      "metadata_unsupported_rate_strict": 0.6957,
+      "contradiction_rate_strict": 0.4058,
+      "contradiction_rate_lenient": 0.4017,
+      "task_compliance": 0.68,
+      "output_words": 17.55
+    },
+    "smolvlm-500m|C2_flat|build_10": {
+      "n": 400,
+      "coverage_strict": 0.3745,
+      "coverage_lenient": 0.3902,
+      "metadata_unsupported_rate_strict": 0.5971,
+      "contradiction_rate_strict": 0.2898,
+      "contradiction_rate_lenient": 0.2963,
+      "task_compliance": 0.92,
+      "output_words": 60.49
+    },
+    "smolvlm-500m|C3_kg_grounded|build_10c": {
+      "n": 400,
+      "coverage_strict": 0.3696,
+      "coverage_lenient": 0.3853,
+      "metadata_unsupported_rate_strict": 0.6143,
+      "contradiction_rate_strict": 0.3017,
+      "contradiction_rate_lenient": 0.3088,
+      "task_compliance": 0.9375,
+      "output_words": 61.005
+    },
+    "smolvlm-500m|C4_graph_jsonld|build_10d": {
+      "n": 400,
+      "coverage_strict": 0.2446,
+      "coverage_lenient": 0.2592,
+      "metadata_unsupported_rate_strict": 0.6669,
+      "contradiction_rate_strict": 0.3191,
+      "contradiction_rate_lenient": 0.3291,
+      "task_compliance": 0.93,
+      "output_words": 56.7025
+    }
+  },
+  "note": "Descriptive only. Inference is in build_12_analyse.py."
+}

@@ -1,0 +1,865 @@
+{
+  "generated_utc": "2026-08-30T22:21:41.032681+00:00",
+  "vocabularies": {
+    "goodrelations": {
+      "source": "http://purl.org/goodrelations/v1",
+      "format": "xml",
+      "n_triples": 1834,
+      "loaded": true
+    },
+    "schema_org": {
+      "source": "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+      "n_triples": 17949,
+      "loaded": true
+    }
+  },
+  "terms": {
+    "sdo:Product": {
+      "purpose": "the central class",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/Product",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "Product",
+      "comment": "Any offered product or service. For example: a pair of shoes; a concert ticket; the rental of a car; a haircut; or an episode of a TV show streamed online.",
+      "subClassOf": "https://schema.org/Thing"
+    },
+    "sdo:name": {
+      "purpose": "product name",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/name",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "name",
+      "comment": "The name of the item.",
+      "subPropertyOf": "http://www.w3.org/2000/01/rdf-schema#label",
+      "domainIncludes": [
+        "https://schema.org/Thing"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:brand": {
+      "purpose": "product to brand",
+      "competency_question": "CQ2",
+      "exists": true,
+      "iri": "https://schema.org/brand",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "brand",
+      "comment": "The brand(s) associated with a product or service, or the brand(s) maintained by an organization or business person.",
+      "subPropertyOf": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasDesignation",
+      "domainIncludes": [
+        "https://schema.org/Organization",
+        "https://schema.org/Person",
+        "https://schema.org/Product",
+        "https://schema.org/Service"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Brand",
+        "https://schema.org/Organization"
+      ]
+    },
+    "sdo:Brand": {
+      "purpose": "brand as an entity",
+      "competency_question": "CQ2",
+      "exists": true,
+      "iri": "https://schema.org/Brand",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "Brand",
+      "comment": "A brand is a name used by an organization or business person for labeling a product, product group, or similar.",
+      "subClassOf": [
+        "https://www.omg.org/spec/Commons/Classifiers/Classifier",
+        "https://schema.org/Intangible"
+      ]
+    },
+    "sdo:category": {
+      "purpose": "product type",
+      "competency_question": "CQ3",
+      "exists": true,
+      "iri": "https://schema.org/category",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "category",
+      "comment": "A category for the item. Greater signs or slashes can be used to informally indicate a category hierarchy.",
+      "domainIncludes": [
+        "https://schema.org/ActionAccessSpecification",
+        "https://schema.org/Guide",
+        "https://schema.org/Invoice",
+        "https://schema.org/Offer",
+        "https://schema.org/PhysicalActivity",
+        "https://schema.org/Product",
+        "https://schema.org/Recommendation",
+        "https://schema.org/Service",
+        "https://schema.org/SpecialAnnouncement"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/CategoryCode",
+        "https://schema.org/PhysicalActivityCategory",
+        "https://schema.org/Text",
+        "https://schema.org/Thing",
+        "https://schema.org/URL"
+      ]
+    },
+    "sdo:color": {
+      "purpose": "surface colour",
+      "competency_question": "CQ5",
+      "exists": true,
+      "iri": "https://schema.org/color",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "color",
+      "comment": "The color of the product.",
+      "domainIncludes": [
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:material": {
+      "purpose": "material",
+      "competency_question": "CQ7",
+      "exists": true,
+      "iri": "https://schema.org/material",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "material",
+      "comment": "A material that something is made from, e.g. leather, wool, cotton, paper.",
+      "domainIncludes": [
+        "https://schema.org/CreativeWork",
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Product",
+        "https://schema.org/Text",
+        "https://schema.org/URL"
+      ]
+    },
+    "sdo:pattern": {
+      "purpose": "pattern",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/pattern",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "pattern",
+      "comment": "A pattern that something has, for example 'polka dot', 'striped', 'Canadian flag'. Values are typically expressed as text, although links to controlled value schemes are also supported.",
+      "domainIncludes": [
+        "https://schema.org/CreativeWork",
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/DefinedTerm",
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:additionalProperty": {
+      "purpose": "generic typed attribute",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/additionalProperty",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "additionalProperty",
+      "comment": "A property-value pair representing an additional characteristic of the entity, e.g. a product feature or another characteristic for which there is no matching property in schema.org.\\n\\nNote: Publishers should be aware that applications designed to use specific schema.org properties (e.g. https://sc",
+      "domainIncludes": [
+        "https://schema.org/MerchantReturnPolicy",
+        "https://schema.org/Offer",
+        "https://schema.org/Place",
+        "https://schema.org/Product",
+        "https://schema.org/QualitativeValue",
+        "https://schema.org/QuantitativeValue"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/PropertyValue"
+      ]
+    },
+    "sdo:PropertyValue": {
+      "purpose": "typed attribute value",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/PropertyValue",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "PropertyValue",
+      "comment": "A property-value pair, e.g. representing a feature of a product or place. Use the 'name' property for the name of the property. If there is an additional human-readable version of the value, put that into the 'description' property.\\n\\n Always use specific schema.org properties when a) they exist an",
+      "subClassOf": "https://schema.org/StructuredValue"
+    },
+    "sdo:QuantitativeValue": {
+      "purpose": "value with unit",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "https://schema.org/QuantitativeValue",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "QuantitativeValue",
+      "comment": " A point value or interval for product characteristics and other purposes.",
+      "subClassOf": "https://schema.org/StructuredValue"
+    },
+    "sdo:weight": {
+      "purpose": "product weight",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "https://schema.org/weight",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "weight",
+      "comment": "The weight of the product or person.",
+      "domainIncludes": [
+        "https://schema.org/OfferShippingDetails",
+        "https://schema.org/Person",
+        "https://schema.org/Product",
+        "https://schema.org/ShippingConditions",
+        "https://schema.org/VisualArtwork"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Mass",
+        "https://schema.org/QuantitativeValue"
+      ]
+    },
+    "sdo:width": {
+      "purpose": "width",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "https://schema.org/width",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "width",
+      "comment": "The width of the item.",
+      "domainIncludes": [
+        "https://schema.org/MediaObject",
+        "https://schema.org/OfferShippingDetails",
+        "https://schema.org/Product",
+        "https://schema.org/ShippingConditions",
+        "https://schema.org/VisualArtwork"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Distance",
+        "https://schema.org/QuantitativeValue"
+      ]
+    },
+    "sdo:height": {
+      "purpose": "height",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "https://schema.org/height",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "height",
+      "comment": "The height of the item.",
+      "domainIncludes": [
+        "https://schema.org/MediaObject",
+        "https://schema.org/OfferShippingDetails",
+        "https://schema.org/Person",
+        "https://schema.org/Product",
+        "https://schema.org/ShippingConditions",
+        "https://schema.org/VisualArtwork"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Distance",
+        "https://schema.org/QuantitativeValue"
+      ]
+    },
+    "sdo:depth": {
+      "purpose": "depth",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "https://schema.org/depth",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "depth",
+      "comment": "The depth of the item.",
+      "domainIncludes": [
+        "https://schema.org/OfferShippingDetails",
+        "https://schema.org/Product",
+        "https://schema.org/ShippingConditions",
+        "https://schema.org/VisualArtwork"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Distance",
+        "https://schema.org/QuantitativeValue"
+      ]
+    },
+    "sdo:image": {
+      "purpose": "product image",
+      "competency_question": "CQ11",
+      "exists": true,
+      "iri": "https://schema.org/image",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "image",
+      "comment": "An image of the item. This can be a [[URL]] or a fully described [[ImageObject]].",
+      "domainIncludes": [
+        "https://schema.org/Thing"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/ImageObject",
+        "https://schema.org/URL"
+      ]
+    },
+    "sdo:ImageObject": {
+      "purpose": "image as an entity",
+      "competency_question": "CQ11",
+      "exists": true,
+      "iri": "https://schema.org/ImageObject",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "ImageObject",
+      "comment": "An image file.",
+      "subClassOf": "https://schema.org/MediaObject"
+    },
+    "sdo:primaryImageOfPage": {
+      "purpose": "primary image candidate",
+      "competency_question": "CQ11",
+      "exists": true,
+      "iri": "https://schema.org/primaryImageOfPage",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "primaryImageOfPage",
+      "comment": "Indicates the main image on the page.",
+      "domainIncludes": [
+        "https://schema.org/WebPage"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/ImageObject"
+      ]
+    },
+    "sdo:productID": {
+      "purpose": "product identifier",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/productID",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "productID",
+      "comment": "The product identifier, such as ISBN. For example: ``` meta itemprop=\"productID\" content=\"isbn:123-456-789\" ```.",
+      "subPropertyOf": "https://schema.org/identifier",
+      "domainIncludes": [
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:sku": {
+      "purpose": "stock keeping unit",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/sku",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "sku",
+      "comment": "The Stock Keeping Unit (SKU), i.e. a merchant-specific identifier for a product or service, or the product to which the offer refers.",
+      "subPropertyOf": "https://schema.org/identifier",
+      "domainIncludes": [
+        "https://schema.org/Demand",
+        "https://schema.org/Offer",
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:gtin": {
+      "purpose": "global trade item number",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/gtin",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "gtin",
+      "comment": "A Global Trade Item Number ([GTIN](https://www.gs1.org/standards/id-keys/gtin)). GTINs identify trade items, including products and services, using numeric identification codes.\n\nA correct [[gtin]] value should be a valid GTIN, which means that it should be an all-numeric string of either 8, 12, 13 ",
+      "subPropertyOf": "https://schema.org/identifier",
+      "domainIncludes": [
+        "https://schema.org/Demand",
+        "https://schema.org/Offer",
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Text",
+        "https://schema.org/URL"
+      ]
+    },
+    "sdo:isVariantOf": {
+      "purpose": "variant relation",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/isVariantOf",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "isVariantOf",
+      "comment": "Indicates the kind of product that this is a variant of. In the case of [[ProductModel]], this is a pointer (from a ProductModel) to a base product from which this product is a variant. It is safe to infer that the variant inherits all product features from the base model, unless defined locally. Th",
+      "subPropertyOf": [
+        "https://www.omg.org/spec/Commons/Classifiers/exemplifies",
+        "http://www.w3.org/2004/02/skos/core#broader"
+      ],
+      "domainIncludes": [
+        "https://schema.org/Product",
+        "https://schema.org/ProductModel"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/ProductGroup",
+        "https://schema.org/ProductModel"
+      ]
+    },
+    "sdo:isSimilarTo": {
+      "purpose": "similarity relation",
+      "competency_question": "CQ15",
+      "exists": true,
+      "iri": "https://schema.org/isSimilarTo",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "isSimilarTo",
+      "comment": "A pointer to another, functionally similar product (or multiple products).",
+      "domainIncludes": [
+        "https://schema.org/Product",
+        "https://schema.org/Service"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Product",
+        "https://schema.org/Service"
+      ]
+    },
+    "sdo:sameAs": {
+      "purpose": "identity assertion",
+      "competency_question": "CQ15",
+      "exists": true,
+      "iri": "https://schema.org/sameAs",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "sameAs",
+      "comment": "URL of a reference Web page that unambiguously indicates the item's identity. E.g. the URL of the item's Wikipedia page, Wikidata entry, or official website.",
+      "domainIncludes": [
+        "https://schema.org/Thing"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/URL"
+      ]
+    },
+    "sdo:Offer": {
+      "purpose": "marketplace listing",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/Offer",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "Offer",
+      "comment": "An offer to transfer some rights to an item or to provide a service \u2014 for example, an offer to sell tickets to an event, to rent the DVD of a movie, to stream a TV show over the internet, to repair a motorcycle, or to loan a book.\\n\\nNote: As the [[businessFunction]] property, which identifies the f",
+      "subClassOf": "https://schema.org/Intangible"
+    },
+    "sdo:offers": {
+      "purpose": "product to offer",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/offers",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "offers",
+      "comment": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event. Use [[businessFunction]] to indicate the kind of transaction offered, i.e. sell, lease, etc. This property can also be used to describe a [[Dema",
+      "domainIncludes": [
+        "https://schema.org/AggregateOffer",
+        "https://schema.org/CreativeWork",
+        "https://schema.org/EducationalOccupationalProgram",
+        "https://schema.org/Event",
+        "https://schema.org/MenuItem",
+        "https://schema.org/Product",
+        "https://schema.org/Service",
+        "https://schema.org/Trip"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Demand",
+        "https://schema.org/Offer"
+      ]
+    },
+    "sdo:seller": {
+      "purpose": "offer to seller",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "https://schema.org/seller",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "seller",
+      "comment": "An entity which offers (sells / leases / lends / loans) the services / goods.  A seller may also be a provider.",
+      "subPropertyOf": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/hasSupplier",
+        "https://schema.org/participant"
+      ],
+      "domainIncludes": [
+        "https://schema.org/BuyAction",
+        "https://schema.org/Demand",
+        "https://schema.org/Flight",
+        "https://schema.org/Offer",
+        "https://schema.org/Order"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Organization",
+        "https://schema.org/Person"
+      ]
+    },
+    "sdo:Review": {
+      "purpose": "customer review",
+      "competency_question": "CQ16",
+      "exists": true,
+      "iri": "https://schema.org/Review",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "Review",
+      "comment": "A review of an item - for example, of a restaurant, movie, or store.",
+      "subClassOf": "https://schema.org/CreativeWork"
+    },
+    "sdo:review": {
+      "purpose": "product to review",
+      "competency_question": "CQ16",
+      "exists": true,
+      "iri": "https://schema.org/review",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "review",
+      "comment": "A review of the item.",
+      "domainIncludes": [
+        "https://schema.org/Brand",
+        "https://schema.org/CreativeWork",
+        "https://schema.org/Event",
+        "https://schema.org/Offer",
+        "https://schema.org/Organization",
+        "https://schema.org/Place",
+        "https://schema.org/Product",
+        "https://schema.org/Service"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Review"
+      ]
+    },
+    "sdo:reviewBody": {
+      "purpose": "review text",
+      "competency_question": "CQ17",
+      "exists": true,
+      "iri": "https://schema.org/reviewBody",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "reviewBody",
+      "comment": "The actual body of the review.",
+      "domainIncludes": [
+        "https://schema.org/Review"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:aggregateRating": {
+      "purpose": "aggregate rating",
+      "competency_question": "CQ16",
+      "exists": true,
+      "iri": "https://schema.org/aggregateRating",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "aggregateRating",
+      "comment": "The overall rating, based on a collection of reviews or ratings, of the item.",
+      "domainIncludes": [
+        "https://schema.org/Brand",
+        "https://schema.org/CreativeWork",
+        "https://schema.org/Event",
+        "https://schema.org/Offer",
+        "https://schema.org/Organization",
+        "https://schema.org/Place",
+        "https://schema.org/Product",
+        "https://schema.org/Service"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/AggregateRating"
+      ]
+    },
+    "sdo:model": {
+      "purpose": "model designation",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/model",
+      "rdf_type": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "label": "model",
+      "comment": "The model of the product. Use with the URL of a ProductModel or a textual representation of the model identifier. The URL of the ProductModel can be from an external source. It is recommended to additionally provide strong product identifiers via the gtin8/gtin13/gtin14 and mpn properties.",
+      "subPropertyOf": "https://www.omg.org/spec/Commons/Classifiers/isClassifiedBy",
+      "domainIncludes": [
+        "https://schema.org/Product"
+      ],
+      "rangeIncludes": [
+        "https://schema.org/ProductModel",
+        "https://schema.org/Text"
+      ]
+    },
+    "sdo:ProductModel": {
+      "purpose": "model as an entity",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "https://schema.org/ProductModel",
+      "rdf_type": [
+        "http://www.w3.org/2000/01/rdf-schema#Class"
+      ],
+      "label": "ProductModel",
+      "comment": "A datasheet or vendor specification of a product (in the sense of a prototypical description).",
+      "subClassOf": "https://schema.org/Product"
+    },
+    "gr:ProductOrService": {
+      "purpose": "product superclass",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#ProductOrService",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "label": "Product or service",
+      "comment": "The superclass of all classes describing products or services types, either by nature or purpose. Examples for such subclasses are \"TV set\", \"vacuum cleaner\", etc. An instance of this class can be either an actual product or service (gr:Individual), a placeholder instance for unknown instances of a "
+    },
+    "gr:ProductOrServiceModel": {
+      "purpose": "model level",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#ProductOrServiceModel",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "label": "Product or service model",
+      "comment": "A product or service model is a intangible entity that specifies some characteristics of a group of similar, usually mass-produced products, in the sense of a prototype. In case of mass-produced products, there exists a relation gr:hasMakeAndModel between the actual product or service (gr:Individual",
+      "subClassOf": [
+        "http://purl.org/goodrelations/v1#ProductOrService",
+        "http://schema.org/Product"
+      ]
+    },
+    "gr:ActualProductOrServiceInstance": {
+      "purpose": "instance level",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#ActualProductOrServiceInstance",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "label": "Actual product or service instance (DEPRECATED)",
+      "comment": "DEPRECATED - This class is superseded by gr:Individual. Replace all occurrences of gr:ActualProductOrServiceInstance by gr:Individual, if possible.",
+      "subClassOf": "http://purl.org/goodrelations/v1#ProductOrService"
+    },
+    "gr:Offering": {
+      "purpose": "offer",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#Offering",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "label": "Offering",
+      "comment": "An offering represents the public, not necessarily binding, not necessarily exclusive, announcement by a gr:BusinessEntity to provide (or seek) a certain gr:BusinessFunction for a certain gr:ProductOrService to a specified target audience. An offering is specified by the type of product or service o"
+    },
+    "gr:BusinessEntity": {
+      "purpose": "seller",
+      "competency_question": "CQ13",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#BusinessEntity",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "label": "Business entity",
+      "comment": "An instance of this class represents the legal agent making (or seeking) a particular offering. This can be a legal body or a person. A business entity has at least a primary mailing address and contact details. For this, typical address standards (vCard) and location data (geo, WGS84) can be attach"
+    },
+    "gr:hasBrand": {
+      "purpose": "brand relation",
+      "competency_question": "CQ2",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#hasBrand",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "has brand (0..*)",
+      "comment": "This specifies the brand or brands (gr:Brand) associated with a gr:ProductOrService, or the brand or brands maintained by a gr:BusinessEntity.",
+      "domain": "N4e9b64b03ac24acf88437e19b5d0c7e5",
+      "range": "http://purl.org/goodrelations/v1#Brand"
+    },
+    "gr:hasManufacturer": {
+      "purpose": "manufacturer relation",
+      "competency_question": "CQ2",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#hasManufacturer",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "has manufacturer (0..1)",
+      "comment": "This object property links a gr:ProductOrService to the gr:BusinessEntity that produces it. Mostly used with gr:ProductOrServiceModel.",
+      "domain": "Ncc7b967391a345fe87d91e8f5b44f920",
+      "range": "http://purl.org/goodrelations/v1#BusinessEntity"
+    },
+    "gr:color": {
+      "purpose": "colour",
+      "competency_question": "CQ5",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#color",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      ],
+      "label": "color (0..1)",
+      "comment": "The color of the product.",
+      "domain": "N6d611f74d629497f84dbc123d3dc5ae6",
+      "range": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "subPropertyOf": "http://purl.org/goodrelations/v1#datatypeProductOrServiceProperty"
+    },
+    "gr:hasMakeAndModel": {
+      "purpose": "make and model",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#hasMakeAndModel",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "has make and model (0..1)",
+      "comment": "This states that an actual product instance (gr:Individual) or a placeholder instance for multiple, unidentified such instances (gr:SomeItems) is one occurence of a particular gr:ProductOrServiceModel.\n\nExample: myFordT hasMakeAndModel FordT.",
+      "domain": "N8ad8059b755648a0bbcb99c1f611f3df",
+      "range": "http://purl.org/goodrelations/v1#ProductOrServiceModel"
+    },
+    "gr:QuantitativeValue": {
+      "purpose": "quantity with unit",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#QuantitativeValue",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "label": "Quantitative value",
+      "comment": "A quantitative value is a numerical interval that represents the range of a certain gr:quantitativeProductOrServiceProperty in terms of the lower and upper bounds for a particular gr:ProductOrService. It is to be interpreted in combination with the respective unit of measurement. Most quantitative v"
+    },
+    "gr:hasUnitOfMeasurement": {
+      "purpose": "unit",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#hasUnitOfMeasurement",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      ],
+      "label": "has unit of measurement (1..1)",
+      "comment": "The unit of measurement for a gr:QuantitativeValue, a gr:UnitPriceSpecification, or a gr:TypeAndQuantityNode given using the UN/CEFACT Common Code (3 characters).",
+      "domain": "N5d667056e00c4655a0f59bd08af65662",
+      "range": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "gr:width": {
+      "purpose": "width",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#width",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "width (0..1)",
+      "comment": "The width of the gr:ProductOrService.\nTypical unit code(s): CMT for centimeters, INH for inches",
+      "domain": "Nbce8194c5d1a4481959c1f76901541a2",
+      "range": "http://purl.org/goodrelations/v1#QuantitativeValue",
+      "subPropertyOf": "http://purl.org/goodrelations/v1#quantitativeProductOrServiceProperty"
+    },
+    "gr:depth": {
+      "purpose": "depth",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#depth",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "depth (0..1)",
+      "comment": "The depth of the product.\nTypical unit code(s): CMT for centimeters, INH for inches",
+      "domain": "Ncc1dfa7975d14949beac1e5bdedc667c",
+      "range": "http://purl.org/goodrelations/v1#QuantitativeValue",
+      "subPropertyOf": "http://purl.org/goodrelations/v1#quantitativeProductOrServiceProperty"
+    },
+    "gr:height": {
+      "purpose": "height",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#height",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "height (0..1)",
+      "comment": "The height of the product.\nTypical unit code(s): CMT for centimeters, INH for inches",
+      "domain": "Nfba9457a88764f3fbc7c2f36843f8227",
+      "range": "http://purl.org/goodrelations/v1#QuantitativeValue",
+      "subPropertyOf": "http://purl.org/goodrelations/v1#quantitativeProductOrServiceProperty"
+    },
+    "gr:weight": {
+      "purpose": "weight",
+      "competency_question": "CQ18",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#weight",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "label": "weight (0..1)",
+      "comment": "The weight of the gr:ProductOrService.\nTypical unit code(s): GRM for gram, KGM for kilogram, LBR for pound",
+      "domain": "N5e4ce8b90e5246e8bdadd18e1ce879ed",
+      "range": "http://purl.org/goodrelations/v1#QuantitativeValue",
+      "subPropertyOf": "http://purl.org/goodrelations/v1#quantitativeProductOrServiceProperty"
+    },
+    "gr:category": {
+      "purpose": "category",
+      "competency_question": "CQ3",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#category",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      ],
+      "label": "category (0..*)",
+      "comment": "The name of a category to which this gr:ProductOrService, gr:Offering, gr:BusinessEntity, or gr:Location belongs.\n\t\nNote 1: For products, it is better to add an rdf:type statement referring to a GoodRelations-compliant ontology for vertical industries instead, but if you just have a short text label",
+      "domain": "Ncafa02e1b44a49f28ba793aaa016513d",
+      "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+    },
+    "gr:description": {
+      "purpose": "description",
+      "competency_question": "CQ1",
+      "exists": true,
+      "iri": "http://purl.org/goodrelations/v1#description",
+      "rdf_type": [
+        "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      ],
+      "label": "description (0..1)",
+      "comment": "A short textual description of the resource. \n\nThis property is semantically equivalent to rdfs:comment and just meant as a handy shortcut for marking up data.",
+      "domain": "N8323883706934b6996332ccae6b52536",
+      "range": "http://www.w3.org/2000/01/rdf-schema#Literal"
+    }
+  },
+  "summary": {
+    "n_candidates": 50,
+    "n_found": 50,
+    "n_absent": 0,
+    "absent": []
+  }
+}
