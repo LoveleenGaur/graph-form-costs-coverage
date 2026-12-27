@@ -964,14 +964,7 @@
     sdo:sku "B002VPE21A" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B002VPE21A/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B002VPE21A/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/c-erna>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/nero>,
-        <https://w3id.org/mpkg/data/color/noir>,
-        <https://w3id.org/mpkg/data/color/schwarz>,
-        <https://w3id.org/mpkg/data/color/siyah>,
-        <https://w3id.org/mpkg/data/color/zwart> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/8126r94nlnl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/portable_electronic_device_cover> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B002VPE21A/amazon-com> .
@@ -1520,11 +1513,7 @@
     sdo:sku "B006ZT4VA0" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B006ZT4VA0/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B006ZT4VA0/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/schwarz>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/plastic> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/51gztzo5m1l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/portable_electronic_device_stand> ;
@@ -1596,7 +1585,7 @@
     sdo:name "10k Yellow Gold Diamond Accent Heart Pendant Necklace, 18\"" ;
     sdo:productID "B0089LM1R2" ;
     sdo:sku "B0089LM1R2" ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/amarillo> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/yellow> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/metal> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71tmd4jssil> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/finenecklacebraceletanklet> ;
@@ -1871,7 +1860,8 @@
     sdo:sku "B00GAXLIFW" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B00GAXLIFW/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B00GAXLIFW/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/aluminum-steel> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/aluminum>,
+        <https://w3id.org/mpkg/data/material/steel> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61ury22jibl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/outdoor_living> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B00GAXLIFW/amazon-com> .
@@ -2139,9 +2129,9 @@
     sdo:sku "B00Q7OE6JY" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B00Q7OE6JY/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B00Q7OE6JY/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-cotton> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/grey> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-cotton> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/cotton> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/cotton> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71mx-m2ni6l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_bed_and_bath> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B00Q7OE6JY/fresh-amazon-com> .
@@ -2398,8 +2388,7 @@
     sdo:sku "B019QTZDB6" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B019QTZDB6/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B019QTZDB6/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/silver>,
-        <https://w3id.org/mpkg/data/color/כסוף> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/silver> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/metal> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/714jewatijl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/clothes_rack> ;
@@ -2719,7 +2708,7 @@
     sdo:sku "B01MSCUYY2" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B01MSCUYY2/weight> ;
     mpkg:hasFabricType <https://w3id.org/mpkg/data/material/leather> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/grey> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81wd7336rel> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/shoes> ;
@@ -2808,7 +2797,7 @@
     sdo:productID "B01MUCW89X" ;
     sdo:sku "B01MUCW89X" ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B01MUCW89X/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/zinc-alloy> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/zinc> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61vkjjmiaxl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/hardware_handle> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B01MUCW89X/amazon-com> .
@@ -2906,7 +2895,7 @@
     sdo:sku "B06Y61YHGC" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B06Y61YHGC/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B06Y61YHGC/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/synthetic-leather> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/synthetic> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1wxedzqm-l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/portable_electronic_device_cover> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B06Y61YHGC/amazon-com> .
@@ -2999,16 +2988,10 @@
     sdo:weight <https://w3id.org/mpkg/data/quantity/B071J7Q9WM/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B071J7Q9WM/width> ;
     mpkg:hasFabricType <https://w3id.org/mpkg/data/material/fabric> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/grau>,
-        <https://w3id.org/mpkg/data/color/grey>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/رمادي>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric>,
-        <https://w3id.org/mpkg/data/material/wood-synthetic> ;
+        <https://w3id.org/mpkg/data/material/synthetic>,
+        <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1iid5ezuhl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/ottoman> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B071J7Q9WM/amazon-com> .
@@ -3063,12 +3046,7 @@
     sdo:sku "B071LDM8NL" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B071LDM8NL/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B071LDM8NL/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/metal> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71dcr-ay5cl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/light_fixture> ;
@@ -3180,13 +3158,7 @@
     sdo:sku "B0723DGNP6" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B0723DGNP6/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B0723DGNP6/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/braun>,
-        <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/marro-n>,
-        <https://w3id.org/mpkg/data/color/marrom>,
-        <https://w3id.org/mpkg/data/color/חום>,
-        <https://w3id.org/mpkg/data/color/브라운>,
-        <https://w3id.org/mpkg/data/color/棕色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/sisal> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1xnpgiuxzl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/rug> ;
@@ -3255,9 +3227,9 @@
     sdo:weight <https://w3id.org/mpkg/data/quantity/B072JG3WSN/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B072JG3WSN/width> ;
     mpkg:hasFabricType <https://w3id.org/mpkg/data/material/fabric> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/grey> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric>,
-        <https://w3id.org/mpkg/data/material/solid-hardwood-fabric> ;
+        <https://w3id.org/mpkg/data/material/hardwood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1xwpsxkr5l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_furniture_and_decor> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B072JG3WSN/amazon-com> .
@@ -3939,9 +3911,11 @@
     sdo:productID "B074CT3YPL" ;
     sdo:sku "B074CT3YPL" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B074CT3YPL/weight> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/synthetic-real-feathers> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/feathers>,
+        <https://w3id.org/mpkg/data/material/synthetic> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/pink> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/synthetic-real-feathers> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/feathers>,
+        <https://w3id.org/mpkg/data/material/synthetic> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/810gvwynr1l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/handbag> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B074CT3YPL/amazon-com> .
@@ -5068,9 +5042,9 @@
     sdo:name "Amazon Brand - The Fix Women's Mia Pointed-Toe Thigh-High Sock Boot, Black, 9 B US" ;
     sdo:productID "B074JQ1XKP" ;
     sdo:sku "B074JQ1XKP" ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/fabric-or-textile> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/textile> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric-or-textile> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/textile> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/614xaqf83rl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/boot> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B074JQ1XKP/amazon-com> .
@@ -6639,12 +6613,9 @@
     sdo:sku "B075HWBL9Q" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075HWBL9Q/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075HWBL9Q/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/bege>,
-        <https://w3id.org/mpkg/data/color/beige>,
-        <https://w3id.org/mpkg/data/color/חום-בהיר>,
-        <https://w3id.org/mpkg/data/color/بلو-ازور>,
-        <https://w3id.org/mpkg/data/color/베이지>,
-        <https://w3id.org/mpkg/data/color/米色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/beige>,
+        <https://w3id.org/mpkg/data/color/blue>,
+        <https://w3id.org/mpkg/data/color/light-brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/stoneware> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91dyplwizdl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/storage_box> ;
@@ -6864,9 +6835,7 @@
     sdo:sku "B075QFCHLB" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075QFCHLB/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075QFCHLB/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91z7s5g-e3l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/bed> ;
@@ -6931,12 +6900,7 @@
     sdo:sku "B075QKV8MH" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075QKV8MH/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075QKV8MH/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/azul>,
-        <https://w3id.org/mpkg/data/color/blue>,
-        <https://w3id.org/mpkg/data/color/ازرق>,
-        <https://w3id.org/mpkg/data/color/블루>,
-        <https://w3id.org/mpkg/data/color/蓝色>,
-        <https://w3id.org/mpkg/data/color/藍色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blue> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91-gjz-iiil> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/headboard> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B075QKV8MH/amazon-com> .
@@ -6994,7 +6958,8 @@
     sdo:sku "B075X4HZY8" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075X4HZY8/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075X4HZY8/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather-metal> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather>,
+        <https://w3id.org/mpkg/data/material/metal> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91nmp4fgopl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/ottoman> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B075X4HZY8/amazon-com> .
@@ -7140,10 +7105,7 @@
     sdo:sku "B075YLKFB6" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075YLKFB6/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075YLKFB6/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91ojo2sahrl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/picture_frame> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B075YLKFB6/amazon-com> .
@@ -7209,9 +7171,9 @@
     sdo:sku "B075Z1NM6N" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075Z1NM6N/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075Z1NM6N/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/חום> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood-neutral-fabric> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric>,
+        <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81awqggzekl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/bed> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B075Z1NM6N/amazon-com> .
@@ -7267,12 +7229,9 @@
     sdo:sku "B075Z9QB8P" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075Z9QB8P/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075Z9QB8P/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/bege>,
-        <https://w3id.org/mpkg/data/color/beige>,
-        <https://w3id.org/mpkg/data/color/חום-בהיר>,
-        <https://w3id.org/mpkg/data/color/بلو-ازور>,
-        <https://w3id.org/mpkg/data/color/베이지>,
-        <https://w3id.org/mpkg/data/color/米色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/beige>,
+        <https://w3id.org/mpkg/data/color/blue>,
+        <https://w3id.org/mpkg/data/color/light-brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71ldg8rr6zl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/table> ;
@@ -7337,8 +7296,7 @@
     sdo:sku "B075ZBW22K" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B075ZBW22K/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B075ZBW22K/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/חום> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81o3uorg1hl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/shelf> ;
@@ -7559,9 +7517,9 @@
     sdo:productID "B078942444" ;
     sdo:sku "B078942444" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B078942444/weight> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-leather-upper> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/leather> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-leather-upper>,
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather>,
         <https://w3id.org/mpkg/data/material/suede> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71nxjuvldrl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/sandal> ;
@@ -7765,9 +7723,9 @@
     sdo:name "BUTTONED DOWN Men's Classic Silk Pre-Tied Bow Tie, solid wine, One Size" ;
     sdo:productID "B0797K184T" ;
     sdo:sku "B0797K184T" ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-silk> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/silk> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/purple> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-silk> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/silk> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71uaihaal9l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/accessory> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B0797K184T/amazon-com> .
@@ -8423,9 +8381,7 @@
     sdo:sku "B07B4ZFR24" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B4ZFR24/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B4ZFR24/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/fresh-weave-dune> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fresh-weave-dune>,
-        <https://w3id.org/mpkg/data/material/stone> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/stone> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/816mr80ovll> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/bed> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07B4ZFR24/amazon-com> .
@@ -8480,9 +8436,7 @@
     sdo:sku "B07B78G4Q8" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B78G4Q8/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B78G4Q8/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81kss1mgc6l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/table> ;
@@ -8535,12 +8489,7 @@
     sdo:sku "B07B78RCTR" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B78RCTR/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B78RCTR/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/grey>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81sc-1cmgxl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_furniture_and_decor> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07B78RCTR/amazon-com> .
@@ -8593,13 +8542,7 @@
     sdo:sku "B07B79WSKT" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B79WSKT/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B79WSKT/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/marro-n>,
-        <https://w3id.org/mpkg/data/color/marrom>,
-        <https://w3id.org/mpkg/data/color/חום>,
-        <https://w3id.org/mpkg/data/color/بني>,
-        <https://w3id.org/mpkg/data/color/브라운>,
-        <https://w3id.org/mpkg/data/color/棕色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91uhhzzqkpl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/cabinet> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07B79WSKT/amazon-com> .
@@ -8684,9 +8627,7 @@
     sdo:sku "B07B7B5LVF" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B7B5LVF/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B7B5LVF/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/marro-n>,
-        <https://w3id.org/mpkg/data/color/חום> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91-hwnbmsjl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/table> ;
@@ -8741,12 +8682,7 @@
     sdo:sku "B07B7DFR8X" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B7DFR8X/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B7DFR8X/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/gray>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81km8-f21ll> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/desk> ;
@@ -8857,13 +8793,7 @@
     sdo:sku "B07B82PXD8" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07B82PXD8/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07B82PXD8/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/marro-n>,
-        <https://w3id.org/mpkg/data/color/marrom>,
-        <https://w3id.org/mpkg/data/color/חום>,
-        <https://w3id.org/mpkg/data/color/بني>,
-        <https://w3id.org/mpkg/data/color/브라운>,
-        <https://w3id.org/mpkg/data/color/棕色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/710jms-85al> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/table> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07B82PXD8/amazon-com> .
@@ -9120,14 +9050,7 @@
     sdo:productID "B07BMTXJ6B" ;
     sdo:sku "B07BMTXJ6B" ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07BMTXJ6B/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/morado>,
-        <https://w3id.org/mpkg/data/color/purple>,
-        <https://w3id.org/mpkg/data/color/roxa>,
-        <https://w3id.org/mpkg/data/color/violett>,
-        <https://w3id.org/mpkg/data/color/סגול>,
-        <https://w3id.org/mpkg/data/color/بنفسجي>,
-        <https://w3id.org/mpkg/data/color/퍼플>,
-        <https://w3id.org/mpkg/data/color/紫色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/purple> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/b1n-cg9k-js> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/pillow> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07BMTXJ6B/amazon-com> .
@@ -9255,9 +9178,7 @@
     sdo:sku "B07C8WMTZM" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07C8WMTZM/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07C8WMTZM/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/שחור> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/plush> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91bvrqy3yal> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/pillow> ;
@@ -9500,10 +9421,13 @@
     sdo:name "Goodthreads Men's Marled Beanie, Denim, one Size" ;
     sdo:productID "B07D2NPSR9" ;
     sdo:sku "B07D2NPSR9" ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/60-cotton-30-nylon-10-wool> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/azul>,
-        <https://w3id.org/mpkg/data/color/blue> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/60-cotton-30-nylon-10-wool> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/nylon>,
+        <https://w3id.org/mpkg/data/material/wool> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blue> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/nylon>,
+        <https://w3id.org/mpkg/data/material/wool> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91cjxs9pdxl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/hat> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07D2NPSR9/amazon-com> .
@@ -9661,9 +9585,10 @@
     sdo:sku "B07DBB1R1P" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07DBB1R1P/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07DBB1R1P/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/green>,
-        <https://w3id.org/mpkg/data/color/ירוק> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood-polyester-foam> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/green> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/foam>,
+        <https://w3id.org/mpkg/data/material/polyester>,
+        <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/51asmzchawl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/chair> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07DBB1R1P/amazon-com> .
@@ -9731,13 +9656,9 @@
     sdo:sku "B07DBCFNFR" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07DBCFNFR/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07DBCFNFR/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/azul>,
-        <https://w3id.org/mpkg/data/color/blue>,
-        <https://w3id.org/mpkg/data/color/כחול>,
-        <https://w3id.org/mpkg/data/color/블루>,
-        <https://w3id.org/mpkg/data/color/蓝色>,
-        <https://w3id.org/mpkg/data/color/藍色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood-frame-polyester> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blue> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/polyester>,
+        <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81h4n3uvtol> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/headboard> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07DBCFNFR/amazon-com> .
@@ -9895,17 +9816,9 @@
     sdo:sku "B07DBDYYF9" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07DBDYYF9/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07DBDYYF9/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-polyester> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/grau>,
-        <https://w3id.org/mpkg/data/color/grey>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/رمادي>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-polyester>,
-        <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71bb17fpxyl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/pillow> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07DBDYYF9/amazon-com> .
@@ -10025,7 +9938,7 @@
     sdo:sku "B07DBG1XJD" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07DBG1XJD/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07DBG1XJD/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/faux_leather> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71rkmelsjyl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/stool_seating> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07DBG1XJD/amazon-com> .
@@ -10297,8 +10210,8 @@
     sdo:sku "B07DT66Q2X" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07DT66Q2X/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07DT66Q2X/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-polyester> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-polyester> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71jpjnofqgl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_bed_and_bath> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07DT66Q2X/amazon-com> .
@@ -11668,11 +11581,8 @@
     sdo:sku "B07HSDWZ2L" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07HSDWZ2L/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07HSDWZ2L/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/bege>,
-        <https://w3id.org/mpkg/data/color/beige>,
-        <https://w3id.org/mpkg/data/color/חום-בהיר>,
-        <https://w3id.org/mpkg/data/color/베이지>,
-        <https://w3id.org/mpkg/data/color/米色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/beige>,
+        <https://w3id.org/mpkg/data/color/light-brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/stone> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81mx9yw54sl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/stool_seating> ;
@@ -11754,12 +11664,7 @@
     sdo:sku "B07HSGCNGT" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07HSGCNGT/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07HSGCNGT/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/gray>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91pasey2wxl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/cabinet> ;
@@ -11993,15 +11898,12 @@
     sdo:sku "B07HZ65QC6" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07HZ65QC6/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07HZ65QC6/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/95-polyester-5-nylon> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blanco>,
-        <https://w3id.org/mpkg/data/color/branco>,
-        <https://w3id.org/mpkg/data/color/white>,
-        <https://w3id.org/mpkg/data/color/לבן>,
-        <https://w3id.org/mpkg/data/color/하얀색>,
-        <https://w3id.org/mpkg/data/color/白色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/95-polyester-5-nylon>,
-        <https://w3id.org/mpkg/data/material/hardwood> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/nylon>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/white> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/hardwood>,
+        <https://w3id.org/mpkg/data/material/nylon>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81ixjyt-ykl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/sofa> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07HZ65QC6/amazon-com> .
@@ -12087,16 +11989,12 @@
     sdo:sku "B07HZ6BJVN" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07HZ6BJVN/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07HZ6BJVN/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/95-polyester-5-nylon> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/ivory>,
-        <https://w3id.org/mpkg/data/color/marfi-l>,
-        <https://w3id.org/mpkg/data/color/marfim>,
-        <https://w3id.org/mpkg/data/color/שנהב>,
-        <https://w3id.org/mpkg/data/color/عاجي>,
-        <https://w3id.org/mpkg/data/color/아이보리>,
-        <https://w3id.org/mpkg/data/color/象牙色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/95-polyester-5-nylon>,
-        <https://w3id.org/mpkg/data/material/hardwood> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/nylon>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/ivory> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/hardwood>,
+        <https://w3id.org/mpkg/data/material/nylon>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/811ya0mqk0l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/sofa> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07HZ6BJVN/amazon-com> .
@@ -12299,9 +12197,11 @@
     sdo:sku "B07JKJSJ8G" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07JKJSJ8G/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07JKJSJ8G/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/front-cover-63-cotton-37-polyester-back-cover-100-polyester-insert-100-cotton-st> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/multi> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/front-cover-63-cotton-37-polyester-back-cover-100-polyester-insert-100-cotton-st> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1ysljlatel> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/pillow> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07JKJSJ8G/amazon-com> .
@@ -12380,15 +12280,13 @@
     sdo:sku "B07JL5PLPN" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07JL5PLPN/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07JL5PLPN/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/solid-fabric-100-cotton-pattern-fabric-74-cotton-26-polyester-inner-liner-100-po> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/solid-fabric-100-cotton-pattern-fabric-74-cotton-26-polyester-inner-liner-100-po> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/fabric>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/fabric>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81jb-gcckrl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_bed_and_bath> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07JL5PLPN/amazon-com> .
@@ -12473,15 +12371,11 @@
     sdo:productID "B07JLSSWM6" ;
     sdo:sku "B07JLSSWM6" ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07JLSSWM6/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/front-cover-100-high-uv-polyester-back-cover-100-polypropylene-stuffing-100-poly> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/azul>,
-        <https://w3id.org/mpkg/data/color/blue>,
-        <https://w3id.org/mpkg/data/color/כחול>,
-        <https://w3id.org/mpkg/data/color/ازرق>,
-        <https://w3id.org/mpkg/data/color/블루>,
-        <https://w3id.org/mpkg/data/color/蓝色>,
-        <https://w3id.org/mpkg/data/color/藍色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/front-cover-100-high-uv-polyester-back-cover-100-polypropylene-stuffing-100-poly> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/polyester>,
+        <https://w3id.org/mpkg/data/material/polypropylene> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blue> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/polyester>,
+        <https://w3id.org/mpkg/data/material/polypropylene> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1-s2mdbkvl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/pillow> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07JLSSWM6/amazon-com> .
@@ -12516,8 +12410,8 @@
     sdo:sku "B07JM1QT91" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07JM1QT91/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07JM1QT91/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-cotton> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-cotton> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/cotton> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/cotton> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91cscixpd2l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_bed_and_bath> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07JM1QT91/amazon-com> .
@@ -12559,9 +12453,13 @@
     sdo:sku "B07JXDPKBQ" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07JXDPKBQ/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07JXDPKBQ/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/cover-100-cotton-insert-100-cotton-stuffing-100-polyester-trim-detail-100-acryli> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/acrylic>,
+        <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/beige> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/cover-100-cotton-insert-100-cotton-stuffing-100-polyester-trim-detail-100-acryli> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/acrylic>,
+        <https://w3id.org/mpkg/data/material/cotton>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/91s9bh2e0il> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/pillow> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07JXDPKBQ/amazon-com> .
@@ -12608,9 +12506,14 @@
     sdo:sku "B07K12WN6V" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07K12WN6V/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07K12WN6V/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/iron-laminate-metal-particleboard> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/iron-laminate-metal-particleboard>,
-        <https://w3id.org/mpkg/data/material/metal> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/iron>,
+        <https://w3id.org/mpkg/data/material/laminate>,
+        <https://w3id.org/mpkg/data/material/metal>,
+        <https://w3id.org/mpkg/data/material/particleboard> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/iron>,
+        <https://w3id.org/mpkg/data/material/laminate>,
+        <https://w3id.org/mpkg/data/material/metal>,
+        <https://w3id.org/mpkg/data/material/particleboard> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81tam-c-7al> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/furniture> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07K12WN6V/amazon-com> .
@@ -12914,15 +12817,12 @@
     sdo:sku "B07KSJRMC6" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07KSJRMC6/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07KSJRMC6/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-polyester> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/bege>,
-        <https://w3id.org/mpkg/data/color/beige>,
-        <https://w3id.org/mpkg/data/color/חום-בהיר>,
-        <https://w3id.org/mpkg/data/color/بلو-ازور>,
-        <https://w3id.org/mpkg/data/color/베이지>,
-        <https://w3id.org/mpkg/data/color/米色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-polyester>,
-        <https://w3id.org/mpkg/data/material/linen> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/polyester> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/beige>,
+        <https://w3id.org/mpkg/data/color/blue>,
+        <https://w3id.org/mpkg/data/color/light-brown> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/linen>,
+        <https://w3id.org/mpkg/data/material/polyester> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81cvnqcflll> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/headboard> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07KSJRMC6/amazon-com> .
@@ -13255,7 +13155,7 @@
     sdo:sku "B07M7MN85B" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07M7MN85B/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07M7MN85B/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/solid-pine> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/pine> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/51cxhzwoiml> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/headboard> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07M7MN85B/amazon-com> .
@@ -13384,7 +13284,7 @@
     sdo:sku "B07MJJX1F1" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07MJJX1F1/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07MJJX1F1/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/solid-pine> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/pine> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/411ajwje4zl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/headboard> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07MJJX1F1/amazon-com> .
@@ -13530,10 +13430,9 @@
     sdo:productID "B07MVZGJWK" ;
     sdo:sku "B07MVZGJWK" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07MVZGJWK/weight> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/100-leather> ;
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/leather> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/multi> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/100-leather>,
-        <https://w3id.org/mpkg/data/material/leather> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61bq-dtcenl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/sandal> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07MVZGJWK/amazon-com> .
@@ -14093,13 +13992,7 @@
     sdo:sku "B07PBZVP6Z" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07PBZVP6Z/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07PBZVP6Z/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/azul>,
-        <https://w3id.org/mpkg/data/color/blue>,
-        <https://w3id.org/mpkg/data/color/כחול>,
-        <https://w3id.org/mpkg/data/color/ازرق>,
-        <https://w3id.org/mpkg/data/color/블루>,
-        <https://w3id.org/mpkg/data/color/蓝色>,
-        <https://w3id.org/mpkg/data/color/藍色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blue> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/812ezawxqcl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/sofa> ;
@@ -14217,14 +14110,7 @@
     sdo:sku "B07QB8JPXM" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QB8JPXM/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QB8JPXM/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/azul>,
-        <https://w3id.org/mpkg/data/color/blau>,
-        <https://w3id.org/mpkg/data/color/blue>,
-        <https://w3id.org/mpkg/data/color/כחול>,
-        <https://w3id.org/mpkg/data/color/ازرق>,
-        <https://w3id.org/mpkg/data/color/블루>,
-        <https://w3id.org/mpkg/data/color/蓝色>,
-        <https://w3id.org/mpkg/data/color/藍色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/blue> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wool> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/a1jgfvbboyl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/rug> ;
@@ -14472,8 +14358,7 @@
     sdo:sku "B07QDNQMQY" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QDNQMQY/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QDNQMQY/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/grey>,
-        <https://w3id.org/mpkg/data/color/gris> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81aag7hdcsl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/bench> ;
@@ -14639,12 +14524,9 @@
     sdo:sku "B07QFRSMYB" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QFRSMYB/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QFRSMYB/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/bege>,
-        <https://w3id.org/mpkg/data/color/beige>,
-        <https://w3id.org/mpkg/data/color/חום-בהיר>,
-        <https://w3id.org/mpkg/data/color/بلو-ازور>,
-        <https://w3id.org/mpkg/data/color/베이지>,
-        <https://w3id.org/mpkg/data/color/米色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/beige>,
+        <https://w3id.org/mpkg/data/color/blue>,
+        <https://w3id.org/mpkg/data/color/light-brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81qoidgw3ll> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/headboard> ;
@@ -14731,13 +14613,7 @@
     sdo:sku "B07QFRT4NM" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QFRT4NM/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QFRT4NM/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/grey>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/رمادي>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81sfpen9-il> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/stool_seating> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07QFRT4NM/amazon-com> .
@@ -14853,12 +14729,7 @@
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QGG3PP7/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QGG3PP7/width> ;
     mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/green>,
-        <https://w3id.org/mpkg/data/color/verde>,
-        <https://w3id.org/mpkg/data/color/ירוק>,
-        <https://w3id.org/mpkg/data/color/جريه-مارل>,
-        <https://w3id.org/mpkg/data/color/그린>,
-        <https://w3id.org/mpkg/data/color/綠色>,
-        <https://w3id.org/mpkg/data/color/绿色> ;
+        <https://w3id.org/mpkg/data/color/x-9d2120b1f8aa> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/stone> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81rbzy2dugl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/planter> ;
@@ -14897,12 +14768,7 @@
     sdo:sku "B07QGWNJ96" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QGWNJ96/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QGWNJ96/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/cinza>,
-        <https://w3id.org/mpkg/data/color/grey>,
-        <https://w3id.org/mpkg/data/color/gris>,
-        <https://w3id.org/mpkg/data/color/אפור>,
-        <https://w3id.org/mpkg/data/color/그레이>,
-        <https://w3id.org/mpkg/data/color/灰色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gray> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81qjmcqa1vl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/stool_seating> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07QGWNJ96/amazon-com> .
@@ -15021,13 +14887,8 @@
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07QHYF1PP/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07QHYF1PP/width> ;
     mpkg:hasFabricType <https://w3id.org/mpkg/data/material/leather> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/amarelo>,
-        <https://w3id.org/mpkg/data/color/amarillo>,
-        <https://w3id.org/mpkg/data/color/yellow>,
-        <https://w3id.org/mpkg/data/color/צהוב>,
-        <https://w3id.org/mpkg/data/color/옐로우>,
-        <https://w3id.org/mpkg/data/color/黃色>,
-        <https://w3id.org/mpkg/data/color/黄色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/x-7adc004af8ad>,
+        <https://w3id.org/mpkg/data/color/yellow> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/leather>,
         <https://w3id.org/mpkg/data/material/wood> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/81fkgebbjal> ;
@@ -15324,13 +15185,7 @@
     sdo:sku "B07RFQXZY9" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07RFQXZY9/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07RFQXZY9/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/7131s0plarl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07RFQXZY9/amazon-com> .
@@ -15414,13 +15269,7 @@
     sdo:sku "B07RFQY14M" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07RFQY14M/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07RFQY14M/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71saxekyrxl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07RFQY14M/amazon-com> .
@@ -15532,9 +15381,7 @@
     sdo:sku "B07RL1V7CZ" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07RL1V7CZ/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07RL1V7CZ/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/اسود> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61mzprh-bpl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07RL1V7CZ/amazon-com> .
@@ -15639,15 +15486,8 @@
     sdo:sku "B07SQWPC7Z" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07SQWPC7Z/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07SQWPC7Z/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/no> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/no>,
-        <https://w3id.org/mpkg/data/material/steel> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/steel> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71bye48ekpl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/bed> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07SQWPC7Z/amazon-com> .
@@ -15947,7 +15787,7 @@
     sdo:sku "B07TC3P1WT" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07TC3P1WT/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07TC3P1WT/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/rubber-wood> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/rubber> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/51v72d3mo7l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/teaching_equipment> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07TC3P1WT/amazon-com> .
@@ -15983,7 +15823,7 @@
     sdo:sku "B07TC3PK12" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07TC3PK12/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07TC3PK12/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/rubber-wood> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/rubber> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61lq34m7fhl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/teaching_equipment> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07TC3PK12/amazon-com> .
@@ -16178,8 +16018,7 @@
     sdo:sku "B07VTSPZ6Z" ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07VTSPZ6Z/width> ;
     mpkg:discardedListing <https://w3id.org/mpkg/data/listing/B07VTSPZ6Z/amazon-in> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71akwm-ym-l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/computer_add_on> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07VTSPZ6Z/amazon-com> .
@@ -16742,7 +16581,7 @@
     sdo:sku "B07X6V94ZQ" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B07X6V94ZQ/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B07X6V94ZQ/width> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/bond-paper> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/paper> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71khnnku6cl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/label> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B07X6V94ZQ/amazon-com> .
@@ -17692,13 +17531,7 @@
     sdo:weight <https://w3id.org/mpkg/data/quantity/B082L7ZMZP/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B082L7ZMZP/width> ;
     mpkg:hasFabricType <https://w3id.org/mpkg/data/material/fabric> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown>,
-        <https://w3id.org/mpkg/data/color/marro-n>,
-        <https://w3id.org/mpkg/data/color/marrom>,
-        <https://w3id.org/mpkg/data/color/חום>,
-        <https://w3id.org/mpkg/data/color/بني>,
-        <https://w3id.org/mpkg/data/color/브라운>,
-        <https://w3id.org/mpkg/data/color/棕色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/brown> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/fabric> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/713gxcxkx3l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/ottoman> ;
@@ -17733,14 +17566,7 @@
     sdo:productID "B082MXDF82" ;
     sdo:sku "B082MXDF82" ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B082MXDF82/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/schwarz>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/919zulkyx4l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/electric_fan> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B082MXDF82/amazon-com> .
@@ -17826,13 +17652,7 @@
     sdo:sku "B0831P1J17" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B0831P1J17/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B0831P1J17/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black>,
-        <https://w3id.org/mpkg/data/color/negro>,
-        <https://w3id.org/mpkg/data/color/preto>,
-        <https://w3id.org/mpkg/data/color/שחור>,
-        <https://w3id.org/mpkg/data/color/اسود>,
-        <https://w3id.org/mpkg/data/color/블랙>,
-        <https://w3id.org/mpkg/data/color/黑色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/black> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/71ebq-m--l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/planter> ;
     mpkg:retainedListing <https://w3id.org/mpkg/data/listing/B0831P1J17/amazon-com> .
@@ -18145,11 +17965,7 @@
     sdo:sku "B084HV5LK3" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B084HV5LK3/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B084HV5LK3/width> ;
-    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/dourado>,
-        <https://w3id.org/mpkg/data/color/gold>,
-        <https://w3id.org/mpkg/data/color/ذهبي>,
-        <https://w3id.org/mpkg/data/color/골드>,
-        <https://w3id.org/mpkg/data/color/金色> ;
+    mpkg:hasNormalizedColor <https://w3id.org/mpkg/data/color/gold> ;
     mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/metal> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61ddrqhha7l> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/home_mirror> ;
@@ -18539,8 +18355,9 @@
     sdo:sku "B0879YBV6G" ;
     sdo:weight <https://w3id.org/mpkg/data/quantity/B0879YBV6G/weight> ;
     sdo:width <https://w3id.org/mpkg/data/quantity/B0879YBV6G/width> ;
-    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/95-plastic-5-metal> ;
-    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/95-plastic-5-metal>,
+    mpkg:hasFabricType <https://w3id.org/mpkg/data/material/metal>,
+        <https://w3id.org/mpkg/data/material/plastic> ;
+    mpkg:hasNormalizedMaterial <https://w3id.org/mpkg/data/material/metal>,
         <https://w3id.org/mpkg/data/material/plastic> ;
     mpkg:hasPrimaryImage <https://w3id.org/mpkg/data/image/61ulzutkdpl> ;
     mpkg:hasProductType <https://w3id.org/mpkg/data/type/office_products> ;
@@ -33721,134 +33538,17 @@ mpkg:sourceField a owl:DatatypeProperty ;
 <https://w3id.org/mpkg/data/brand/wfm> a sdo:Brand ;
     sdo:name "WFM" .
 
-<https://w3id.org/mpkg/data/color/amarelo> a mpkg:NormalizedColor ;
-    skos:prefLabel "Amarelo"@en .
-
-<https://w3id.org/mpkg/data/color/blanco> a mpkg:NormalizedColor ;
-    skos:prefLabel "Blanco"@en .
-
-<https://w3id.org/mpkg/data/color/blau> a mpkg:NormalizedColor ;
-    skos:prefLabel "Blau"@en .
-
-<https://w3id.org/mpkg/data/color/branco> a mpkg:NormalizedColor ;
-    skos:prefLabel "Branco"@en .
-
-<https://w3id.org/mpkg/data/color/braun> a mpkg:NormalizedColor ;
-    skos:prefLabel "Braun"@en .
-
-<https://w3id.org/mpkg/data/color/c-erna> a mpkg:NormalizedColor ;
-    skos:prefLabel "černá"@en .
-
-<https://w3id.org/mpkg/data/color/dourado> a mpkg:NormalizedColor ;
-    skos:prefLabel "Dourado"@en .
-
 <https://w3id.org/mpkg/data/color/ivory> a mpkg:NormalizedColor ;
-    skos:prefLabel "Ivory"@en .
-
-<https://w3id.org/mpkg/data/color/marfi-l> a mpkg:NormalizedColor ;
-    skos:prefLabel "Marfíl"@en .
-
-<https://w3id.org/mpkg/data/color/marfim> a mpkg:NormalizedColor ;
-    skos:prefLabel "Marfim"@en .
-
-<https://w3id.org/mpkg/data/color/morado> a mpkg:NormalizedColor ;
-    skos:prefLabel "Morado"@en .
-
-<https://w3id.org/mpkg/data/color/nero> a mpkg:NormalizedColor ;
-    skos:prefLabel "Nero"@en .
-
-<https://w3id.org/mpkg/data/color/noir> a mpkg:NormalizedColor ;
-    skos:prefLabel "Noir"@en .
-
-<https://w3id.org/mpkg/data/color/roxa> a mpkg:NormalizedColor ;
-    skos:prefLabel "Roxa"@en .
+    skos:prefLabel "ivory"@en .
 
 <https://w3id.org/mpkg/data/color/silver> a mpkg:NormalizedColor ;
-    skos:prefLabel "Silver"@en .
+    skos:prefLabel "silver"@en .
 
-<https://w3id.org/mpkg/data/color/siyah> a mpkg:NormalizedColor ;
-    skos:prefLabel "Siyah"@en .
-
-<https://w3id.org/mpkg/data/color/verde> a mpkg:NormalizedColor ;
-    skos:prefLabel "Verde"@en .
-
-<https://w3id.org/mpkg/data/color/violett> a mpkg:NormalizedColor ;
-    skos:prefLabel "Violett"@en .
-
-<https://w3id.org/mpkg/data/color/yellow> a mpkg:NormalizedColor ;
-    skos:prefLabel "Yellow"@en .
-
-<https://w3id.org/mpkg/data/color/zwart> a mpkg:NormalizedColor ;
-    skos:prefLabel "zwart"@en .
-
-<https://w3id.org/mpkg/data/color/כסוף> a mpkg:NormalizedColor ;
-    skos:prefLabel "כסוף"@en .
-
-<https://w3id.org/mpkg/data/color/לבן> a mpkg:NormalizedColor ;
-    skos:prefLabel "לבן"@en .
-
-<https://w3id.org/mpkg/data/color/סגול> a mpkg:NormalizedColor ;
-    skos:prefLabel "סגול"@en .
-
-<https://w3id.org/mpkg/data/color/צהוב> a mpkg:NormalizedColor ;
-    skos:prefLabel "צהוב"@en .
-
-<https://w3id.org/mpkg/data/color/שנהב> a mpkg:NormalizedColor ;
-    skos:prefLabel "שנהב"@en .
-
-<https://w3id.org/mpkg/data/color/بنفسجي> a mpkg:NormalizedColor ;
-    skos:prefLabel "بنفسجي"@en .
-
-<https://w3id.org/mpkg/data/color/جريه-مارل> a mpkg:NormalizedColor ;
-    skos:prefLabel "جريه مارل"@en .
-
-<https://w3id.org/mpkg/data/color/ذهبي> a mpkg:NormalizedColor ;
-    skos:prefLabel "ذهبي"@en .
-
-<https://w3id.org/mpkg/data/color/عاجي> a mpkg:NormalizedColor ;
-    skos:prefLabel "عاجي"@en .
-
-<https://w3id.org/mpkg/data/color/골드> a mpkg:NormalizedColor ;
-    skos:prefLabel "골드"@en .
-
-<https://w3id.org/mpkg/data/color/그린> a mpkg:NormalizedColor ;
-    skos:prefLabel "그린"@en .
-
-<https://w3id.org/mpkg/data/color/아이보리> a mpkg:NormalizedColor ;
-    skos:prefLabel "아이보리"@en .
-
-<https://w3id.org/mpkg/data/color/옐로우> a mpkg:NormalizedColor ;
+<https://w3id.org/mpkg/data/color/x-7adc004af8ad> a mpkg:NormalizedColor ;
     skos:prefLabel "옐로우"@en .
 
-<https://w3id.org/mpkg/data/color/퍼플> a mpkg:NormalizedColor ;
-    skos:prefLabel "퍼플"@en .
-
-<https://w3id.org/mpkg/data/color/하얀색> a mpkg:NormalizedColor ;
-    skos:prefLabel "하얀색"@en .
-
-<https://w3id.org/mpkg/data/color/白色> a mpkg:NormalizedColor ;
-    skos:prefLabel "白色"@en .
-
-<https://w3id.org/mpkg/data/color/紫色> a mpkg:NormalizedColor ;
-    skos:prefLabel "紫色"@en .
-
-<https://w3id.org/mpkg/data/color/綠色> a mpkg:NormalizedColor ;
-    skos:prefLabel "綠色"@en .
-
-<https://w3id.org/mpkg/data/color/绿色> a mpkg:NormalizedColor ;
-    skos:prefLabel "绿色"@en .
-
-<https://w3id.org/mpkg/data/color/象牙色> a mpkg:NormalizedColor ;
-    skos:prefLabel "象牙色"@en .
-
-<https://w3id.org/mpkg/data/color/金色> a mpkg:NormalizedColor ;
-    skos:prefLabel "金色"@en .
-
-<https://w3id.org/mpkg/data/color/黃色> a mpkg:NormalizedColor ;
-    skos:prefLabel "黃色"@en .
-
-<https://w3id.org/mpkg/data/color/黄色> a mpkg:NormalizedColor ;
-    skos:prefLabel "黄色"@en .
+<https://w3id.org/mpkg/data/color/x-9d2120b1f8aa> a mpkg:NormalizedColor ;
+    skos:prefLabel "جريه مارل"@en .
 
 <https://w3id.org/mpkg/data/image/21blwws1r-l> a sdo:ImageObject ;
     sdo:identifier "21BLwwS1r+L" .
@@ -40693,14 +40393,8 @@ mpkg:sourceField a owl:DatatypeProperty ;
     sdo:areaServed "US" ;
     sdo:name "amazon.com" .
 
-<https://w3id.org/mpkg/data/material/aluminum-steel> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Aluminum/ Steel"@en .
-
-<https://w3id.org/mpkg/data/material/bond-paper> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "bond paper"@en .
-
 <https://w3id.org/mpkg/data/material/brass> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Brass"@en .
+    skos:prefLabel "brass"@en .
 
 <https://w3id.org/mpkg/data/material/canvas> a mpkg:NormalizedMaterial ;
     skos:prefLabel "canvas"@en .
@@ -40708,17 +40402,11 @@ mpkg:sourceField a owl:DatatypeProperty ;
 <https://w3id.org/mpkg/data/material/clay> a mpkg:NormalizedMaterial ;
     skos:prefLabel "clay"@en .
 
-<https://w3id.org/mpkg/data/material/cotton> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Cotton"@en .
-
-<https://w3id.org/mpkg/data/material/faux_leather> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "faux_leather"@en .
+<https://w3id.org/mpkg/data/material/foam> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "foam"@en .
 
 <https://w3id.org/mpkg/data/material/gold> a mpkg:NormalizedMaterial ;
     skos:prefLabel "gold"@en .
-
-<https://w3id.org/mpkg/data/material/leather-metal> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "leather/ metal"@en .
 
 <https://w3id.org/mpkg/data/material/microfiber> a mpkg:NormalizedMaterial ;
     skos:prefLabel "microfiber"@en .
@@ -40730,7 +40418,7 @@ mpkg:sourceField a owl:DatatypeProperty ;
     skos:prefLabel "oak"@en .
 
 <https://w3id.org/mpkg/data/material/pla> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "PLA"@en .
+    skos:prefLabel "pla"@en .
 
 <https://w3id.org/mpkg/data/material/plush> a mpkg:NormalizedMaterial ;
     skos:prefLabel "plush"@en .
@@ -40738,35 +40426,11 @@ mpkg:sourceField a owl:DatatypeProperty ;
 <https://w3id.org/mpkg/data/material/sisal> a mpkg:NormalizedMaterial ;
     skos:prefLabel "sisal"@en .
 
-<https://w3id.org/mpkg/data/material/solid-hardwood-fabric> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Solid Hardwood/Fabric"@en .
-
-<https://w3id.org/mpkg/data/material/steel> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Steel"@en .
-
 <https://w3id.org/mpkg/data/material/suede> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Suede"@en .
+    skos:prefLabel "suede"@en .
 
-<https://w3id.org/mpkg/data/material/synthetic-leather> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "synthetic leather"@en .
-
-<https://w3id.org/mpkg/data/material/wood-frame-polyester> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Wood frame; Polyester"@en .
-
-<https://w3id.org/mpkg/data/material/wood-neutral-fabric> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Wood; Neutral fabric"@en .
-
-<https://w3id.org/mpkg/data/material/wood-polyester-foam> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Wood/ Polyester/ Foam"@en .
-
-<https://w3id.org/mpkg/data/material/wood-synthetic> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Wood /synthetic"@en .
-
-<https://w3id.org/mpkg/data/material/wool> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "wool"@en .
-
-<https://w3id.org/mpkg/data/material/zinc-alloy> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Zinc Alloy"@en .
+<https://w3id.org/mpkg/data/material/zinc> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "zinc"@en .
 
 <https://w3id.org/mpkg/data/node/2021-03> a skos:Concept ;
     skos:broader <https://w3id.org/mpkg/data/node/archive> ;
@@ -47374,23 +47038,17 @@ mpkg:hasPrimaryImage a owl:ObjectProperty ;
 <https://w3id.org/mpkg/data/brand/wild-kratts> a sdo:Brand ;
     sdo:name "Wild Kratts" .
 
-<https://w3id.org/mpkg/data/color/amarillo> a mpkg:NormalizedColor ;
-    skos:prefLabel "Amarillo"@en .
-
 <https://w3id.org/mpkg/data/color/gold> a mpkg:NormalizedColor ;
-    skos:prefLabel "Gold"@en .
-
-<https://w3id.org/mpkg/data/color/grau> a mpkg:NormalizedColor ;
-    skos:prefLabel "Grau"@en .
+    skos:prefLabel "gold"@en .
 
 <https://w3id.org/mpkg/data/color/pink> a mpkg:NormalizedColor ;
-    skos:prefLabel "Pink"@en .
+    skos:prefLabel "pink"@en .
 
 <https://w3id.org/mpkg/data/color/purple> a mpkg:NormalizedColor ;
-    skos:prefLabel "Purple"@en .
+    skos:prefLabel "purple"@en .
 
-<https://w3id.org/mpkg/data/color/ירוק> a mpkg:NormalizedColor ;
-    skos:prefLabel "ירוק"@en .
+<https://w3id.org/mpkg/data/color/yellow> a mpkg:NormalizedColor ;
+    skos:prefLabel "yellow"@en .
 
 <https://w3id.org/mpkg/data/image/311a-e7-gcl> a sdo:ImageObject ;
     sdo:identifier "311A+e7-GcL" .
@@ -48622,95 +48280,62 @@ mpkg:hasPrimaryImage a owl:ObjectProperty ;
 <https://w3id.org/mpkg/data/image/b1n-cg9k-js> a sdo:ImageObject ;
     sdo:identifier "B1N+cg9k-jS" .
 
-<https://w3id.org/mpkg/data/material/100-leather> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "100% Leather"@en .
-
-<https://w3id.org/mpkg/data/material/100-leather-upper> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "100% Leather Upper"@en .
-
-<https://w3id.org/mpkg/data/material/100-silk> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "100% Silk"@en .
-
-<https://w3id.org/mpkg/data/material/60-cotton-30-nylon-10-wool> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "60% Cotton, 30% Nylon, 10% Wool"@en .
-
-<https://w3id.org/mpkg/data/material/95-plastic-5-metal> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "95% Plastic, 5% Metal"@en .
+<https://w3id.org/mpkg/data/material/acrylic> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "acrylic"@en .
 
 <https://w3id.org/mpkg/data/material/alloy-steel> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Alloy Steel"@en .
+    skos:prefLabel "alloy steel"@en .
 
 <https://w3id.org/mpkg/data/material/cast-iron> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Cast Iron"@en .
+    skos:prefLabel "cast iron"@en .
 
 <https://w3id.org/mpkg/data/material/ceramic> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Ceramic"@en .
-
-<https://w3id.org/mpkg/data/material/cover-100-cotton-insert-100-cotton-stuffing-100-polyester-trim-detail-100-acryli> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Cover: 100% Cotton; Insert: 100% Cotton; Stuffing: 100% Polyester; Trim Detail: 100% Acrylic"@en .
+    skos:prefLabel "ceramic"@en .
 
 <https://w3id.org/mpkg/data/material/engineered-wood> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Engineered Wood"@en .
-
-<https://w3id.org/mpkg/data/material/fabric-or-textile> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Fabric or Textile"@en .
+    skos:prefLabel "engineered wood"@en .
 
 <https://w3id.org/mpkg/data/material/faux-leather> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Faux Leather"@en .
+    skos:prefLabel "faux leather"@en .
 
-<https://w3id.org/mpkg/data/material/fresh-weave-dune> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Fresh Weave Dune"@en .
-
-<https://w3id.org/mpkg/data/material/front-cover-100-high-uv-polyester-back-cover-100-polypropylene-stuffing-100-poly> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Front Cover: 100% High Uv Polyester; Back Cover: 100% Polypropylene; Stuffing: 100% Polyester"@en .
-
-<https://w3id.org/mpkg/data/material/front-cover-63-cotton-37-polyester-back-cover-100-polyester-insert-100-cotton-st> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Front Cover: 63% Cotton, 37% Polyester. Back Cover: 100% Polyester. Insert: 100% Cotton. Stuffing: 100% Polyester."@en .
+<https://w3id.org/mpkg/data/material/feathers> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "feathers"@en .
 
 <https://w3id.org/mpkg/data/material/glass> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Glass"@en,
-        "glass"@en .
+    skos:prefLabel "glass"@en .
 
-<https://w3id.org/mpkg/data/material/iron-laminate-metal-particleboard> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Iron, Laminate, Metal, Particleboard"@en .
+<https://w3id.org/mpkg/data/material/laminate> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "laminate"@en .
 
 <https://w3id.org/mpkg/data/material/linen> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Linen"@en .
+    skos:prefLabel "linen"@en .
 
-<https://w3id.org/mpkg/data/material/no> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "No"@en .
+<https://w3id.org/mpkg/data/material/particleboard> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "particleboard"@en .
 
-<https://w3id.org/mpkg/data/material/paper> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Paper"@en,
-        "paper"@en .
+<https://w3id.org/mpkg/data/material/pine> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "pine"@en .
+
+<https://w3id.org/mpkg/data/material/polypropylene> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "polypropylene"@en .
 
 <https://w3id.org/mpkg/data/material/rattan> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Rattan"@en .
+    skos:prefLabel "rattan"@en .
 
-<https://w3id.org/mpkg/data/material/rubber-wood> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "rubber wood"@en .
+<https://w3id.org/mpkg/data/material/rubber> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "rubber"@en .
 
-<https://w3id.org/mpkg/data/material/solid-fabric-100-cotton-pattern-fabric-74-cotton-26-polyester-inner-liner-100-po> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Solid Fabric: 100% Cotton; Pattern Fabric: 74% Cotton, 26% Polyester; Inner Liner: 100% Polyester"@en .
+<https://w3id.org/mpkg/data/material/silk> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "silk"@en .
 
-<https://w3id.org/mpkg/data/material/solid-pine> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Solid pine"@en .
-
-<https://w3id.org/mpkg/data/material/synthetic> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "synthetic"@en .
-
-<https://w3id.org/mpkg/data/material/synthetic-real-feathers> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Synthetic/Real Feathers"@en .
+<https://w3id.org/mpkg/data/material/steel> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "steel"@en .
 
 <https://w3id.org/mpkg/data/material/teak> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Teak"@en .
-
-<https://w3id.org/mpkg/data/material/textile> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Textile"@en .
+    skos:prefLabel "teak"@en .
 
 <https://w3id.org/mpkg/data/material/wicker> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Wicker"@en,
-        "wicker"@en .
+    skos:prefLabel "wicker"@en .
 
 <https://w3id.org/mpkg/data/node/accent-furniture> a skos:Concept ;
     skos:broader <https://w3id.org/mpkg/data/node/furniture> ;
@@ -49069,39 +48694,19 @@ mpkg:hasPrimaryImage a owl:ObjectProperty ;
     sdo:name "Amazon Essentials" .
 
 <https://w3id.org/mpkg/data/color/green> a mpkg:NormalizedColor ;
-    skos:prefLabel "Green"@en .
-
-<https://w3id.org/mpkg/data/color/schwarz> a mpkg:NormalizedColor ;
-    skos:prefLabel "Schwarz"@en .
-
-<https://w3id.org/mpkg/data/color/بني> a mpkg:NormalizedColor ;
-    skos:prefLabel "بني"@en .
-
-<https://w3id.org/mpkg/data/color/رمادي> a mpkg:NormalizedColor ;
-    skos:prefLabel "رمادي"@en .
+    skos:prefLabel "green"@en .
 
 <https://w3id.org/mpkg/data/image/71-omau7khl> a sdo:ImageObject ;
     sdo:identifier "71+omau7khL" .
 
-<https://w3id.org/mpkg/data/material/aluminum> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Aluminum"@en,
-        "aluminum"@en .
-
-<https://w3id.org/mpkg/data/material/hardwood> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Hardwood"@en,
-        "hardwood"@en .
-
-<https://w3id.org/mpkg/data/material/iron> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Iron"@en,
-        "iron"@en .
-
-<https://w3id.org/mpkg/data/material/plastic> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Plastic"@en,
-        "plastic"@en .
+<https://w3id.org/mpkg/data/material/paper> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "paper"@en .
 
 <https://w3id.org/mpkg/data/material/stoneware> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Stoneware"@en,
-        "stoneware"@en .
+    skos:prefLabel "stoneware"@en .
+
+<https://w3id.org/mpkg/data/material/wool> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "wool"@en .
 
 <https://w3id.org/mpkg/data/node/beans-peas> a skos:Concept ;
     skos:broader <https://w3id.org/mpkg/data/node/canned-jarred-packaged-foods>,
@@ -49259,30 +48864,8 @@ mpkg:DerivationMethod a owl:Class ;
 <https://w3id.org/mpkg/data/brand/fresh> a sdo:Brand ;
     sdo:name "Fresh" .
 
-<https://w3id.org/mpkg/data/color/gray> a mpkg:NormalizedColor ;
-    skos:prefLabel "Gray"@en,
-        "Gray "@en .
-
-<https://w3id.org/mpkg/data/color/marrom> a mpkg:NormalizedColor ;
-    skos:prefLabel "Marrom"@en .
-
 <https://w3id.org/mpkg/data/color/multi> a mpkg:NormalizedColor ;
-    skos:prefLabel "Multi"@en .
-
-<https://w3id.org/mpkg/data/color/כחול> a mpkg:NormalizedColor ;
-    skos:prefLabel "כחול"@en .
-
-<https://w3id.org/mpkg/data/color/ازرق> a mpkg:NormalizedColor ;
-    skos:prefLabel "ازرق"@en .
-
-<https://w3id.org/mpkg/data/color/بلو-ازور> a mpkg:NormalizedColor ;
-    skos:prefLabel "بلو ازور"@en .
-
-<https://w3id.org/mpkg/data/color/브라운> a mpkg:NormalizedColor ;
-    skos:prefLabel "브라운"@en .
-
-<https://w3id.org/mpkg/data/color/棕色> a mpkg:NormalizedColor ;
-    skos:prefLabel "棕色"@en .
+    skos:prefLabel "multi"@en .
 
 <https://w3id.org/mpkg/data/image/515arggp5ml> a sdo:ImageObject ;
     sdo:identifier "515aRgGp5mL" .
@@ -49299,20 +48882,20 @@ mpkg:DerivationMethod a owl:Class ;
 <https://w3id.org/mpkg/data/image/81i0lfaf-hl> a sdo:ImageObject ;
     sdo:identifier "81I0lfaf-HL" .
 
-<https://w3id.org/mpkg/data/material/100-cotton> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "100% Cotton"@en,
-        "100% cotton"@en .
+<https://w3id.org/mpkg/data/material/aluminum> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "aluminum"@en .
 
-<https://w3id.org/mpkg/data/material/95-polyester-5-nylon> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "95% Polyester, 5% Nylon"@en .
+<https://w3id.org/mpkg/data/material/hardwood> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "hardwood"@en .
 
-<https://w3id.org/mpkg/data/material/polyester> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Polyester"@en,
-        "polyester"@en .
+<https://w3id.org/mpkg/data/material/plastic> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "plastic"@en .
 
 <https://w3id.org/mpkg/data/material/pvc> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Pvc"@en,
-        "pvc"@en .
+    skos:prefLabel "pvc"@en .
+
+<https://w3id.org/mpkg/data/material/textile> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "textile"@en .
 
 <https://w3id.org/mpkg/data/node/canned-jarred-packaged-foods> a skos:Concept ;
     skos:broader <https://w3id.org/mpkg/data/node/pantry-staples> ;
@@ -49429,29 +49012,11 @@ mpkg:DerivationMethod a owl:Class ;
 <https://w3id.org/mpkg/data/brand/the-fix> a sdo:Brand ;
     sdo:name "The Fix" .
 
-<https://w3id.org/mpkg/data/color/bege> a mpkg:NormalizedColor ;
-    skos:prefLabel "Bege"@en .
+<https://w3id.org/mpkg/data/color/light-brown> a mpkg:NormalizedColor ;
+    skos:prefLabel "light brown"@en .
 
-<https://w3id.org/mpkg/data/color/marro-n> a mpkg:NormalizedColor ;
-    skos:prefLabel "Marrón"@en .
-
-<https://w3id.org/mpkg/data/color/חום-בהיר> a mpkg:NormalizedColor ;
-    skos:prefLabel "חום בהיר"@en .
-
-<https://w3id.org/mpkg/data/color/베이지> a mpkg:NormalizedColor ;
-    skos:prefLabel "베이지"@en .
-
-<https://w3id.org/mpkg/data/color/블루> a mpkg:NormalizedColor ;
-    skos:prefLabel "블루"@en .
-
-<https://w3id.org/mpkg/data/color/米色> a mpkg:NormalizedColor ;
-    skos:prefLabel "米色"@en .
-
-<https://w3id.org/mpkg/data/color/蓝色> a mpkg:NormalizedColor ;
-    skos:prefLabel "蓝色"@en .
-
-<https://w3id.org/mpkg/data/color/藍色> a mpkg:NormalizedColor ;
-    skos:prefLabel "藍色"@en .
+<https://w3id.org/mpkg/data/material/iron> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "iron"@en .
 
 <https://w3id.org/mpkg/data/node/accessories> a skos:Concept ;
     skos:broader <https://w3id.org/mpkg/data/node/gymnastics>,
@@ -49532,19 +49097,17 @@ mpkg:DerivationMethod a owl:Class ;
 <https://w3id.org/mpkg/data/brand/wickedly-prime> a sdo:Brand ;
     sdo:name "Wickedly Prime" .
 
-<https://w3id.org/mpkg/data/color/azul> a mpkg:NormalizedColor ;
-    skos:prefLabel "Azul"@en .
-
 <https://w3id.org/mpkg/data/color/white> a mpkg:NormalizedColor ;
-    skos:prefLabel "White"@en,
-        "white"@en .
+    skos:prefLabel "white"@en .
 
-<https://w3id.org/mpkg/data/material/100-polyester> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "100% Polyester"@en .
+<https://w3id.org/mpkg/data/material/nylon> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "nylon"@en .
 
 <https://w3id.org/mpkg/data/material/stone> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Stone"@en,
-        "stone"@en .
+    skos:prefLabel "stone"@en .
+
+<https://w3id.org/mpkg/data/material/synthetic> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "synthetic"@en .
 
 <https://w3id.org/mpkg/data/node/frozen> a skos:Concept ;
     skos:prefLabel "Frozen"@en .
@@ -49729,77 +49292,34 @@ mpkg:DerivationMethod a owl:Class ;
     sdo:name "Happy Belly" .
 
 <https://w3id.org/mpkg/data/color/beige> a mpkg:NormalizedColor ;
-    skos:prefLabel "Beige"@en .
-
-<https://w3id.org/mpkg/data/color/blue> a mpkg:NormalizedColor ;
-    skos:prefLabel "Blue"@en .
-
-<https://w3id.org/mpkg/data/color/cinza> a mpkg:NormalizedColor ;
-    skos:prefLabel "Cinza"@en .
-
-<https://w3id.org/mpkg/data/color/preto> a mpkg:NormalizedColor ;
-    skos:prefLabel "Preto"@en,
-        "preto"@en .
-
-<https://w3id.org/mpkg/data/color/חום> a mpkg:NormalizedColor ;
-    skos:prefLabel "חום"@en .
-
-<https://w3id.org/mpkg/data/color/그레이> a mpkg:NormalizedColor ;
-    skos:prefLabel "그레이"@en .
-
-<https://w3id.org/mpkg/data/color/블랙> a mpkg:NormalizedColor ;
-    skos:prefLabel "블랙"@en .
-
-<https://w3id.org/mpkg/data/color/灰色> a mpkg:NormalizedColor ;
-    skos:prefLabel "灰色"@en .
+    skos:prefLabel "beige"@en .
 
 <https://w3id.org/mpkg/data/image/81tp5uabhbl> a sdo:ImageObject ;
     sdo:identifier "81tp5UABhbL" .
 
-<https://w3id.org/mpkg/data/color/אפור> a mpkg:NormalizedColor ;
-    skos:prefLabel "אפור"@en .
-
-<https://w3id.org/mpkg/data/color/黑色> a mpkg:NormalizedColor ;
-    skos:prefLabel "黑色"@en .
-
 <https://w3id.org/mpkg/data/node/furniture> a skos:Concept ;
     skos:prefLabel "Furniture"@en .
-
-<https://w3id.org/mpkg/data/color/grey> a mpkg:NormalizedColor ;
-    skos:prefLabel "Grey"@en .
-
-<https://w3id.org/mpkg/data/color/gris> a mpkg:NormalizedColor ;
-    skos:prefLabel "Gris"@en .
 
 <https://w3id.org/mpkg/data/node/pantry-staples> a skos:Concept ;
     skos:prefLabel "Pantry Staples"@en .
 
-<https://w3id.org/mpkg/data/color/שחור> a mpkg:NormalizedColor ;
-    skos:prefLabel "שחור"@en .
-
 <https://w3id.org/mpkg/data/image/71jphuf7zsl> a sdo:ImageObject ;
     sdo:identifier "71jPhuf7zsL" .
 
-<https://w3id.org/mpkg/data/material/fabric> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Fabric"@en,
-        "fabric"@en .
-
-<https://w3id.org/mpkg/data/material/leather> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Leather"@en,
-        "leather"@en .
-
-<https://w3id.org/mpkg/data/color/negro> a mpkg:NormalizedColor ;
-    skos:prefLabel "Negro"@en .
-
-<https://w3id.org/mpkg/data/color/اسود> a mpkg:NormalizedColor ;
-    skos:prefLabel "اسود"@en .
+<https://w3id.org/mpkg/data/color/blue> a mpkg:NormalizedColor ;
+    skos:prefLabel "blue"@en .
 
 <https://w3id.org/mpkg/data/brand/amazon-collection-アマソ-ンコレクション> a sdo:Brand ;
     sdo:name "Amazon Collection(アマゾンコレクション)" .
 
-<https://w3id.org/mpkg/data/material/wood> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Wood"@en,
-        "wood"@en .
+<https://w3id.org/mpkg/data/color/gray> a mpkg:NormalizedColor ;
+    skos:prefLabel "gray"@en .
+
+<https://w3id.org/mpkg/data/material/cotton> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "cotton"@en .
+
+<https://w3id.org/mpkg/data/material/fabric> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "fabric"@en .
 
 <https://w3id.org/mpkg/data/brand/whole-foods-market> a sdo:Brand ;
     sdo:name "WHOLE FOODS MARKET",
@@ -49814,12 +49334,22 @@ mpkg:DerivationMethod a owl:Class ;
 <https://w3id.org/mpkg/data/image/41qfikk-rfl> a sdo:ImageObject ;
     sdo:identifier "41QFIKK+rFL" .
 
+<https://w3id.org/mpkg/data/material/leather> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "leather"@en .
+
 <https://w3id.org/mpkg/data/color/brown> a mpkg:NormalizedColor ;
-    skos:prefLabel "Brown"@en,
-        "brown"@en .
+    skos:prefLabel "brown"@en .
+
+<https://w3id.org/mpkg/data/material/wood> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "wood"@en .
 
 <https://w3id.org/mpkg/data/brand/solimo> a sdo:Brand ;
     sdo:name "Solimo" .
+
+mpkg:NormalizedColor a owl:Class ;
+    rdfs:label "Normalised colour"@en ;
+    rdfs:comment "A normalised colour concept, distinct from the surface colour string. Supports CQ5 and CQ6."@en ;
+    rdfs:subClassOf skos:Concept .
 
 <https://w3id.org/mpkg/data/image/71zseqabegl> a sdo:ImageObject ;
     sdo:identifier "71ZSeQAbeGL" .
@@ -49827,13 +49357,14 @@ mpkg:DerivationMethod a owl:Class ;
 <https://w3id.org/mpkg/data/brand/ravenna-home> a sdo:Brand ;
     sdo:name "Ravenna Home" .
 
+<https://w3id.org/mpkg/data/material/polyester> a mpkg:NormalizedMaterial ;
+    skos:prefLabel "polyester"@en .
+
 <https://w3id.org/mpkg/data/material/metal> a mpkg:NormalizedMaterial ;
-    skos:prefLabel "Metal"@en,
-        "metal"@en .
+    skos:prefLabel "metal"@en .
 
 <https://w3id.org/mpkg/data/color/black> a mpkg:NormalizedColor ;
-    skos:prefLabel "Black"@en,
-        "black"@en .
+    skos:prefLabel "black"@en .
 
 <https://w3id.org/mpkg/data/image/51m39mbawdl> a sdo:ImageObject ;
     sdo:identifier "51M39MBAwDL" .
@@ -49854,18 +49385,13 @@ mpkg:Inferred a mpkg:DerivationMethod ;
 <https://w3id.org/mpkg/data/brand/365-everyday-value> a sdo:Brand ;
     sdo:name "365 Everyday Value" .
 
-<https://w3id.org/mpkg/data/brand/amazonbasics> a sdo:Brand ;
-    sdo:name "AmazonBasics" .
-
 mpkg:NormalizedMaterial a owl:Class ;
     rdfs:label "Normalised material"@en ;
     rdfs:comment "A normalised material concept. Supports CQ7 and CQ8."@en ;
     rdfs:subClassOf skos:Concept .
 
-mpkg:NormalizedColor a owl:Class ;
-    rdfs:label "Normalised colour"@en ;
-    rdfs:comment "A normalised colour concept, distinct from the surface colour string. Supports CQ5 and CQ6."@en ;
-    rdfs:subClassOf skos:Concept .
+<https://w3id.org/mpkg/data/brand/amazonbasics> a sdo:Brand ;
+    sdo:name "AmazonBasics" .
 
 mpkg:ProductType a owl:Class ;
     rdfs:label "Product type"@en ;
