@@ -1,0 +1,169 @@
+{
+  "generated_utc": "2026-08-30T23:07:27.913674+00:00",
+  "n_products": 400,
+  "n_triples": 42753,
+  "note": "product_coverage is the number of DISTINCT products carrying at least one value; this is the figure to cite. occurrences is the raw triple count and is NOT a rate.",
+  "properties": {
+    "item name": {
+      "iri": "https://schema.org/name",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 400,
+      "occurrences_per_covered_product": 1.0
+    },
+    "brand": {
+      "iri": "https://schema.org/brand",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 400,
+      "occurrences_per_covered_product": 1.0
+    },
+    "product type": {
+      "iri": "https://w3id.org/mpkg/ontology#hasProductType",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 400,
+      "occurrences_per_covered_product": 1.0
+    },
+    "schema category text": {
+      "iri": "https://schema.org/category",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 400,
+      "occurrences_per_covered_product": 1.0
+    },
+    "primary image": {
+      "iri": "https://w3id.org/mpkg/ontology#hasPrimaryImage",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 400,
+      "occurrences_per_covered_product": 1.0
+    },
+    "any image": {
+      "iri": "https://schema.org/image",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 2252,
+      "occurrences_per_covered_product": 5.63
+    },
+    "description (bullets)": {
+      "iri": "https://schema.org/description",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 2006,
+      "occurrences_per_covered_product": 5.01
+    },
+    "keywords": {
+      "iri": "https://schema.org/keywords",
+      "product_coverage_n": 359,
+      "product_coverage_rate": 0.8975,
+      "occurrences": 6000,
+      "occurrences_per_covered_product": 16.71
+    },
+    "colour surface string": {
+      "iri": "https://schema.org/color",
+      "product_coverage_n": 179,
+      "product_coverage_rate": 0.4475,
+      "occurrences": 179,
+      "occurrences_per_covered_product": 1.0
+    },
+    "colour normalised": {
+      "iri": "https://w3id.org/mpkg/ontology#hasNormalizedColor",
+      "product_coverage_n": 91,
+      "product_coverage_rate": 0.2275,
+      "occurrences": 314,
+      "occurrences_per_covered_product": 3.45
+    },
+    "material surface": {
+      "iri": "https://schema.org/material",
+      "product_coverage_n": 115,
+      "product_coverage_rate": 0.2875,
+      "occurrences": 115,
+      "occurrences_per_covered_product": 1.0
+    },
+    "material normalised": {
+      "iri": "https://w3id.org/mpkg/ontology#hasNormalizedMaterial",
+      "product_coverage_n": 130,
+      "product_coverage_rate": 0.325,
+      "occurrences": 146,
+      "occurrences_per_covered_product": 1.12
+    },
+    "fabric type": {
+      "iri": "https://w3id.org/mpkg/ontology#hasFabricType",
+      "product_coverage_n": 33,
+      "product_coverage_rate": 0.0825,
+      "occurrences": 33,
+      "occurrences_per_covered_product": 1.0
+    },
+    "height": {
+      "iri": "https://schema.org/height",
+      "product_coverage_n": 303,
+      "product_coverage_rate": 0.7575,
+      "occurrences": 303,
+      "occurrences_per_covered_product": 1.0
+    },
+    "width": {
+      "iri": "https://schema.org/width",
+      "product_coverage_n": 303,
+      "product_coverage_rate": 0.7575,
+      "occurrences": 303,
+      "occurrences_per_covered_product": 1.0
+    },
+    "depth (from length)": {
+      "iri": "https://schema.org/depth",
+      "product_coverage_n": 303,
+      "product_coverage_rate": 0.7575,
+      "occurrences": 303,
+      "occurrences_per_covered_product": 1.0
+    },
+    "weight": {
+      "iri": "https://schema.org/weight",
+      "product_coverage_n": 303,
+      "product_coverage_rate": 0.7575,
+      "occurrences": 303,
+      "occurrences_per_covered_product": 1.0
+    },
+    "attribute assertions": {
+      "iri": "https://schema.org/additionalProperty",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 2115,
+      "occurrences_per_covered_product": 5.29
+    },
+    "retained listing": {
+      "iri": "https://w3id.org/mpkg/ontology#retainedListing",
+      "product_coverage_n": 400,
+      "product_coverage_rate": 1.0,
+      "occurrences": 400,
+      "occurrences_per_covered_product": 1.0
+    },
+    "discarded listing": {
+      "iri": "https://w3id.org/mpkg/ontology#discardedListing",
+      "product_coverage_n": 9,
+      "product_coverage_rate": 0.0225,
+      "occurrences": 10,
+      "occurrences_per_covered_product": 1.11
+    },
+    "review": {
+      "iri": "https://schema.org/review",
+      "product_coverage_n": 0,
+      "product_coverage_rate": 0.0,
+      "occurrences": 0,
+      "occurrences_per_covered_product": 0
+    }
+  },
+  "correction": {
+    "field": "color_normalized",
+    "population_report_value": 0.9025,
+    "population_report_meaning": "occurrences divided by product count",
+    "correct_product_coverage": 0.2275,
+    "correct_product_count": 91
+  },
+  "h4": {
+    "products_with_fabric_type": 33,
+    "products_with_asserted_material": 115,
+    "recovery_population": 15,
+    "inferred_material_links": 33,
+    "note": "recovery_population is the H4 figure. inferred_material_links counts every fabric-derived material link including products that already asserted a material, and is NOT the recovery figure."
+  }
+}

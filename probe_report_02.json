@@ -1,0 +1,332 @@
+{
+  "generated_utc": "2026-08-30T22:04:11.366611+00:00",
+  "abo_corpus": {
+    "n_records": 147702,
+    "n_unique_item_ids": 145615,
+    "n_shards": 16,
+    "field_fill_rate": {
+      "item_id": 1.0,
+      "item_name": 1.0,
+      "product_type": 1.0,
+      "country": 1.0,
+      "marketplace": 1.0,
+      "domain_name": 1.0,
+      "brand": 0.9996,
+      "main_image_id": 0.9961,
+      "node": 0.9529,
+      "other_image_id": 0.9342,
+      "bullet_point": 0.8908,
+      "item_keywords": 0.8583,
+      "model_number": 0.8401,
+      "color": 0.7866,
+      "item_weight": 0.719,
+      "model_name": 0.5523,
+      "material": 0.3628,
+      "item_dimensions": 0.2934,
+      "style": 0.2924,
+      "color_code": 0.1235,
+      "spin_id": 0.0557,
+      "fabric_type": 0.0555,
+      "3dmodel_id": 0.0539,
+      "model_year": 0.0526,
+      "item_shape": 0.0343,
+      "pattern": 0.0311,
+      "product_description": 0.0287,
+      "finish_type": 0.0104
+    },
+    "n_distinct_product_types": 576,
+    "product_type_top40": {
+      "CELLULAR_PHONE_CASE": 64853,
+      "SHOES": 12965,
+      "GROCERY": 6546,
+      "HOME": 5264,
+      "HOME_BED_AND_BATH": 3082,
+      "HOME_FURNITURE_AND_DECOR": 2255,
+      "CHAIR": 2100,
+      "BOOT": 2009,
+      "SANDAL": 1845,
+      "FINERING": 1540,
+      "HEALTH_PERSONAL_CARE": 1449,
+      "FINENECKLACEBRACELETANKLET": 1377,
+      "ACCESSORY": 1362,
+      "SOFA": 1199,
+      "OFFICE_PRODUCTS": 1152,
+      "FINEEARRING": 1137,
+      "PET_SUPPLIES": 1064,
+      "SPORTING_GOODS": 972,
+      "TABLE": 936,
+      "HARDWARE_HANDLE": 860,
+      "RUG": 817,
+      "HANDBAG": 792,
+      "LIGHT_BULB": 756,
+      "KITCHEN": 706,
+      "HAT": 655,
+      "EARRING": 645,
+      "OUTDOOR_LIVING": 635,
+      "WALL_ART": 599,
+      "JANITORIAL_SUPPLY": 579,
+      "LIGHT_FIXTURE": 544,
+      "LAMP": 544,
+      "FLAT_SHEET": 476,
+      "NECKLACE": 457,
+      "BEAUTY": 452,
+      "SUITCASE": 429,
+      "SAFETY_SUPPLY": 416,
+      "OTTOMAN": 403,
+      "STOOL_SEATING": 393,
+      "BISS": 390,
+      "DRINKING_CUP": 380
+    },
+    "per_shard_concentration": {
+      "listings_0.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4444,
+        "n_types": 335
+      },
+      "listings_1.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4374,
+        "n_types": 365
+      },
+      "listings_2.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4367,
+        "n_types": 350
+      },
+      "listings_3.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4393,
+        "n_types": 352
+      },
+      "listings_4.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4319,
+        "n_types": 346
+      },
+      "listings_5.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4462,
+        "n_types": 357
+      },
+      "listings_6.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4372,
+        "n_types": 342
+      },
+      "listings_7.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4336,
+        "n_types": 331
+      },
+      "listings_8.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4409,
+        "n_types": 347
+      },
+      "listings_9.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4374,
+        "n_types": 337
+      },
+      "listings_a.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4416,
+        "n_types": 346
+      },
+      "listings_b.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4459,
+        "n_types": 350
+      },
+      "listings_c.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4453,
+        "n_types": 358
+      },
+      "listings_d.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4346,
+        "n_types": 359
+      },
+      "listings_e.json.gz": {
+        "n": 9232,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.43,
+        "n_types": 350
+      },
+      "listings_f.json.gz": {
+        "n": 9222,
+        "top_type": "CELLULAR_PHONE_CASE",
+        "top_share": 0.4429,
+        "n_types": 341
+      }
+    },
+    "readme_excerpt": "# Amazon Berkeley Objects (c) by Amazon.com\n\n[Amazon Berkeley Objects](https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/index.html)\nis a collection of product listings with multilingual metadata, catalog\nimagery, high-quality 3d models with materials and parts, and benchmarks derived\nfrom that data.\n\n## License\n\nThis work is licensed under the Creative Commons Attribution 4.0 International\nPublic License. To obtain a copy of the full license, see LICENSE-CC-BY-4.0.txt,\nvisit [CreativeCommons.org](https://creativecommons.org/licenses/by/4.0/)\nor send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.\n\nUnder the following terms:\n\n  * Attribution \u2014 You must give appropriate credit, provide a link to the\n    license, and indicate if changes were made. You may do so in any reasonable\n    manner, but not in any way that suggests the licensor endorses you or your\n    use.\n\n  * No additional restrictions \u2014 You may not apply legal terms or technological\n    measures that legally restrict others from doing anything the license\n    permits.\n    \n## Attribution\n\nCredit for the data, including all images and 3d models, must be given to:\n\n> Amazon.com\n\nCredit for building the dataset, archives and benchmark sets must be given to:\n\n> Matthieu Guillaumin (Amazon.com), Thomas Dideriksen (Amazon.com),\n> Kenan Deng (Amazon.com), Himanshu Arora (Amazon.com),\n> Jasmine Collins (UC Berkeley) and Jitendra Malik (UC Berkeley)\n\n## Description\n\nThe `listings/` directory and `abo-listings.tar` archive are made of the\nfollowing files:\n\n  * `LICENSE-CC-BY-4.0.txt` - The License file. You must read, agree and\n    comply to the License before using the Amazon Berkeley Objects data.\n\n  * `listings/metadata/listings_<i>.json.gz` - Product description and metadata.\n    Each of the 16 files is encoded with UTF-8 and gzip-compressed. Each line of\n    the decompressed files corresponds to one product as a JSON object (see\n    http://ndjson.org/ or https://jsonlines.org/ ). Each product JSON object\n    (a.k.a dictionary) has any number of the following keys:\n    \n    - `brand`\n        - Content: Brand name\n        - Format: `[{ \"language_tag\": <str>, \"value\": <str> }, ...]`\n    - `bullet_point`\n        - Content: Important features of the products\n        - Format: `[{ \"language_tag\": <str>, \"value\": <str> }, ...]`\n    - `color`\n        - Content: Color of the product as text\n        - Format: `[{\"language_tag\": <str>, \"standardized_values\": [<str>],\n          \"value\": <str>}, ...]`\n    - `color_code`\n        - Content: Color of the product as HTML color code\n        - Format: `[<str>, ...]`\n    - `country`\n        - Content: Country of the marketplace, as an\n          [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)\n          code\n        - Format: `<str>`\n    - `domain_name`\n        - Content: Domain name of the marketplace where the product is found.\n          A product listing in this collection is uniquely identified by\n     "
+  },
+  "linkage": {
+    "asin2category": {
+      "file_mb": 1246.8,
+      "n_keys": 35393189,
+      "n_abo_ids": 145615,
+      "n_overlap": 18279,
+      "overlap_rate_of_abo": 0.1255,
+      "overlap_examples": [
+        "B00005041Y",
+        "B00005B2AE",
+        "B000063CB3",
+        "B000066RVM",
+        "B0000B35D3",
+        "B0002XK05A",
+        "B0006Q5UQ2",
+        "B0006Q5UT4",
+        "B0006Q5UUI",
+        "B0006Q5UY4",
+        "B0007OIDKS",
+        "B0009BOE8E",
+        "B0009BOEKW",
+        "B0009BOEO8",
+        "B0009JRWR6"
+      ],
+      "category_distribution_of_overlap": {
+        "Grocery and Gourmet Food": 3893,
+        "Home and Kitchen": 3576,
+        "Clothing Shoes and Jewelry": 3117,
+        "Tools and Home Improvement": 1868,
+        "Health and Household": 1649,
+        "Electronics": 717,
+        "Patio Lawn and Garden": 583,
+        "Office Products": 572,
+        "Sports and Outdoors": 351,
+        "Beauty and Personal Care": 350,
+        "Industrial and Scientific": 341,
+        "Unknown": 261,
+        "Baby Products": 199,
+        "Cell Phones and Accessories": 155,
+        "Pet Supplies": 149,
+        "Automotive": 140,
+        "Video Games": 84,
+        "Musical Instruments": 76,
+        "Toys and Games": 64,
+        "Amazon Fashion": 50
+      }
+    },
+    "child_asin": {
+      "raw/review_categories/Cell_Phones_and_Accessories.jsonl": {
+        "fields": [
+          "rating",
+          "title",
+          "text",
+          "images",
+          "asin",
+          "parent_asin",
+          "user_id",
+          "timestamp",
+          "helpful_vote",
+          "verified_purchase"
+        ],
+        "n_child_ids": 108379,
+        "n_parent_ids": 94531,
+        "n_overlap_child": 136,
+        "n_overlap_parent": 86,
+        "overlap_child_examples": [
+          "B002VPE1NO",
+          "B002VPE1OI",
+          "B003Y74AZW",
+          "B003Z0D6US",
+          "B004GCJEZU",
+          "B004I8WD6E",
+          "B004I8WD7S",
+          "B00511PS3C",
+          "B005CG2ATQ",
+          "B008ULX012"
+        ]
+      },
+      "raw/review_categories/Clothing_Shoes_and_Jewelry.jsonl": {
+        "fields": [
+          "rating",
+          "title",
+          "text",
+          "images",
+          "asin",
+          "parent_asin",
+          "user_id",
+          "timestamp",
+          "helpful_vote",
+          "verified_purchase"
+        ],
+        "n_child_ids": 180893,
+        "n_parent_ids": 137566,
+        "n_overlap_child": 565,
+        "n_overlap_parent": 325,
+        "overlap_child_examples": [
+          "B0000B35D3",
+          "B0009KNC5Q",
+          "B000MFF89G",
+          "B000MFGN68",
+          "B000MFGN6I",
+          "B000MFGN8G",
+          "B000MFIFO6",
+          "B000NGJ43K",
+          "B000NGKLOQ",
+          "B000NGMNL0"
+        ]
+      }
+    },
+    "review_dir_listing": [
+      "raw/meta_categories/meta_All_Beauty.jsonl",
+      "raw/meta_categories/meta_Amazon_Fashion.jsonl",
+      "raw/meta_categories/meta_Appliances.jsonl",
+      "raw/meta_categories/meta_Arts_Crafts_and_Sewing.jsonl",
+      "raw/meta_categories/meta_Automotive.jsonl",
+      "raw/meta_categories/meta_Baby_Products.jsonl",
+      "raw/meta_categories/meta_Beauty_and_Personal_Care.jsonl",
+      "raw/meta_categories/meta_Books.jsonl",
+      "raw/meta_categories/meta_CDs_and_Vinyl.jsonl",
+      "raw/meta_categories/meta_Cell_Phones_and_Accessories.jsonl",
+      "raw/meta_categories/meta_Clothing_Shoes_and_Jewelry.jsonl",
+      "raw/meta_categories/meta_Digital_Music.jsonl",
+      "raw/meta_categories/meta_Electronics.jsonl",
+      "raw/meta_categories/meta_Gift_Cards.jsonl",
+      "raw/meta_categories/meta_Grocery_and_Gourmet_Food.jsonl",
+      "raw/meta_categories/meta_Handmade_Products.jsonl",
+      "raw/meta_categories/meta_Health_and_Household.jsonl",
+      "raw/meta_categories/meta_Health_and_Personal_Care.jsonl",
+      "raw/meta_categories/meta_Home_and_Kitchen.jsonl",
+      "raw/meta_categories/meta_Industrial_and_Scientific.jsonl",
+      "raw/meta_categories/meta_Kindle_Store.jsonl",
+      "raw/meta_categories/meta_Magazine_Subscriptions.jsonl",
+      "raw/meta_categories/meta_Movies_and_TV.jsonl",
+      "raw/meta_categories/meta_Musical_Instruments.jsonl",
+      "raw/meta_categories/meta_Office_Products.jsonl",
+      "raw/meta_categories/meta_Patio_Lawn_and_Garden.jsonl",
+      "raw/meta_categories/meta_Pet_Supplies.jsonl",
+      "raw/meta_categories/meta_Software.jsonl",
+      "raw/meta_categories/meta_Sports_and_Outdoors.jsonl",
+      "raw/meta_categories/meta_Subscription_Boxes.jsonl",
+      "raw/meta_categories/meta_Tools_and_Home_Improvement.jsonl",
+      "raw/meta_categories/meta_Toys_and_Games.jsonl",
+      "raw/meta_categories/meta_Unknown.jsonl",
+      "raw/meta_categories/meta_Video_Games.jsonl",
+      "raw/review_categories/All_Beauty.jsonl",
+      "raw/review_categories/Amazon_Fashion.jsonl",
+      "raw/review_categories/Appliances.jsonl",
+      "raw/review_categories/Arts_Crafts_and_Sewing.jsonl",
+      "raw/review_categories/Automotive.jsonl",
+      "raw/review_categories/Baby_Products.jsonl"
+    ]
+  }
+}

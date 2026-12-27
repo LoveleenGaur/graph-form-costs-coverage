@@ -1,0 +1,142 @@
+{
+  "generated_utc": "2026-08-31T09:14:41.580964+00:00",
+  "n_products": 400,
+  "prompts_identical": 1,
+  "prompts_differing": 399,
+  "graph_contributions": {
+    "normalised_colour_any": 91,
+    "normalised_colour_differs_from_raw": 56,
+    "material_recovered_from_fabric": 15,
+    "parent_category_available": 379,
+    "union_testable": 388,
+    "union_testable_rate": 0.97
+  },
+  "lines_added_by_graph": {
+    "product type": 379,
+    "depth": 303,
+    "colour (normalised)": 91,
+    "material": 64,
+    "weight": 17,
+    "width": 11,
+    "height": 10
+  },
+  "lines_lost_by_graph": {
+    "product type": 379,
+    "length": 303,
+    "color": 179,
+    "style": 119,
+    "shape": 38,
+    "fabric": 33,
+    "weight": 17,
+    "material": 17,
+    "finish": 13,
+    "width": 11,
+    "height": 10,
+    "pattern": 8
+  },
+  "examples": [
+    {
+      "item_id": "B000063CB3",
+      "identical": false,
+      "n_added": 1,
+      "n_removed": 1,
+      "added": [
+        "product type: outdoor_living (category: conversation sets)"
+      ],
+      "removed": [
+        "product type: outdoor_living"
+      ]
+    },
+    {
+      "item_id": "B000BIU1XC",
+      "identical": false,
+      "n_added": 1,
+      "n_removed": 1,
+      "added": [
+        "product type: bench (category: benches)"
+      ],
+      "removed": [
+        "product type: bench"
+      ]
+    },
+    {
+      "item_id": "B000BIVK5A",
+      "identical": false,
+      "n_added": 2,
+      "n_removed": 2,
+      "added": [
+        "colour (normalised): brown",
+        "product type: chair (category: chairs)"
+      ],
+      "removed": [
+        "color: brown",
+        "product type: chair"
+      ]
+    },
+    {
+      "item_id": "B000BIXAPI",
+      "identical": false,
+      "n_added": 1,
+      "n_removed": 1,
+      "added": [
+        "product type: outdoor_living (category: conversation sets)"
+      ],
+      "removed": [
+        "product type: outdoor_living"
+      ]
+    },
+    {
+      "item_id": "B000BJMHYC",
+      "identical": false,
+      "n_added": 1,
+      "n_removed": 1,
+      "added": [
+        "product type: bench (category: benches)"
+      ],
+      "removed": [
+        "product type: bench"
+      ]
+    },
+    {
+      "item_id": "B000FUM4Z4",
+      "identical": false,
+      "n_added": 2,
+      "n_removed": 2,
+      "added": [
+        "depth: 22 inches",
+        "product type: kitchen (category: cookware sets)"
+      ],
+      "removed": [
+        "length: 22 inches",
+        "product type: kitchen"
+      ]
+    },
+    {
+      "item_id": "B000FVXQTQ",
+      "identical": false,
+      "n_added": 1,
+      "n_removed": 1,
+      "added": [
+        "product type: kitchen (category: cookware sets)"
+      ],
+      "removed": [
+        "product type: kitchen"
+      ]
+    },
+    {
+      "item_id": "B000H7EATS",
+      "identical": false,
+      "n_added": 2,
+      "n_removed": 3,
+      "added": [
+        "colour (normalised): gray",
+        "product type: table (category: dining tables)"
+      ],
+      "removed": [
+        "color: grey",
+        "product type: table",
+        "shape: square"
+      ]
+    }
+  ]
+}

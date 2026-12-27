@@ -1,0 +1,65 @@
+    # --- Removed: contradicted by co-occurrence across 147,702 ABO
+    # --- records. See colour_table_validation.json.
+    # "חום בהיר": "light brown",   # data says beige (376 against)
+    # "بلو ازور": "blue",   # data says beige (277 against)
+
+    # --- Added: proposed by co-occurrence, support and ratio
+    # --- shown. Languages ABO carries that the original table
+    # --- did not cover.
+    "متعدد": "multi",   # Arabic, 230/230
+    "جريه مارل": "green",   # Arabic, 93/93
+    "اصفر": "yellow",   # Arabic, 30/30
+    "زهري": "pink",   # Arabic, 21/23
+    "粉紅色": "pink",   # Chinese, 27/29
+    "粉红色": "pink",   # Chinese, 27/29
+    "אדום (red)": "red",   # Hebrew, 89/89
+    "काला": "black",   # Hindi, 871/879
+    "भूरा": "brown",   # Hindi, 625/627
+    "नीला": "blue",   # Hindi, 572/573
+    "सफ़ेद": "white",   # Hindi, 246/246
+    "लाल": "red",   # Hindi, 239/239
+    "हरा": "green",   # Hindi, 157/157
+    "गुलाबी": "pink",   # Hindi, 152/152
+    "बहु(मल्टी)": "multi",   # Hindi, 125/125
+    "रुपहला": "silver",   # Hindi, 121/121
+    "बेज (हल्का बादामी)": "beige",   # Hindi, 93/93
+    "पीला": "yellow",   # Hindi, 36/36
+    "नारंगी": "orange",   # Hindi, 29/29
+    "सुनहरा": "gold",   # Hindi, 28/28
+    "ग्रे(स्लेटी)": "gray",   # Hindi, 22/23
+    "बैंगनी": "purple",   # Hindi, 22/22
+    "ಕಪ್ಪು": "black",   # Kannada, 39/39
+    "ಬೆಳ್ಳಿ": "silver",   # Kannada, 31/31
+    "ಕಂದು": "brown",   # Kannada, 31/31
+    "ನೀಲಿ": "blue",   # Kannada, 21/21
+    "옐로우": "yellow",   # Korean, 37/37
+    "mehrfarbig": "multi",   # Latin, 262/263
+    "plateado": "silver",   # Latin, 100/100
+    "béžová": "beige",   # Latin, 36/36
+    "beżowy": "beige",   # Latin, 34/36
+    "modrá": "blue",   # Latin, 21/21
+    "നീല": "blue",   # Malayalam, 266/266
+    "തവിട്ട്": "brown",   # Malayalam, 211/211
+    "വെള്ള": "white",   # Malayalam, 121/121
+    "മൾട്ടി (ബഹു)": "multi",   # Malayalam, 116/116
+    "ചുവപ്പ്": "red",   # Malayalam, 111/111
+    "പച്ച": "green",   # Malayalam, 99/99
+    "പിങ്ക്": "pink",   # Malayalam, 92/92
+    "വെള്ളി": "silver",   # Malayalam, 69/69
+    "മഞ്ഞ": "yellow",   # Malayalam, 28/28
+    "കറുപ്പ്": "black",   # Malayalam, 23/23
+    "ഓറഞ്ച്": "orange",   # Malayalam, 20/20
+    "പർപ്പിൾ": "purple",   # Malayalam, 20/20
+    "சில்வர்": "silver",   # Tamil, 45/45
+    "பிரவுன்": "brown",   # Tamil, 39/39
+    "நீலம்": "blue",   # Tamil, 35/35
+    "கருப்பு": "black",   # Tamil, 23/23
+    "மல்டி": "multi",   # Tamil, 20/20
+    "నలుపు": "black",   # Telugu, 152/152
+    "నీలం": "blue",   # Telugu, 135/135
+    "బ్రౌన్": "brown",   # Telugu, 87/87
+    "మల్టీ": "multi",   # Telugu, 66/66
+    "ఆకుపచ్చ": "green",   # Telugu, 45/45
+    "వెండి": "silver",   # Telugu, 40/40
+    "గులాబి": "pink",   # Telugu, 32/32
+    "లేత గోధుమ": "beige",   # Telugu, 20/20

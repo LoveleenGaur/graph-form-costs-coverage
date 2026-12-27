@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#retainedListing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">retained listing</rdfs:label>
+    <rdfs:comment xml:lang="en">The marketplace listing retained by the deduplication rule.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#MarketplaceListing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#EligibleProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Eligible product</rdfs:label>
+    <rdfs:comment xml:lang="en">A product whose attribute set is complete enough for demonstration content generation. Defined so that eligibility (CQ19) is entailed by the reasoner rather than computed by an external script.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N8bd408f4827e47cf9452ed4e59ab99c5"/>
+    <rdfs:subClassOf rdf:nodeID="N20976807bb9445bfad5e9da36d1041c4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#MarketplaceListing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Marketplace listing</rdfs:label>
+    <rdfs:comment xml:lang="en">One locale-specific listing of a product. Distinct listings of the same product across marketplaces are the subject of CQ13 and CQ14.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Offer"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/goodrelations/v1#Offering"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#Inference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Inference activity</rdfs:label>
+    <rdfs:comment xml:lang="en">The reasoning activity that generated an inferred attribute assertion.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#hasPrimaryImage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has primary image</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates a product to its principal catalogue image.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://schema.org/ImageObject"/>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/image"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#AttributeAssertion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Attribute assertion</rdfs:label>
+    <rdfs:comment xml:lang="en">A reified product attribute carrying its own provenance, so that asserted and inferred attributes can be distinguished (CQ9) and each attribute can be traced to its source dataset and field (CQ10).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/PropertyValue"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#Inferred">
+    <rdf:type rdf:resource="https://w3id.org/mpkg/ontology#DerivationMethod"/>
+    <rdfs:label xml:lang="en">Inferred</rdfs:label>
+    <rdfs:comment xml:lang="en">Derived by reasoning over the ontology.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8bd408f4827e47cf9452ed4e59ab99c5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/mpkg/ontology#hasPrimaryImage"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#derivationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">derivation method</rdfs:label>
+    <rdfs:comment xml:lang="en">Whether an attribute assertion was stated in the source record or derived by reasoning.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#AttributeAssertion"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#DerivationMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#hasFabricType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has fabric type</rdfs:label>
+    <rdfs:comment xml:lang="en">Fabric type as recorded in the source catalogue. Declared a subproperty of hasNormalizedMaterial so that a reasoner recovers a material for products where fabric type is present and material is absent. This is the sound-entailment route for H4: no material is guessed from product type.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#NormalizedMaterial"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/mpkg/ontology#hasNormalizedMaterial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#hasNormalizedMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has normalised material</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates a product to a normalised material concept.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#NormalizedMaterial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#sourceField">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">source field</rdfs:label>
+    <rdfs:comment xml:lang="en">The field name in the source dataset from which an attribute assertion was taken, for example bullet_point or item_dimensions.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#AttributeAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#deduplicationReason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">deduplication reason</rdfs:label>
+    <rdfs:comment xml:lang="en">The clause of the deduplication rule under which a listing was discarded, making the rule auditable by query.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#MarketplaceListing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#NormalizedColor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Normalised colour</rdfs:label>
+    <rdfs:comment xml:lang="en">A normalised colour concept, distinct from the surface colour string. Supports CQ5 and CQ6.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#matchEvidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">match evidence</rdfs:label>
+    <rdfs:comment xml:lang="en">The evidence supporting an asserted cross-schema identity, for example a WDC Products gold-standard label.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#Asserted">
+    <rdf:type rdf:resource="https://w3id.org/mpkg/ontology#DerivationMethod"/>
+    <rdfs:label xml:lang="en">Asserted</rdfs:label>
+    <rdfs:comment xml:lang="en">Stated in the source record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#DerivationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Derivation method</rdfs:label>
+    <rdfs:comment xml:lang="en">Asserted or inferred.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#discardedListing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">discarded listing</rdfs:label>
+    <rdfs:comment xml:lang="en">A marketplace listing discarded by the deduplication rule.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#MarketplaceListing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#NormalizedMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Normalised material</rdfs:label>
+    <rdfs:comment xml:lang="en">A normalised material concept. Supports CQ7 and CQ8.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcterms:title>Multimodal Product Knowledge Graph Ontology (MPKG)</dcterms:title>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+    <dcterms:description>An ontology for multimodal product knowledge in direct-selling content generation. Reuses schema.org as the primary assertion layer, GoodRelations for unit-bearing quantities and alignment, PROV-O for attribute provenance, and SKOS for category and value normalisation. Scope is bounded by twenty competency questions.</dcterms:description>
+    <owl:imports rdf:resource="https://schema.org/"/>
+    <owl:imports rdf:resource="http://purl.org/goodrelations/v1"/>
+    <owl:imports rdf:resource="http://www.w3.org/ns/prov#"/>
+    <owl:imports rdf:resource="http://www.w3.org/2004/02/skos/core#"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#hasProductType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has product type</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates a product to its catalogue product type concept. schema:category is additionally asserted as text for interoperability with schema.org-annotated web data.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#ProductType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#Product">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Product</rdfs:label>
+    <rdfs:comment xml:lang="en">A product model as recorded in a source catalogue. Aligned to schema:Product and gr:ProductOrServiceModel. Not an individual physical item; gr:ActualProductOrServiceInstance is deprecated and is not used.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Product"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/goodrelations/v1#ProductOrServiceModel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#ProductType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Product type</rdfs:label>
+    <rdfs:comment xml:lang="en">A catalogue product type, modelled as a SKOS concept so that the hierarchy is navigable (CQ4). schema:category was considered but its range is Text or Thing, which does not yield a traversable hierarchy.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#sourceDataset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">source dataset</rdfs:label>
+    <rdfs:comment xml:lang="en">The dataset an attribute assertion came from.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#AttributeAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#wasDerivedFrom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/mpkg/ontology#hasNormalizedColor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has normalised colour</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates a product to a normalised colour concept, as distinct from the surface colour string asserted with schema:color.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/mpkg/ontology#Product"/>
+    <rdfs:range rdf:resource="https://w3id.org/mpkg/ontology#NormalizedColor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N20976807bb9445bfad5e9da36d1041c4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/brand"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+</rdf:RDF>

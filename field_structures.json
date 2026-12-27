@@ -1,0 +1,563 @@
+{
+  "generated_utc": "2026-08-30T22:40:30.895556+00:00",
+  "n_products": 400,
+  "fields": {
+    "node": {
+      "present_in": 359,
+      "fill_rate": 0.8975,
+      "structural_variants": {
+        "node_id | node_name": 359
+      },
+      "example_shape": [
+        {
+          "node_id": "int",
+          "node_name": "str"
+        }
+      ],
+      "examples": [
+        "[{\"node_id\": 371516011, \"node_name\": \"/Categories/Lighting & Ceiling Fans/Outdoor Lighting/Torches\"}]",
+        "[{\"node_id\": 553826, \"node_name\": \"/Categories/Patio Furniture & Accessories/Patio Seating/Benches\"}]",
+        "[{\"node_id\": 3733601, \"node_name\": \"/Categories/Furniture/Living Room Furniture/Chaise Lounges\"}]"
+      ]
+    },
+    "item_dimensions": {
+      "present_in": 303,
+      "fill_rate": 0.7575,
+      "structural_variants": {
+        "height | length | width": 303
+      },
+      "example_shape": {
+        "height": {
+          "normalized_value": {
+            "unit": "str",
+            "value": "int"
+          },
+          "unit": "str",
+          "value": "int"
+        },
+        "length": {
+          "normalized_value": {
+            "unit": "str",
+            "value": "int"
+          },
+          "unit": "str",
+          "value": "int"
+        },
+        "width": {
+          "normalized_value": {
+            "unit": "str",
+            "value": "int"
+          },
+          "unit": "str",
+          "value": "int"
+        }
+      },
+      "examples": [
+        "{\"height\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 3}, \"unit\": \"inches\", \"value\": 3}, \"length\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 22}, \"unit\": \"inches\", \"value\": 22}, \"width\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 10}, \"unit\": \"inches\", \"value\": 10}}",
+        "{\"height\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 7}, \"unit\": \"inches\", \"value\": 7}, \"length\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 21}, \"unit\": \"inches\", \"value\": 21}, \"width\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 3}, \"unit\": \"inches\", \"value\": 3}}",
+        "{\"height\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 4.72}, \"unit\": \"inches\", \"value\": 4.72}, \"length\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 11.42}, \"unit\": \"inches\", \"value\": 11.42}, \"width\": {\"normalized_value\": {\"unit\": \"inches\", \"value\": 7.09}, \"unit\": \"inches\", \"value\": 7.09}}"
+      ],
+      "units_observed": {
+        "inches": 1788,
+        "centimeters": 30
+      }
+    },
+    "item_weight": {
+      "present_in": 303,
+      "fill_rate": 0.7575,
+      "structural_variants": {
+        "normalized_value | unit | value": 303
+      },
+      "example_shape": [
+        {
+          "normalized_value": {
+            "unit": "str",
+            "value": "int"
+          },
+          "unit": "str",
+          "value": "int"
+        }
+      ],
+      "examples": [
+        "[{\"normalized_value\": {\"unit\": \"pounds\", \"value\": 7}, \"unit\": \"pounds\", \"value\": 7}]",
+        "[{\"normalized_value\": {\"unit\": \"pounds\", \"value\": 111}, \"unit\": \"pounds\", \"value\": 111}]",
+        "[{\"normalized_value\": {\"unit\": \"pounds\", \"value\": 42}, \"unit\": \"pounds\", \"value\": 42}]"
+      ],
+      "units_observed": {
+        "pounds": 568,
+        "ounces": 25,
+        "kilograms": 8,
+        "grams": 5
+      }
+    },
+    "color": {
+      "present_in": 190,
+      "fill_rate": 0.475,
+      "structural_variants": {
+        "language_tag | value": 104,
+        "language_tag | standardized_values | value": 86
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "standardized_values": [
+            "str"
+          ],
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"en_US\", \"standardized_values\": [\"Brown\"], \"value\": \"Brown\"}]",
+        "[{\"language_tag\": \"en_US\", \"standardized_values\": [\"Gray\"], \"value\": \"Grey\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"Stainless Steel\"}]"
+      ],
+      "language_tags": {
+        "en_US": 179,
+        "es_US": 88,
+        "zh_CN": 79,
+        "ar_AE": 62,
+        "pt_BR": 46,
+        "he_IL": 42,
+        "de_DE": 38,
+        "ko_KR": 35
+      }
+    },
+    "item_keywords": {
+      "present_in": 370,
+      "fill_rate": 0.925,
+      "structural_variants": {
+        "language_tag | value": 370
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"en_US\", \"value\": \"concrete\"}, {\"language_tag\": \"en_US\", \"value\": \"curved\"}, {\"language_tag\": \"en_US\", \"value\": \"flag\"}, {\"language_tag\": \"en_US\", \"value\": \"loveseat\"}, {\"language_tag\": \"en_US\", \"value\": \"log\"}, {\"language_tag\": \"en_US\", \"value\": \"cushions\"}, {\"language_tag\": \"en_US\", \"value\": \"trex\"}, {\"language_tag\": \"en_US\", \"value\": \"adirondack\"}, {\"language_tag\": \"en_US\", \"v...",
+        "[{\"language_tag\": \"en_US\", \"value\": \"sofa\"}, {\"language_tag\": \"en_US\", \"value\": \"chair\"}, {\"language_tag\": \"en_US\", \"value\": \"couch\"}, {\"language_tag\": \"en_US\", \"value\": \"storage\"}, {\"language_tag\": \"en_US\", \"value\": \"fainting\"}, {\"language_tag\": \"en_US\", \"value\": \"chase\"}, {\"language_tag\": \"en_US\", \"value\": \"grey\"}, {\"language_tag\": \"en_US\", \"value\": \"beige\"}, {\"language_tag\": \"en_US\", \"value\": \"...",
+        "[{\"language_tag\": \"en_US\", \"value\": \"ceramic\"}, {\"language_tag\": \"en_US\", \"value\": \"hog\"}, {\"language_tag\": \"en_US\", \"value\": \"birdfeeders\"}, {\"language_tag\": \"en_US\", \"value\": \"bee\"}, {\"language_tag\": \"en_US\", \"value\": \"seed\"}, {\"language_tag\": \"en_US\", \"value\": \"thistle\"}, {\"language_tag\": \"en_US\", \"value\": \"for\"}, {\"language_tag\": \"en_US\", \"value\": \"caged\"}, {\"language_tag\": \"en_US\", \"value\": \"..."
+      ],
+      "language_tags": {
+        "en_US": 18613,
+        "es_MX": 391,
+        "en_CA": 341,
+        "en_IN": 126,
+        "ja_JP": 73,
+        "de_DE": 1,
+        "fr_FR": 1,
+        "en_GB": 1
+      }
+    },
+    "material": {
+      "present_in": 125,
+      "fill_rate": 0.3125,
+      "structural_variants": {
+        "language_tag | value": 125
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"铸铁\"}, {\"language_tag\": \"es_US\", \"value\": \"Hierro fundido\"}, {\"language_tag\": \"de_DE\", \"value\": \"gusseisen\"}, {\"language_tag\": \"en_US\", \"value\": \"Cast Iron\"}]",
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"铝\"}, {\"language_tag\": \"es_US\", \"value\": \"Aluminio\"}, {\"language_tag\": \"de_DE\", \"value\": \"Aluminium\"}, {\"language_tag\": \"en_US\", \"value\": \"aluminum\"}]",
+        "[{\"language_tag\": \"es_US\", \"value\": \"Mimbre\"}, {\"language_tag\": \"en_US\", \"value\": \"wicker\"}]"
+      ],
+      "language_tags": {
+        "en_US": 139,
+        "es_US": 101,
+        "de_DE": 100,
+        "zh_CN": 91,
+        "ar_AE": 56,
+        "pt_BR": 39,
+        "ko_KR": 5,
+        "zh_TW": 5
+      }
+    },
+    "style": {
+      "present_in": 127,
+      "fill_rate": 0.3175,
+      "structural_variants": {
+        "language_tag | value": 127
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"手镯\"}, {\"language_tag\": \"ja_JP\", \"value\": \"ブレスレット\"}]",
+        "[{\"language_tag\": \"de_DE\", \"value\": \"tragbar\"}, {\"language_tag\": \"zh_CN\", \"value\": \"便携\"}, {\"language_tag\": \"en_US\", \"value\": \"Portable\"}, {\"language_tag\": \"es_US\", \"value\": \"Talla portable\"}, {\"language_tag\": \"en_CA\", \"value\": \"Portable\"}, {\"language_tag\": \"es_MX\", \"value\": \"Talla portable\"}]",
+        "[{\"language_tag\": \"ja_JP\", \"value\": \"スタッド\"}]"
+      ],
+      "language_tags": {
+        "en_US": 119,
+        "es_US": 71,
+        "de_DE": 55,
+        "zh_CN": 46,
+        "pt_BR": 33,
+        "ar_AE": 23,
+        "ko_KR": 11,
+        "zh_TW": 11
+      }
+    },
+    "fabric_type": {
+      "present_in": 34,
+      "fill_rate": 0.085,
+      "structural_variants": {
+        "language_tag | value": 34
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"de_DE\", \"value\": \"Polyester\"}, {\"language_tag\": \"pt_BR\", \"value\": \"poliéster\"}, {\"language_tag\": \"zh_CN\", \"value\": \"聚酯纤维\"}]",
+        "[{\"language_tag\": \"pt_BR\", \"value\": \"PVC\"}, {\"language_tag\": \"de_DE\", \"value\": \"PVC\"}, {\"language_tag\": \"en_US\", \"value\": \"pvc\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"synthetic\"}]"
+      ],
+      "language_tags": {
+        "en_US": 33,
+        "de_DE": 14,
+        "es_US": 11,
+        "pt_BR": 10,
+        "zh_CN": 10,
+        "ko_KR": 8,
+        "he_IL": 8,
+        "zh_TW": 7
+      }
+    },
+    "pattern": {
+      "present_in": 9,
+      "fill_rate": 0.0225,
+      "structural_variants": {
+        "language_tag | value": 9
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"镶粗边\"}, {\"language_tag\": \"es_US\", \"value\": \"Con bordes\"}, {\"language_tag\": \"de_DE\", \"value\": \"Eingefasst\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"White\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"plaid\"}]"
+      ],
+      "language_tags": {
+        "en_US": 9,
+        "es_US": 3,
+        "de_DE": 3,
+        "zh_CN": 1
+      }
+    },
+    "model_number": {
+      "present_in": 261,
+      "fill_rate": 0.6525,
+      "structural_variants": {
+        "value": 261
+      },
+      "example_shape": [
+        {
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"value\": \"50401116\"}]",
+        "[{\"value\": \"JDC-9592-4\"}]",
+        "[{\"value\": \"DC 02-2002\"}]"
+      ]
+    },
+    "model_name": {
+      "present_in": 37,
+      "fill_rate": 0.0925,
+      "structural_variants": {
+        "language_tag | value": 37
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"fr_FR\", \"value\": \"GC891543\"}, {\"language_tag\": \"nl_NL\", \"value\": \"GC891543\"}, {\"language_tag\": \"tr_TR\", \"value\": \"GC891543\"}, {\"language_tag\": \"en_GB\", \"value\": \"GC891543\"}, {\"language_tag\": \"cs_CZ\", \"value\": \"GC891543\"}, {\"language_tag\": \"es_ES\", \"value\": \"GC891543\"}, {\"language_tag\": \"es_MX\", \"value\": \"GC891543\"}]",
+        "[{\"language_tag\": \"es_MX\", \"value\": \"Amazon Collection\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"55-096-011501-00\"}]"
+      ],
+      "language_tags": {
+        "en_US": 33,
+        "es_US": 10,
+        "he_IL": 10,
+        "ko_KR": 9,
+        "zh_CN": 9,
+        "zh_TW": 9,
+        "pt_BR": 9,
+        "ar_AE": 8
+      }
+    },
+    "bullet_point": {
+      "present_in": 400,
+      "fill_rate": 1.0,
+      "structural_variants": {
+        "language_tag | value": 400
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"坚固铸铁构造\"}, {\"language_tag\": \"zh_CN\", \"value\": \"方便的挂环腰带\"}, {\"language_tag\": \"zh_CN\", \"value\": \"verdigris 抛光 grapevine 外观引人注目\"}, {\"language_tag\": \"zh_CN\", \"value\": \"弹簧门便于打开\"}, {\"language_tag\": \"zh_CN\", \"value\": \"7 X 7 x 7 – 3 / 10.2 cm\"}, {\"language_tag\": \"es_US\", \"value\": \"Estructura de hierro fundido resistente.\"}, {\"language_tag\": \"es_US\", \"value\": \"Conveniente...",
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"114.3 cm 2-person 座椅衬垫室外使用\"}, {\"language_tag\": \"zh_CN\", \"value\": \"由耐用而轻盈铸铝\"}, {\"language_tag\": \"zh_CN\", \"value\": \"粗藤滚动设计在背面深色饰面青铜突出\"}, {\"language_tag\": \"zh_CN\", \"value\": \"附有带魔术贴式封口带 sandy-brown 合成粗花呢靠垫\"}, {\"language_tag\": \"zh_CN\", \"value\": \"坐垫尺寸为41 19为7.6 cm\"}, {\"language_tag\": \"es_US\", \"value\": \"45-inch, 2 banco con cojín para uso al aire última intervensión\"}...",
+        "[{\"language_tag\": \"es_US\", \"value\": \"Chaise longue tiene espalda y las piernas ajustable Posicionamiento\"}, {\"language_tag\": \"es_US\", \"value\": \"Con tela de mimbre sintético en cálido café color\"}, {\"language_tag\": \"es_US\", \"value\": \"Refuerzo de metal para mayor durabilidad.\"}, {\"language_tag\": \"es_US\", \"value\": \"5 posiciones de respaldo, 3 ajustes de la pierna; bisagras en las rodillas\"}, {\"langua..."
+      ],
+      "language_tags": {
+        "en_US": 2022,
+        "zh_CN": 755,
+        "es_US": 731,
+        "pt_BR": 695,
+        "de_DE": 686,
+        "zh_TW": 607,
+        "ko_KR": 576,
+        "he_IL": 554
+      }
+    },
+    "brand": {
+      "present_in": 400,
+      "fill_rate": 1.0,
+      "structural_variants": {
+        "language_tag | value": 400
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"en_US\", \"value\": \"Astonica\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"Strathwood by Amazon.com\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"Strathwood by Amazon.com\"}]"
+      ],
+      "language_tags": {
+        "en_US": 384,
+        "ja_JP": 19,
+        "en_CA": 5,
+        "es_MX": 5,
+        "de_DE": 2,
+        "fr_FR": 2,
+        "en_GB": 2,
+        "zh_CN": 2
+      }
+    },
+    "item_name": {
+      "present_in": 400,
+      "fill_rate": 1.0,
+      "structural_variants": {
+        "language_tag | value": 400
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"astonica 50401116 GRAPEVINE 灯笼\"}, {\"language_tag\": \"es_US\", \"value\": \"astonica 50401116 Grapevine linterna\"}, {\"language_tag\": \"pt_BR\", \"value\": \"astonica 50401116 grapevine Lanterna\"}, {\"language_tag\": \"de_DE\", \"value\": \"astonica 50401116 Grapevine Laterne\"}, {\"language_tag\": \"en_US\", \"value\": \"Astonica 50401116 Grapevine Lantern\"}]",
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"strathwood bainbridge 7770扭花园长椅\"}, {\"language_tag\": \"es_US\", \"value\": \"Strathwood Bainbridge aluminio fundido banco de jardín\"}, {\"language_tag\": \"pt_BR\", \"value\": \"strathwood Bainbridge fundido de alumínio Jardim Banco\"}, {\"language_tag\": \"de_DE\", \"value\": \"Strathwood Bainbridge-Aluminiumguss Garden Bench\"}, {\"language_tag\": \"en_US\", \"value\": \"Strathwood Bainb...",
+        "[{\"language_tag\": \"es_US\", \"value\": \"Strathwood Camano Collection all-weather chaise lounge de mimbre\"}, {\"language_tag\": \"en_US\", \"value\": \"Strathwood Camano Collection All-Weather Wicker Chaise Lounge\"}]"
+      ],
+      "language_tags": {
+        "en_US": 400,
+        "es_US": 218,
+        "zh_CN": 204,
+        "de_DE": 193,
+        "pt_BR": 186,
+        "zh_TW": 164,
+        "ko_KR": 164,
+        "he_IL": 153
+      }
+    },
+    "product_type": {
+      "present_in": 400,
+      "fill_rate": 1.0,
+      "structural_variants": {
+        "value": 400
+      },
+      "example_shape": [
+        {
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"value\": \"OUTDOOR_LIVING\"}]",
+        "[{\"value\": \"BENCH\"}]",
+        "[{\"value\": \"CHAIR\"}]"
+      ]
+    },
+    "main_image_id": {
+      "present_in": 400,
+      "fill_rate": 1.0,
+      "structural_variants": {
+        "str": 400
+      },
+      "example_shape": "str",
+      "examples": [
+        "\"51R1BQ2DNSL\"",
+        "\"51630E0ZYML\"",
+        "\"5134Z44DHWL\""
+      ]
+    },
+    "other_image_id": {
+      "present_in": 389,
+      "fill_rate": 0.9725,
+      "structural_variants": {
+        "list": 389
+      },
+      "example_shape": [
+        "str"
+      ],
+      "examples": [
+        "[\"51WJA5JJ1QL\", \"5148ZBA8APL\"]",
+        "[\"414NGE0H6NL\", \"5189VAZPZTL\", \"51C4AY0A3NL\", \"41JD42YZ8RL\"]",
+        "[\"51MJW4CS9RL\", \"41Q49ZPW06L\", \"51BBPZHYBNL\"]"
+      ]
+    },
+    "color_code": {
+      "present_in": 58,
+      "fill_rate": 0.145,
+      "structural_variants": {
+        "list": 58
+      },
+      "example_shape": [
+        "str"
+      ],
+      "examples": [
+        "[\"#4A4139\"]",
+        "[\"#A2A4A4\"]",
+        "[\"#DDCDB6\"]"
+      ]
+    },
+    "item_shape": {
+      "present_in": 41,
+      "fill_rate": 0.1025,
+      "structural_variants": {
+        "language_tag | value": 41
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"en_US\", \"value\": \"Square\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"Rectangle\"}]",
+        "[{\"language_tag\": \"es_MX\", \"value\": \"cadena\"}, {\"language_tag\": \"es_MX\", \"value\": \"colgante\"}]"
+      ],
+      "language_tags": {
+        "en_US": 38,
+        "es_MX": 4,
+        "en_CA": 1
+      }
+    },
+    "finish_type": {
+      "present_in": 13,
+      "fill_rate": 0.0325,
+      "structural_variants": {
+        "language_tag | value": 13
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"en_US\", \"value\": \"dark brown\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"Matte Black\"}]",
+        "[{\"language_tag\": \"en_US\", \"value\": \"black\"}]"
+      ],
+      "language_tags": {
+        "en_US": 13
+      }
+    },
+    "spin_id": {
+      "present_in": 108,
+      "fill_rate": 0.27,
+      "structural_variants": {
+        "str": 108
+      },
+      "example_shape": "str",
+      "examples": [
+        "\"475f67a8\"",
+        "\"1d558494\"",
+        "\"54230a22\""
+      ]
+    },
+    "3dmodel_id": {
+      "present_in": 100,
+      "fill_rate": 0.25,
+      "structural_variants": {
+        "str": 100
+      },
+      "example_shape": "str",
+      "examples": [
+        "\"B006ZT4VA0\"",
+        "\"B071J7Q9WM\"",
+        "\"B071LDM8NL\""
+      ]
+    },
+    "product_description": {
+      "present_in": 9,
+      "fill_rate": 0.0225,
+      "structural_variants": {
+        "language_tag | value": 9
+      },
+      "example_shape": [
+        {
+          "language_tag": "str",
+          "value": "str"
+        }
+      ],
+      "examples": [
+        "[{\"language_tag\": \"zh_CN\", \"value\": \"《 AmazonBasics carrying case for GPS i units offers 仿羊毛皮革保护 to your portable 全球定位系统 GPS device designed shield to your from 碰撞及 scratches , 耐久性 , 可 soft - Lined case 功能 will sides and a Pocket for 小号 notes and other items carrying 壳 for portable gpsat a glance\"}]",
+        "[{\"language_tag\": \"es_US\", \"value\": \"El AmazonBasics&nbsp;Soporte de viaje plegable port&aacute;til est&aacute; dise&ntilde;ado para su uso con casi todas las nuevas pantallas de tablets y e-readers, ligero con monitor de 6&nbsp;a 12&nbsp;pulgadas, incluyendo el Kindle Fire, iPad 1, iPad 2, El Nuevo iPad, Samsung Galaxy Tab 10.1, teclados Kindle Touch y Kindle\"}]",
+        "[{\"language_tag\": \"fr_CA\", \"value\": \"Tous nos fournisseurs diamant vérifier ils conformes au processus de Kimberley à ce que leurs diamants sont Conflict Free.; importé\"}]"
+      ],
+      "language_tags": {
+        "es_US": 5,
+        "zh_CN": 4,
+        "pt_BR": 3,
+        "de_DE": 3,
+        "he_IL": 2,
+        "fr_CA": 1,
+        "en_US": 1,
+        "ko_KR": 1
+      }
+    }
+  },
+  "node_detail": {
+    "total_node_entries": 398,
+    "keys_seen": {
+      "node_id | node_name": 398
+    },
+    "examples": [
+      "{\"node_id\": 371516011, \"node_name\": \"/Categories/Lighting & Ceiling Fans/Outdoor Lighting/Torches\"}",
+      "{\"node_id\": 553826, \"node_name\": \"/Categories/Patio Furniture & Accessories/Patio Seating/Benches\"}",
+      "{\"node_id\": 3733601, \"node_name\": \"/Categories/Furniture/Living Room Furniture/Chaise Lounges\"}",
+      "{\"node_id\": 3563979011, \"node_name\": \"/Categories/Outdoor Décor/Backyard Birding & Wildlife/Birds/Feeders\"}",
+      "{\"node_id\": 553826, \"node_name\": \"/Categories/Patio Furniture & Accessories/Patio Seating/Benches\"}",
+      "{\"node_id\": 553762, \"node_name\": \"/Categories/Grills & Outdoor Cooking/Outdoor Cooking Tools & Accessories/Grilling & Barbecue Utensils\"}"
+    ]
+  }
+}

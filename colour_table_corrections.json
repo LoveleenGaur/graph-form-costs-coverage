@@ -1,0 +1,915 @@
+{
+  "generated_utc": "2026-09-01T19:33:22.064458+00:00",
+  "removed": {
+    "חום בהיר": {
+      "was": "light brown",
+      "support": 0,
+      "contradiction": 376,
+      "data_suggests": "beige"
+    },
+    "بلو ازور": {
+      "was": "blue",
+      "support": 0,
+      "contradiction": 277,
+      "data_suggests": "beige"
+    }
+  },
+  "added": {
+    "काला": {
+      "maps_to": "black",
+      "support": 871,
+      "total": 879,
+      "ratio": 0.991,
+      "language": "Hindi"
+    },
+    "भूरा": {
+      "maps_to": "brown",
+      "support": 625,
+      "total": 627,
+      "ratio": 0.997,
+      "language": "Hindi"
+    },
+    "नीला": {
+      "maps_to": "blue",
+      "support": 572,
+      "total": 573,
+      "ratio": 0.998,
+      "language": "Hindi"
+    },
+    "നീല": {
+      "maps_to": "blue",
+      "support": 266,
+      "total": 266,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "mehrfarbig": {
+      "maps_to": "multi",
+      "support": 262,
+      "total": 263,
+      "ratio": 0.996,
+      "language": "Latin"
+    },
+    "सफ़ेद": {
+      "maps_to": "white",
+      "support": 246,
+      "total": 246,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "लाल": {
+      "maps_to": "red",
+      "support": 239,
+      "total": 239,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "متعدد": {
+      "maps_to": "multi",
+      "support": 230,
+      "total": 230,
+      "ratio": 1.0,
+      "language": "Arabic"
+    },
+    "തവിട്ട്": {
+      "maps_to": "brown",
+      "support": 211,
+      "total": 211,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "हरा": {
+      "maps_to": "green",
+      "support": 157,
+      "total": 157,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "నలుపు": {
+      "maps_to": "black",
+      "support": 152,
+      "total": 152,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "गुलाबी": {
+      "maps_to": "pink",
+      "support": 152,
+      "total": 152,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "నీలం": {
+      "maps_to": "blue",
+      "support": 135,
+      "total": 135,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "बहु(मल्टी)": {
+      "maps_to": "multi",
+      "support": 125,
+      "total": 125,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "रुपहला": {
+      "maps_to": "silver",
+      "support": 121,
+      "total": 121,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "വെള്ള": {
+      "maps_to": "white",
+      "support": 121,
+      "total": 121,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "മൾട്ടി (ബഹു)": {
+      "maps_to": "multi",
+      "support": 116,
+      "total": 116,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "ചുവപ്പ്": {
+      "maps_to": "red",
+      "support": 111,
+      "total": 111,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "plateado": {
+      "maps_to": "silver",
+      "support": 100,
+      "total": 100,
+      "ratio": 1.0,
+      "language": "Latin"
+    },
+    "പച്ച": {
+      "maps_to": "green",
+      "support": 99,
+      "total": 99,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "جريه مارل": {
+      "maps_to": "green",
+      "support": 93,
+      "total": 93,
+      "ratio": 1.0,
+      "language": "Arabic"
+    },
+    "बेज (हल्का बादामी)": {
+      "maps_to": "beige",
+      "support": 93,
+      "total": 93,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "പിങ്ക്": {
+      "maps_to": "pink",
+      "support": 92,
+      "total": 92,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "אדום (red)": {
+      "maps_to": "red",
+      "support": 89,
+      "total": 89,
+      "ratio": 1.0,
+      "language": "Hebrew"
+    },
+    "బ్రౌన్": {
+      "maps_to": "brown",
+      "support": 87,
+      "total": 87,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "വെള്ളി": {
+      "maps_to": "silver",
+      "support": 69,
+      "total": 69,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "మల్టీ": {
+      "maps_to": "multi",
+      "support": 66,
+      "total": 66,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "சில்வர்": {
+      "maps_to": "silver",
+      "support": 45,
+      "total": 45,
+      "ratio": 1.0,
+      "language": "Tamil"
+    },
+    "ఆకుపచ్చ": {
+      "maps_to": "green",
+      "support": 45,
+      "total": 45,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "వెండి": {
+      "maps_to": "silver",
+      "support": 40,
+      "total": 40,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "ಕಪ್ಪು": {
+      "maps_to": "black",
+      "support": 39,
+      "total": 39,
+      "ratio": 1.0,
+      "language": "Kannada"
+    },
+    "பிரவுன்": {
+      "maps_to": "brown",
+      "support": 39,
+      "total": 39,
+      "ratio": 1.0,
+      "language": "Tamil"
+    },
+    "옐로우": {
+      "maps_to": "yellow",
+      "support": 37,
+      "total": 37,
+      "ratio": 1.0,
+      "language": "Korean"
+    },
+    "béžová": {
+      "maps_to": "beige",
+      "support": 36,
+      "total": 36,
+      "ratio": 1.0,
+      "language": "Latin"
+    },
+    "पीला": {
+      "maps_to": "yellow",
+      "support": 36,
+      "total": 36,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "நீலம்": {
+      "maps_to": "blue",
+      "support": 35,
+      "total": 35,
+      "ratio": 1.0,
+      "language": "Tamil"
+    },
+    "beżowy": {
+      "maps_to": "beige",
+      "support": 34,
+      "total": 36,
+      "ratio": 0.944,
+      "language": "Latin"
+    },
+    "గులాబి": {
+      "maps_to": "pink",
+      "support": 32,
+      "total": 32,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "ಬೆಳ್ಳಿ": {
+      "maps_to": "silver",
+      "support": 31,
+      "total": 31,
+      "ratio": 1.0,
+      "language": "Kannada"
+    },
+    "ಕಂದು": {
+      "maps_to": "brown",
+      "support": 31,
+      "total": 31,
+      "ratio": 1.0,
+      "language": "Kannada"
+    },
+    "اصفر": {
+      "maps_to": "yellow",
+      "support": 30,
+      "total": 30,
+      "ratio": 1.0,
+      "language": "Arabic"
+    },
+    "नारंगी": {
+      "maps_to": "orange",
+      "support": 29,
+      "total": 29,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "सुनहरा": {
+      "maps_to": "gold",
+      "support": 28,
+      "total": 28,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "മഞ്ഞ": {
+      "maps_to": "yellow",
+      "support": 28,
+      "total": 28,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "粉紅色": {
+      "maps_to": "pink",
+      "support": 27,
+      "total": 29,
+      "ratio": 0.931,
+      "language": "Chinese"
+    },
+    "粉红色": {
+      "maps_to": "pink",
+      "support": 27,
+      "total": 29,
+      "ratio": 0.931,
+      "language": "Chinese"
+    },
+    "கருப்பு": {
+      "maps_to": "black",
+      "support": 23,
+      "total": 23,
+      "ratio": 1.0,
+      "language": "Tamil"
+    },
+    "കറുപ്പ്": {
+      "maps_to": "black",
+      "support": 23,
+      "total": 23,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "ग्रे(स्लेटी)": {
+      "maps_to": "gray",
+      "support": 22,
+      "total": 23,
+      "ratio": 0.957,
+      "language": "Hindi"
+    },
+    "बैंगनी": {
+      "maps_to": "purple",
+      "support": 22,
+      "total": 22,
+      "ratio": 1.0,
+      "language": "Hindi"
+    },
+    "modrá": {
+      "maps_to": "blue",
+      "support": 21,
+      "total": 21,
+      "ratio": 1.0,
+      "language": "Latin"
+    },
+    "زهري": {
+      "maps_to": "pink",
+      "support": 21,
+      "total": 23,
+      "ratio": 0.913,
+      "language": "Arabic"
+    },
+    "ನೀಲಿ": {
+      "maps_to": "blue",
+      "support": 21,
+      "total": 21,
+      "ratio": 1.0,
+      "language": "Kannada"
+    },
+    "ഓറഞ്ച്": {
+      "maps_to": "orange",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "പർപ്പിൾ": {
+      "maps_to": "purple",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "language": "Malayalam"
+    },
+    "లేత గోధుమ": {
+      "maps_to": "beige",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "language": "Telugu"
+    },
+    "மல்டி": {
+      "maps_to": "multi",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "language": "Tamil"
+    }
+  },
+  "held_back": {
+    "ബഹുവർണ്ണം": {
+      "suggested": "black",
+      "support": 310,
+      "ratio": 0.881,
+      "language": "Malayalam",
+      "reasons": [
+        "ratio 0.881 below 0.9; spread across colours suggests a multicolour or compound term"
+      ]
+    },
+    "“multi”": {
+      "suggested": "multi",
+      "support": 280,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "term carries quotation marks; a data artifact"
+      ]
+    },
+    "ബഹു വർണം": {
+      "suggested": "white",
+      "support": 24,
+      "ratio": 0.706,
+      "language": "Malayalam",
+      "reasons": [
+        "ratio 0.706 below 0.9; spread across colours suggests a multicolour or compound term"
+      ]
+    },
+    "क्लियर": {
+      "suggested": "clear",
+      "support": 19,
+      "ratio": 1.0,
+      "language": "Hindi",
+      "reasons": [
+        "support 19 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "hnědá": {
+      "suggested": "brown",
+      "support": 19,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 19 below 20"
+      ]
+    },
+    "motivation 114": {
+      "suggested": "multi",
+      "support": 17,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 17 below 20"
+      ]
+    },
+    "כתום": {
+      "suggested": "orange",
+      "support": 15,
+      "ratio": 1.0,
+      "language": "Hebrew",
+      "reasons": [
+        "support 15 below 20"
+      ]
+    },
+    "橘色": {
+      "suggested": "orange",
+      "support": 15,
+      "ratio": 1.0,
+      "language": "Chinese",
+      "reasons": [
+        "support 15 below 20"
+      ]
+    },
+    "오렌지": {
+      "suggested": "orange",
+      "support": 14,
+      "ratio": 1.0,
+      "language": "Korean",
+      "reasons": [
+        "support 14 below 20"
+      ]
+    },
+    "برتقالي": {
+      "suggested": "orange",
+      "support": 13,
+      "ratio": 1.0,
+      "language": "Arabic",
+      "reasons": [
+        "support 13 below 20"
+      ]
+    },
+    "పసుపురంగు": {
+      "suggested": "yellow",
+      "support": 13,
+      "ratio": 1.0,
+      "language": "Telugu",
+      "reasons": [
+        "support 13 below 20"
+      ]
+    },
+    "ఊదా": {
+      "suggested": "purple",
+      "support": 12,
+      "ratio": 1.0,
+      "language": "Telugu",
+      "reasons": [
+        "support 12 below 20"
+      ]
+    },
+    "சிகப்பு": {
+      "suggested": "red",
+      "support": 12,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 12 below 20"
+      ]
+    },
+    "నారింజ": {
+      "suggested": "orange",
+      "support": 11,
+      "ratio": 1.0,
+      "language": "Telugu",
+      "reasons": [
+        "support 11 below 20"
+      ]
+    },
+    "ಹಸಿರು": {
+      "suggested": "green",
+      "support": 11,
+      "ratio": 1.0,
+      "language": "Kannada",
+      "reasons": [
+        "support 11 below 20"
+      ]
+    },
+    "பச்சை": {
+      "suggested": "green",
+      "support": 11,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 11 below 20"
+      ]
+    },
+    "transparent": {
+      "suggested": "black",
+      "support": 10,
+      "ratio": 0.833,
+      "language": "Latin",
+      "reasons": [
+        "support 10 below 20",
+        "ratio 0.833 below 0.9; spread across colours suggests a multicolour or compound term"
+      ]
+    },
+    "bílá": {
+      "suggested": "white",
+      "support": 10,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 10 below 20"
+      ]
+    },
+    "வெள்ளை": {
+      "suggested": "white",
+      "support": 10,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 10 below 20"
+      ]
+    },
+    "பிங்க்": {
+      "suggested": "pink",
+      "support": 9,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 9 below 20"
+      ]
+    },
+    "goud": {
+      "suggested": "gold",
+      "support": 9,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 9 below 20"
+      ]
+    },
+    "różowy": {
+      "suggested": "pink",
+      "support": 8,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 8 below 20"
+      ]
+    },
+    "വ്യക്തമായ": {
+      "suggested": "clear",
+      "support": 8,
+      "ratio": 1.0,
+      "language": "Malayalam",
+      "reasons": [
+        "support 8 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "zlatá": {
+      "suggested": "gold",
+      "support": 8,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 8 below 20"
+      ]
+    },
+    "złoto": {
+      "suggested": "gold",
+      "support": 8,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 8 below 20"
+      ]
+    },
+    "आइवरी (हाथीदांत का रंग)": {
+      "suggested": "ivory",
+      "support": 8,
+      "ratio": 0.889,
+      "language": "Hindi",
+      "reasons": [
+        "support 8 below 20",
+        "ratio 0.889 below 0.9; spread across colours suggests a multicolour or compound term"
+      ]
+    },
+    "tmavorůžová": {
+      "suggested": "pink",
+      "support": 7,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 7 below 20"
+      ]
+    },
+    "červená": {
+      "suggested": "red",
+      "support": 7,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 7 below 20"
+      ]
+    },
+    "സ്വർണ്ണ": {
+      "suggested": "gold",
+      "support": 7,
+      "ratio": 1.0,
+      "language": "Malayalam",
+      "reasons": [
+        "support 7 below 20"
+      ]
+    },
+    "க்ரீன்": {
+      "suggested": "green",
+      "support": 6,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 6 below 20"
+      ]
+    },
+    "zelená": {
+      "suggested": "green",
+      "support": 6,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 6 below 20"
+      ]
+    },
+    "ஆரஞ்ச்": {
+      "suggested": "orange",
+      "support": 5,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 5 below 20"
+      ]
+    },
+    "క్లియర్(clear)": {
+      "suggested": "clear",
+      "support": 5,
+      "ratio": 1.0,
+      "language": "Telugu",
+      "reasons": [
+        "support 5 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "transparente": {
+      "suggested": "clear",
+      "support": 5,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 5 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "ಗುಲಾಬಿ": {
+      "suggested": "pink",
+      "support": 5,
+      "ratio": 1.0,
+      "language": "Kannada",
+      "reasons": [
+        "support 5 below 20"
+      ]
+    },
+    "fialová": {
+      "suggested": "purple",
+      "support": 5,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 5 below 20"
+      ]
+    },
+    "ಕಿತ್ತಳೆ": {
+      "suggested": "orange",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Kannada",
+      "reasons": [
+        "support 4 below 20"
+      ]
+    },
+    "透明": {
+      "suggested": "clear",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Chinese",
+      "reasons": [
+        "support 4 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "ಕ್ಲಿಯರ್ (clear)": {
+      "suggested": "clear",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Kannada",
+      "reasons": [
+        "support 4 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "கிளியர்": {
+      "suggested": "clear",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 4 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "purpurowy": {
+      "suggested": "purple",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 4 below 20"
+      ]
+    },
+    "ಬೀಜ್": {
+      "suggested": "beige",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Kannada",
+      "reasons": [
+        "support 4 below 20"
+      ]
+    },
+    "பர்பல்": {
+      "suggested": "purple",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Tamil",
+      "reasons": [
+        "support 4 below 20"
+      ]
+    },
+    "ചാരനിറം": {
+      "suggested": "gray",
+      "support": 4,
+      "ratio": 1.0,
+      "language": "Malayalam",
+      "reasons": [
+        "support 4 below 20"
+      ]
+    },
+    "బంగారం": {
+      "suggested": "gold",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Telugu",
+      "reasons": [
+        "support 3 below 20"
+      ]
+    },
+    "oranžová": {
+      "suggested": "orange",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Latin",
+      "reasons": [
+        "support 3 below 20"
+      ]
+    },
+    "പലതരം": {
+      "suggested": "multi",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Malayalam",
+      "reasons": [
+        "support 3 below 20"
+      ]
+    },
+    "투명": {
+      "suggested": "clear",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Korean",
+      "reasons": [
+        "support 3 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "كولومبيا بلو": {
+      "suggested": "clear",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Arabic",
+      "reasons": [
+        "support 3 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "שקוף": {
+      "suggested": "clear",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Hebrew",
+      "reasons": [
+        "support 3 below 20",
+        "target 'clear' is not a base colour"
+      ]
+    },
+    "白": {
+      "suggested": "white",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Chinese",
+      "reasons": [
+        "support 3 below 20"
+      ]
+    },
+    "ನೇರಳೆ": {
+      "suggested": "purple",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Kannada",
+      "reasons": [
+        "support 3 below 20"
+      ]
+    },
+    "బూడిద రంగు": {
+      "suggested": "gray",
+      "support": 3,
+      "ratio": 1.0,
+      "language": "Telugu",
+      "reasons": [
+        "support 3 below 20"
+      ]
+    }
+  },
+  "retained_unverified": {
+    "grey": {
+      "mapped_to": "gray",
+      "reason": "within-language synonym; co-occurrence cannot validate two spellings of one English word"
+    }
+  }
+}

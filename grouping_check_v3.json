@@ -1,0 +1,46 @@
+{
+  "generated_utc": "2026-08-30T22:48:17.397878+00:00",
+  "n_products": 400,
+  "criteria": {
+    "min_usable_group": 10,
+    "min_groups": 5,
+    "min_coverage": 0.6,
+    "note": "thresholds identical to passes 1 and 2"
+  },
+  "prior_passes": {
+    "pass1_node_first_segment": "VIABLE but defective: container segments counted as groups",
+    "pass2_node_container_skipped": "NOT VIABLE: coverage 0.58 < 0.60"
+  },
+  "n_groups": 21,
+  "n_missing_category": 0,
+  "missing_examples": [],
+  "groups": {
+    "Grocery and Gourmet Food": 106,
+    "Home and Kitchen": 96,
+    "Clothing Shoes and Jewelry": 46,
+    "Health and Household": 36,
+    "Tools and Home Improvement": 24,
+    "Patio Lawn and Garden": 24,
+    "Electronics": 12,
+    "Beauty and Personal Care": 12,
+    "Unknown": 12,
+    "Office Products": 9,
+    "Industrial and Scientific": 5,
+    "Baby Products": 3,
+    "Pet Supplies": 3,
+    "Sports and Outdoors": 3,
+    "Arts Crafts and Sewing": 2,
+    "Toys and Games": 2,
+    "Video Games": 1,
+    "All Beauty": 1,
+    "Cell Phones and Accessories": 1,
+    "Amazon Fashion": 1,
+    "Musical Instruments": 1
+  },
+  "n_usable_groups": 9,
+  "products_in_usable_groups": 368,
+  "coverage": 0.92,
+  "n_small_groups": 12,
+  "products_in_small_groups": 32,
+  "verdict": "VIABLE"
+}

@@ -1,0 +1,119 @@
+{
+  "generated_utc": "2026-08-30T22:58:38.148626+00:00",
+  "counts": {
+    "products": 400,
+    "triples_before_materialisation": 42105,
+    "triples_final": 42753
+  },
+  "coverage": {
+    "brand": {
+      "n": 400,
+      "rate": 1.0
+    },
+    "bullet_point_values": {
+      "n": 2022,
+      "rate": 5.055
+    },
+    "color_normalized": {
+      "n": 361,
+      "rate": 0.9025
+    },
+    "color_surface": {
+      "n": 179,
+      "rate": 0.4475
+    },
+    "discarded_listings": {
+      "n": 10,
+      "rate": 0.025
+    },
+    "fabric_type_en": {
+      "n": 33,
+      "rate": 0.0825
+    },
+    "fabric_type_present_but_not_en": {
+      "n": 1,
+      "rate": 0.0025
+    },
+    "finish_type": {
+      "n": 13,
+      "rate": 0.0325
+    },
+    "height": {
+      "n": 303,
+      "rate": 0.7575
+    },
+    "item_keywords_values": {
+      "n": 18613,
+      "rate": 46.5325
+    },
+    "item_name": {
+      "n": 400,
+      "rate": 1.0
+    },
+    "item_shape": {
+      "n": 38,
+      "rate": 0.095
+    },
+    "length": {
+      "n": 303,
+      "rate": 0.7575
+    },
+    "main_image_id": {
+      "n": 400,
+      "rate": 1.0
+    },
+    "material_en": {
+      "n": 115,
+      "rate": 0.2875
+    },
+    "material_present_but_not_en": {
+      "n": 10,
+      "rate": 0.025
+    },
+    "node": {
+      "n": 346,
+      "rate": 0.865
+    },
+    "other_image_id": {
+      "n": 1852,
+      "rate": 4.63
+    },
+    "pattern": {
+      "n": 8,
+      "rate": 0.02
+    },
+    "product_type": {
+      "n": 400,
+      "rate": 1.0
+    },
+    "style": {
+      "n": 119,
+      "rate": 0.2975
+    },
+    "weight": {
+      "n": 303,
+      "rate": 0.7575
+    },
+    "width": {
+      "n": 303,
+      "rate": 0.7575
+    }
+  },
+  "h4": {
+    "fabric_type_en_products": 33,
+    "fabric_type_non_en_products": 1,
+    "material_en_products": 115,
+    "recovery_population": 15,
+    "recovery_rate_of_sample": 0.0375,
+    "action_required": "recovery population below 30; redesignate H4 exploratory by amendment before generation"
+  },
+  "materialisation": {
+    "inferred_material_assertions": 31,
+    "eligible_products": 400,
+    "hermit_subset_check": {
+      "ran": true,
+      "n_products_checked": 20,
+      "note": "reasoner loaded the populated subset without inconsistency"
+    }
+  }
+}

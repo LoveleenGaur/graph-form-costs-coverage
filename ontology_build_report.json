@@ -1,0 +1,150 @@
+{
+  "generated_utc": "2026-08-30T22:36:23.971077+00:00",
+  "vocabularies_verified": {
+    "schema.org": {
+      "source": "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+      "loaded": true
+    },
+    "goodrelations": {
+      "source": "http://purl.org/goodrelations/v1",
+      "loaded": true
+    },
+    "prov-o": {
+      "source": "http://www.w3.org/ns/prov-o#",
+      "loaded": true
+    },
+    "skos": {
+      "source": "http://www.w3.org/2004/02/skos/core#",
+      "loaded": true
+    }
+  },
+  "terms_verified": {
+    "https://schema.org/Product": true,
+    "https://schema.org/ProductModel": true,
+    "https://schema.org/Brand": true,
+    "https://schema.org/Offer": true,
+    "https://schema.org/ImageObject": true,
+    "https://schema.org/Review": true,
+    "https://schema.org/PropertyValue": true,
+    "https://schema.org/QuantitativeValue": true,
+    "https://schema.org/name": true,
+    "https://schema.org/brand": true,
+    "https://schema.org/category": true,
+    "https://schema.org/color": true,
+    "https://schema.org/material": true,
+    "https://schema.org/pattern": true,
+    "https://schema.org/image": true,
+    "https://schema.org/additionalProperty": true,
+    "https://schema.org/productID": true,
+    "https://schema.org/sku": true,
+    "https://schema.org/isVariantOf": true,
+    "https://schema.org/isSimilarTo": true,
+    "https://schema.org/offers": true,
+    "https://schema.org/seller": true,
+    "https://schema.org/review": true,
+    "https://schema.org/reviewBody": true,
+    "https://schema.org/weight": true,
+    "https://schema.org/width": true,
+    "https://schema.org/height": true,
+    "https://schema.org/depth": true,
+    "http://purl.org/goodrelations/v1#ProductOrService": true,
+    "http://purl.org/goodrelations/v1#ProductOrServiceModel": true,
+    "http://purl.org/goodrelations/v1#Offering": true,
+    "http://purl.org/goodrelations/v1#BusinessEntity": true,
+    "http://purl.org/goodrelations/v1#QuantitativeValue": true,
+    "http://purl.org/goodrelations/v1#hasBrand": true,
+    "http://purl.org/goodrelations/v1#hasManufacturer": true,
+    "http://purl.org/goodrelations/v1#hasUnitOfMeasurement": true,
+    "http://purl.org/goodrelations/v1#width": true,
+    "http://purl.org/goodrelations/v1#depth": true,
+    "http://purl.org/goodrelations/v1#height": true,
+    "http://purl.org/goodrelations/v1#weight": true,
+    "http://www.w3.org/ns/prov#Entity": true,
+    "http://www.w3.org/ns/prov#wasDerivedFrom": true,
+    "http://www.w3.org/ns/prov#Activity": true,
+    "http://www.w3.org/ns/prov#wasGeneratedBy": true,
+    "http://www.w3.org/2004/02/skos/core#Concept": true,
+    "http://www.w3.org/2004/02/skos/core#broader": true,
+    "http://www.w3.org/2004/02/skos/core#prefLabel": true,
+    "http://www.w3.org/2004/02/skos/core#altLabel": true
+  },
+  "terms_absent": [],
+  "new_terms": {
+    "https://w3id.org/mpkg/ontology#hasPrimaryImage": {
+      "term_considered": "schema:primaryImageOfPage",
+      "verified_reason_inadequate": "domainIncludes is schema:WebPage, not schema:Product, so reuse would misapply the term. Verified 29 August 2026.",
+      "competency_question": "CQ11"
+    },
+    "https://w3id.org/mpkg/ontology#hasNormalizedColor": {
+      "term_considered": "schema:color, gr:color",
+      "verified_reason_inadequate": "schema:color has rangeIncludes schema:Text only and cannot point at a normalised resource. gr:color is a DatatypeProperty with range rdfs:Literal and maximum cardinality one, which conflicts with ABO records carrying multiple language-tagged colour values. Verified 29 August 2026.",
+      "competency_question": "CQ5, CQ6"
+    },
+    "https://w3id.org/mpkg/ontology#hasNormalizedMaterial": {
+      "term_considered": "schema:material",
+      "verified_reason_inadequate": "schema:material is retained for the surface string; a separate object property is required to reach a normalised concept and to serve as the superproperty for fabric-type recovery.",
+      "competency_question": "CQ7, CQ8"
+    },
+    "https://w3id.org/mpkg/ontology#hasFabricType": {
+      "term_considered": "schema:material",
+      "verified_reason_inadequate": "no schema.org or GoodRelations term distinguishes fabric type from material, and the distinction is required to make the recovery entailment explicit rather than hidden in a script.",
+      "competency_question": "CQ8"
+    },
+    "https://w3id.org/mpkg/ontology#hasProductType": {
+      "term_considered": "schema:category, gr:category",
+      "verified_reason_inadequate": "schema:category rangeIncludes Text, CategoryCode, Thing and URL, and gr:category is a DatatypeProperty with range rdfs:Literal. Neither yields the traversable concept hierarchy CQ4 requires.",
+      "competency_question": "CQ3, CQ4"
+    },
+    "https://w3id.org/mpkg/ontology#derivationMethod": {
+      "term_considered": "prov:wasGeneratedBy alone",
+      "verified_reason_inadequate": "PROV-O records that an entity was generated by an activity but does not by itself give a queryable asserted-versus-inferred flag, which CQ9 needs directly.",
+      "competency_question": "CQ9"
+    },
+    "https://w3id.org/mpkg/ontology#sourceField": {
+      "term_considered": "prov:wasDerivedFrom",
+      "verified_reason_inadequate": "prov:wasDerivedFrom identifies a source entity but not the field within it. CQ10 requires dataset and field.",
+      "competency_question": "CQ10"
+    },
+    "https://w3id.org/mpkg/ontology#retainedListing": {
+      "term_considered": "schema:isVariantOf",
+      "verified_reason_inadequate": "isVariantOf relates a product to a base ProductModel or ProductGroup. It does not express which of several equivalent locale listings a processing rule selected, which CQ14 asks.",
+      "competency_question": "CQ13, CQ14"
+    },
+    "https://w3id.org/mpkg/ontology#matchEvidence": {
+      "term_considered": "schema:sameAs, schema:isSimilarTo",
+      "verified_reason_inadequate": "both assert a relation but neither carries the evidence for it. CQ15 asks for the evidence, not only the assertion.",
+      "competency_question": "CQ15"
+    }
+  },
+  "open_actions": [
+    "Register the w3id.org/mpkg redirect before depositing the artifact."
+  ],
+  "deliberately_unused": {
+    "http://purl.org/goodrelations/v1#ActualProductOrServiceInstance": "DEPRECATED by the vocabulary itself, superseded by gr:Individual",
+    "https://schema.org/primaryImageOfPage": "domainIncludes is schema:WebPage, not schema:Product"
+  },
+  "n_triples": 121,
+  "round_trip": {
+    "triples_written": 121,
+    "triples_reparsed": 121,
+    "imports_expected": [
+      "http://purl.org/goodrelations/v1",
+      "http://www.w3.org/2004/02/skos/core#",
+      "http://www.w3.org/ns/prov#",
+      "https://schema.org/"
+    ],
+    "imports_reparsed": [
+      "http://purl.org/goodrelations/v1",
+      "http://www.w3.org/2004/02/skos/core#",
+      "http://www.w3.org/ns/prov#",
+      "https://schema.org/"
+    ],
+    "imports_missing": [],
+    "ok": true
+  },
+  "consistency": {
+    "checked_here": false,
+    "reason": "owl:imports dereferencing fails on https://schema.org/, which serves HTML. Not an inconsistency in this ontology.",
+    "checked_by": "build_03_reasoning_repair.py"
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "generated_utc": "2026-08-30T22:08:02.452941+00:00",
+  "config": {
+    "max_lines_per_category": 4000000,
+    "min_profile_items": 5
+  },
+  "q4_duplicates": {
+    "n_unique_ids": 145615,
+    "n_ids_with_duplicates": 1932,
+    "n_extra_records": 2087,
+    "multiplicity": {
+      "2": 1794,
+      "3": 125,
+      "4": 9,
+      "5": 4
+    },
+    "field_varies_within_group": {
+      "domain_name": 1932,
+      "country": 1859,
+      "name": 1765,
+      "main_image_id": 694,
+      "marketplace": 143,
+      "product_type": 89
+    },
+    "examples": [
+      {
+        "item_id": "B084LLQH9N",
+        "records": [
+          {
+            "country": "CA",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.ca",
+            "product_type": "SHOES",
+            "main_image_id": "71S8jh9mayL",
+            "n_bullets": 0,
+            "name": "find. Women's Felix-1w1-112 Brogue, Blue Navy, 7"
+          },
+          {
+            "country": "NL",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.nl",
+            "product_type": "SHOES",
+            "main_image_id": "71S8jh9mayL",
+            "n_bullets": 0,
+            "name": "vinden. Felix-1w1-112, Brogue voor dames,Blauw marine,5 UK"
+          }
+        ]
+      },
+      {
+        "item_id": "B078VTMYYF",
+        "records": [
+          {
+            "country": "US",
+            "marketplace": "AmazonFresh",
+            "domain_name": "fresh.amazon.com",
+            "product_type": "PET_SUPPLIES",
+            "main_image_id": "71i8SuSVKGL",
+            "n_bullets": 6,
+            "name": "Amazon Brand - Wag Dry Dog Food for Puppies, Chicken and Lentil Recipe (5 lb. Bag) Trial"
+          },
+          {
+            "country": "US",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.com",
+            "product_type": "PET_SUPPLIES",
+            "main_image_id": "41pDGf27V4L",
+            "n_bullets": 6,
+            "name": "Amazon Brand - Wag Dry Dog Food for Puppies, Chicken and Lentil Recipe (5 lb. Bag) Trial"
+          }
+        ]
+      },
+      {
+        "item_id": "B01MTEIBYL",
+        "records": [
+          {
+            "country": "AU",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.com.au",
+            "product_type": "SHOES",
+            "main_image_id": "81cKm0WAVPL",
+            "n_bullets": 2,
+            "name": "The Fix Amazon Brand Women's Bond Studded Block Heel Dress Sandal,Matte Silver Mirror,10 B US"
+          },
+          {
+            "country": "US",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.com",
+            "product_type": "SHOES",
+            "main_image_id": "81cKm0WAVPL",
+            "n_bullets": 6,
+            "name": "THE FIX \u5973\u5f0f BOND \u94c6\u9489\u9ad8\u8ddf\u51c9\u978b, \u94f6\u8272, 10 B(M) \u7f8e\u56fd"
+          }
+        ]
+      },
+      {
+        "item_id": "B07PMT5Y8D",
+        "records": [
+          {
+            "country": "GB",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.co.uk",
+            "product_type": "SHOES",
+            "main_image_id": "61LXr87tpJL",
+            "n_bullets": 5,
+            "name": "Amazon Essentials Belice Ballet Flat, Black, 12.5 M US"
+          },
+          {
+            "country": "IT",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.it",
+            "product_type": "SHOES",
+            "main_image_id": "61LXr87tpJL",
+            "n_bullets": 5,
+            "name": "Amazon Essentials Belice Women's Ballet Flat, Cruz V2 Fresh Foam, 47 EU"
+          }
+        ]
+      },
+      {
+        "item_id": "B0812CNMVP",
+        "records": [
+          {
+            "country": "DE",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.de",
+            "product_type": "SHOES",
+            "main_image_id": "71Xc-lEjOAL",
+            "n_bullets": 0,
+            "name": "Amazon Brand: Find Driver Women's Slipper"
+          },
+          {
+            "country": "GB",
+            "marketplace": "Amazon",
+            "domain_name": "amazon.co.uk",
+            "product_type": "SHOES",
+            "main_image_id": "71jmQxZolKL",
+            "n_bullets": 0,
+            "name": "Amazon Brand - FIND. Driver, Women\u2019s Loafer"
+          }
+        ]
+      }
+    ]
+  },
+  "q5_review_density": {
+    "n_linked": 18279,
+    "linked_by_category": {
+      "Grocery and Gourmet Food": 3893,
+      "Home and Kitchen": 3576,
+      "Clothing Shoes and Jewelry": 3117,
+      "Tools and Home Improvement": 1868,
+      "Health and Household": 1649,
+      "Electronics": 717,
+      "Patio Lawn and Garden": 583,
+      "Office Products": 572,
+      "Sports and Outdoors": 351,
+      "Beauty and Personal Care": 350,
+      "Industrial and Scientific": 341,
+      "Unknown": 261,
+      "Baby Products": 199,
+      "Cell Phones and Accessories": 155,
+      "Pet Supplies": 149,
+      "Automotive": 140,
+      "Video Games": 84,
+      "Musical Instruments": 76,
+      "Toys and Games": 64,
+      "Amazon Fashion": 50,
+      "Arts Crafts and Sewing": 43,
+      "Health and Personal Care": 19,
+      "Appliances": 12,
+      "All Beauty": 8,
+      "CDs and Vinyl": 2
+    },
+    "Grocery_and_Gourmet_Food": {
+      "category": "Grocery and Gourmet Food",
+      "n_linked_items_in_category": 3893,
+      "lines_scanned": 4000001,
+      "truncated": true,
+      "reviews_on_linked_items": 44371,
+      "distinct_linked_items_with_reviews": 3459,
+      "coverage_of_linked_items_in_category": 0.8885,
+      "median_reviews_per_matched_item": 7,
+      "distinct_users": 26612,
+      "users_with_ge_5_linked_reviews": 1263,
+      "mean_review_text_chars": 145.3,
+      "elapsed_s": 121.1
+    },
+    "Home_and_Kitchen": {
+      "category": "Home and Kitchen",
+      "n_linked_items_in_category": 3576,
+      "lines_scanned": 4000001,
+      "truncated": true,
+      "reviews_on_linked_items": 7039,
+      "distinct_linked_items_with_reviews": 1532,
+      "coverage_of_linked_items_in_category": 0.4284,
+      "median_reviews_per_matched_item": 2,
+      "distinct_users": 5565,
+      "users_with_ge_5_linked_reviews": 109,
+      "mean_review_text_chars": 286.3,
+      "elapsed_s": 137.0
+    },
+    "Clothing_Shoes_and_Jewelry": {
+      "category": "Clothing Shoes and Jewelry",
+      "n_linked_items_in_category": 3117,
+      "lines_scanned": 4000001,
+      "truncated": true,
+      "reviews_on_linked_items": 3118,
+      "distinct_linked_items_with_reviews": 1073,
+      "coverage_of_linked_items_in_category": 0.3442,
+      "median_reviews_per_matched_item": 1,
+      "distinct_users": 2630,
+      "users_with_ge_5_linked_reviews": 27,
+      "mean_review_text_chars": 210.1,
+      "elapsed_s": 124.1
+    },
+    "Tools_and_Home_Improvement": {
+      "category": "Tools and Home Improvement",
+      "n_linked_items_in_category": 1868,
+      "lines_scanned": 4000001,
+      "truncated": true,
+      "reviews_on_linked_items": 6077,
+      "distinct_linked_items_with_reviews": 1380,
+      "coverage_of_linked_items_in_category": 0.7388,
+      "median_reviews_per_matched_item": 3,
+      "distinct_users": 4650,
+      "users_with_ge_5_linked_reviews": 109,
+      "mean_review_text_chars": 312.0,
+      "elapsed_s": 129.7
+    },
+    "Health_and_Household": {
+      "category": "Health and Household",
+      "n_linked_items_in_category": 1649,
+      "lines_scanned": 4000001,
+      "truncated": true,
+      "reviews_on_linked_items": 18817,
+      "distinct_linked_items_with_reviews": 1240,
+      "coverage_of_linked_items_in_category": 0.752,
+      "median_reviews_per_matched_item": 5,
+      "distinct_users": 15299,
+      "users_with_ge_5_linked_reviews": 177,
+      "mean_review_text_chars": 191.8,
+      "elapsed_s": 126.6
+    }
+  }
+}

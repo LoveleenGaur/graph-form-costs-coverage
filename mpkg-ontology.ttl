@@ -1,0 +1,153 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix gr: <http://purl.org/goodrelations/v1#> .
+@prefix mpkg: <https://w3id.org/mpkg/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdo: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/mpkg/ontology> a owl:Ontology ;
+    dcterms:description "An ontology for multimodal product knowledge in direct-selling content generation. Reuses schema.org as the primary assertion layer, GoodRelations for unit-bearing quantities and alignment, PROV-O for attribute provenance, and SKOS for category and value normalisation. Scope is bounded by twenty competency questions." ;
+    dcterms:title "Multimodal Product Knowledge Graph Ontology (MPKG)" ;
+    owl:imports <http://purl.org/goodrelations/v1>,
+        skos:,
+        prov:,
+        sdo: ;
+    owl:versionInfo "1.0.0" .
+
+mpkg:Asserted a mpkg:DerivationMethod ;
+    rdfs:label "Asserted"@en ;
+    rdfs:comment "Stated in the source record."@en .
+
+mpkg:EligibleProduct a owl:Class ;
+    rdfs:label "Eligible product"@en ;
+    rdfs:comment "A product whose attribute set is complete enough for demonstration content generation. Defined so that eligibility (CQ19) is entailed by the reasoner rather than computed by an external script."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty mpkg:hasPrimaryImage ],
+        [ a owl:Restriction ;
+            owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty sdo:brand ] .
+
+mpkg:Inference a owl:Class ;
+    rdfs:label "Inference activity"@en ;
+    rdfs:comment "The reasoning activity that generated an inferred attribute assertion."@en ;
+    rdfs:subClassOf prov:Activity .
+
+mpkg:Inferred a mpkg:DerivationMethod ;
+    rdfs:label "Inferred"@en ;
+    rdfs:comment "Derived by reasoning over the ontology."@en .
+
+mpkg:deduplicationReason a owl:DatatypeProperty ;
+    rdfs:label "deduplication reason"@en ;
+    rdfs:comment "The clause of the deduplication rule under which a listing was discarded, making the rule auditable by query."@en ;
+    rdfs:domain mpkg:MarketplaceListing ;
+    rdfs:range xsd:string .
+
+mpkg:derivationMethod a owl:ObjectProperty ;
+    rdfs:label "derivation method"@en ;
+    rdfs:comment "Whether an attribute assertion was stated in the source record or derived by reasoning."@en ;
+    rdfs:domain mpkg:AttributeAssertion ;
+    rdfs:range mpkg:DerivationMethod .
+
+mpkg:discardedListing a owl:ObjectProperty ;
+    rdfs:label "discarded listing"@en ;
+    rdfs:comment "A marketplace listing discarded by the deduplication rule."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range mpkg:MarketplaceListing .
+
+mpkg:hasFabricType a owl:ObjectProperty ;
+    rdfs:label "has fabric type"@en ;
+    rdfs:comment "Fabric type as recorded in the source catalogue. Declared a subproperty of hasNormalizedMaterial so that a reasoner recovers a material for products where fabric type is present and material is absent. This is the sound-entailment route for H4: no material is guessed from product type."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range mpkg:NormalizedMaterial ;
+    rdfs:subPropertyOf mpkg:hasNormalizedMaterial .
+
+mpkg:hasNormalizedColor a owl:ObjectProperty ;
+    rdfs:label "has normalised colour"@en ;
+    rdfs:comment "Relates a product to a normalised colour concept, as distinct from the surface colour string asserted with schema:color."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range mpkg:NormalizedColor .
+
+mpkg:hasProductType a owl:ObjectProperty ;
+    rdfs:label "has product type"@en ;
+    rdfs:comment "Relates a product to its catalogue product type concept. schema:category is additionally asserted as text for interoperability with schema.org-annotated web data."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range mpkg:ProductType .
+
+mpkg:matchEvidence a owl:DatatypeProperty ;
+    rdfs:label "match evidence"@en ;
+    rdfs:comment "The evidence supporting an asserted cross-schema identity, for example a WDC Products gold-standard label."@en ;
+    rdfs:range xsd:string .
+
+mpkg:retainedListing a owl:ObjectProperty ;
+    rdfs:label "retained listing"@en ;
+    rdfs:comment "The marketplace listing retained by the deduplication rule."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range mpkg:MarketplaceListing .
+
+mpkg:sourceDataset a owl:ObjectProperty ;
+    rdfs:label "source dataset"@en ;
+    rdfs:comment "The dataset an attribute assertion came from."@en ;
+    rdfs:domain mpkg:AttributeAssertion ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf prov:wasDerivedFrom .
+
+mpkg:sourceField a owl:DatatypeProperty ;
+    rdfs:label "source field"@en ;
+    rdfs:comment "The field name in the source dataset from which an attribute assertion was taken, for example bullet_point or item_dimensions."@en ;
+    rdfs:domain mpkg:AttributeAssertion ;
+    rdfs:range xsd:string .
+
+mpkg:NormalizedColor a owl:Class ;
+    rdfs:label "Normalised colour"@en ;
+    rdfs:comment "A normalised colour concept, distinct from the surface colour string. Supports CQ5 and CQ6."@en ;
+    rdfs:subClassOf skos:Concept .
+
+mpkg:ProductType a owl:Class ;
+    rdfs:label "Product type"@en ;
+    rdfs:comment "A catalogue product type, modelled as a SKOS concept so that the hierarchy is navigable (CQ4). schema:category was considered but its range is Text or Thing, which does not yield a traversable hierarchy."@en ;
+    rdfs:subClassOf skos:Concept .
+
+mpkg:hasNormalizedMaterial a owl:ObjectProperty ;
+    rdfs:label "has normalised material"@en ;
+    rdfs:comment "Relates a product to a normalised material concept."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range mpkg:NormalizedMaterial .
+
+mpkg:hasPrimaryImage a owl:ObjectProperty ;
+    rdfs:label "has primary image"@en ;
+    rdfs:comment "Relates a product to its principal catalogue image."@en ;
+    rdfs:domain mpkg:Product ;
+    rdfs:range sdo:ImageObject ;
+    rdfs:subPropertyOf sdo:image .
+
+mpkg:NormalizedMaterial a owl:Class ;
+    rdfs:label "Normalised material"@en ;
+    rdfs:comment "A normalised material concept. Supports CQ7 and CQ8."@en ;
+    rdfs:subClassOf skos:Concept .
+
+mpkg:AttributeAssertion a owl:Class ;
+    rdfs:label "Attribute assertion"@en ;
+    rdfs:comment "A reified product attribute carrying its own provenance, so that asserted and inferred attributes can be distinguished (CQ9) and each attribute can be traced to its source dataset and field (CQ10)."@en ;
+    rdfs:subClassOf prov:Entity,
+        sdo:PropertyValue .
+
+mpkg:DerivationMethod a owl:Class ;
+    rdfs:label "Derivation method"@en ;
+    rdfs:comment "Asserted or inferred."@en .
+
+mpkg:MarketplaceListing a owl:Class ;
+    rdfs:label "Marketplace listing"@en ;
+    rdfs:comment "One locale-specific listing of a product. Distinct listings of the same product across marketplaces are the subject of CQ13 and CQ14."@en ;
+    rdfs:subClassOf gr:Offering,
+        sdo:Offer .
+
+mpkg:Product a owl:Class ;
+    rdfs:label "Product"@en ;
+    rdfs:comment "A product model as recorded in a source catalogue. Aligned to schema:Product and gr:ProductOrServiceModel. Not an individual physical item; gr:ActualProductOrServiceInstance is deprecated and is not used."@en ;
+    rdfs:subClassOf gr:ProductOrServiceModel,
+        sdo:Product .
+

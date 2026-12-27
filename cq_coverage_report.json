@@ -1,0 +1,471 @@
+{
+  "generated_utc": "2026-08-31T06:08:55.782530+00:00",
+  "n_questions": 20,
+  "queries": {
+    "CQ1": {
+      "question": "What attributes are asserted for a given product?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product ?propertyName ?value ?derivation\nWHERE {\n  ?product a mpkg:Product ;\n           sdo:additionalProperty ?assertion .\n  ?assertion a mpkg:AttributeAssertion ;\n             sdo:name ?propertyName ;\n             sdo:value ?value .\n  OPTIONAL { ?assertion mpkg:derivationMethod ?derivation }\n}\nORDER BY ?product ?propertyName\nLIMIT 200",
+      "compiles": true,
+      "n_results": 200,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B000063CB3",
+          "brand",
+          "Astonica",
+          "https://w3id.org/mpkg/ontology#Asserted"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B000063CB3",
+          "material",
+          "Cast Iron",
+          "https://w3id.org/mpkg/ontology#Asserted"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B000BIU1XC",
+          "brand",
+          "Strathwood by Amazon.com",
+          "https://w3id.org/mpkg/ontology#Asserted"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ2": {
+      "question": "What is the brand of a product, and which products share it?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?brand (COUNT(DISTINCT ?product) AS ?nProducts)\nWHERE {\n  ?product a mpkg:Product ;\n           sdo:brand ?brand .\n}\nGROUP BY ?brand\nORDER BY DESC(?nProducts)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 46,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/brand/amazonbasics",
+          "62"
+        ],
+        [
+          "https://w3id.org/mpkg/data/brand/365-everyday-value",
+          "45"
+        ],
+        [
+          "https://w3id.org/mpkg/data/brand/365-by-whole-foods-market",
+          "44"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ3": {
+      "question": "Which products belong to a given product type?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?type ?typeLabel (COUNT(DISTINCT ?product) AS ?nProducts)\nWHERE {\n  ?product a mpkg:Product ;\n           mpkg:hasProductType ?type .\n  OPTIONAL { ?type skos:prefLabel ?typeLabel }\n}\nGROUP BY ?type ?typeLabel\nORDER BY DESC(?nProducts)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 100,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/type/outdoor_living",
+          "OUTDOOR_LIVING",
+          "6"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/chair",
+          "CHAIR",
+          "6"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/table",
+          "TABLE",
+          "6"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ4": {
+      "question": "Parent category and sibling types of a product type.",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?type ?parent ?sibling\nWHERE {\n  ?type a mpkg:ProductType ;\n        skos:broader ?parent .\n  ?sibling skos:broader ?parent .\n  FILTER (?sibling != ?type)\n}\nORDER BY ?parent ?type\nLIMIT 200",
+      "compiles": true,
+      "n_results": 94,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/type/home_furniture_and_decor",
+          "https://w3id.org/mpkg/data/node/accent-furniture",
+          "https://w3id.org/mpkg/data/node/ottomans"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/dairy_based_cream",
+          "https://w3id.org/mpkg/data/node/almond-milk",
+          "https://w3id.org/mpkg/data/type/milk_substitute"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/milk_substitute",
+          "https://w3id.org/mpkg/data/node/almond-milk",
+          "https://w3id.org/mpkg/data/type/dairy_based_cream"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ5": {
+      "question": "Which products have a given normalised colour?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?colour ?colourLabel (COUNT(DISTINCT ?product) AS ?nProducts)\nWHERE {\n  ?product a mpkg:Product ;\n           mpkg:hasNormalizedColor ?colour .\n  OPTIONAL { ?colour skos:prefLabel ?colourLabel }\n}\nGROUP BY ?colour ?colourLabel\nORDER BY DESC(?nProducts)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 17,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/color/black",
+          "black",
+          "25"
+        ],
+        [
+          "https://w3id.org/mpkg/data/color/brown",
+          "brown",
+          "16"
+        ],
+        [
+          "https://w3id.org/mpkg/data/color/gray",
+          "gray",
+          "13"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ6": {
+      "question": "Which surface colour strings map to the same normalised colour?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?colour ?colourLabel (COUNT(DISTINCT ?surface) AS ?nSurfaceForms)\n       (GROUP_CONCAT(DISTINCT ?surface; separator=\" | \") AS ?forms)\nWHERE {\n  ?product mpkg:hasNormalizedColor ?colour ;\n           sdo:color ?surface .\n  OPTIONAL { ?colour skos:prefLabel ?colourLabel }\n}\nGROUP BY ?colour ?colourLabel\nHAVING (COUNT(DISTINCT ?surface) > 1)\nORDER BY DESC(?nSurfaceForms)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 13,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/color/brown",
+          "brown",
+          "8",
+          "Brown | Khaki/Brown | Pebble | Natural | Glass | Light Wood | Cognac Suede | Tan"
+        ],
+        [
+          "https://w3id.org/mpkg/data/color/blue",
+          "blue",
+          "8",
+          "Blue | Sand | Natural+black Iron | Denim | Ocean Blue | Lagoon | Beige | Navy"
+        ],
+        [
+          "https://w3id.org/mpkg/data/color/black",
+          "black",
+          "7",
+          "Black | Matte Black | Glass | Charcoal | Black/Brown | Black (Black Black) | Black and White"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ7": {
+      "question": "What material is a product made of, and which share it?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?material ?materialLabel (COUNT(DISTINCT ?product) AS ?nProducts)\nWHERE {\n  ?product a mpkg:Product ;\n           mpkg:hasNormalizedMaterial ?material .\n  OPTIONAL { ?material skos:prefLabel ?materialLabel }\n}\nGROUP BY ?material ?materialLabel\nORDER BY DESC(?nProducts)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 50,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/material/metal",
+          "metal",
+          "22"
+        ],
+        [
+          "https://w3id.org/mpkg/data/material/wood",
+          "wood",
+          "17"
+        ],
+        [
+          "https://w3id.org/mpkg/data/material/polyester",
+          "polyester",
+          "14"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ8": {
+      "question": "Products with no asserted material but a material derived by reasoning.",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product ?derivedMaterial\nWHERE {\n  ?product a mpkg:Product ;\n           mpkg:hasNormalizedMaterial ?derivedMaterial .\n  FILTER NOT EXISTS { ?product sdo:material ?assertedMaterial }\n  FILTER EXISTS { ?product mpkg:hasFabricType ?fabric }\n}\nORDER BY ?product\nLIMIT 200",
+      "compiles": true,
+      "n_results": 24,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B00VRMBZG8",
+          "https://w3id.org/mpkg/data/material/pvc"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B01MRBH4S6",
+          "https://w3id.org/mpkg/data/material/leather"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B01MSCUYY2",
+          "https://w3id.org/mpkg/data/material/leather"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ9": {
+      "question": "For a product, which attributes are asserted and which inferred?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?derivation (COUNT(?assertion) AS ?nAssertions)\n       (COUNT(DISTINCT ?product) AS ?nProducts)\nWHERE {\n  ?product sdo:additionalProperty ?assertion .\n  ?assertion mpkg:derivationMethod ?derivation .\n}\nGROUP BY ?derivation\nORDER BY DESC(?nAssertions)",
+      "compiles": true,
+      "n_results": 2,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/ontology#Asserted",
+          "2084",
+          "400"
+        ],
+        [
+          "https://w3id.org/mpkg/ontology#Inferred",
+          "31",
+          "31"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ10": {
+      "question": "Provenance of each asserted attribute: dataset and field.",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?dataset ?sourceField (COUNT(?assertion) AS ?nAssertions)\nWHERE {\n  ?assertion a mpkg:AttributeAssertion ;\n             mpkg:sourceField ?sourceField .\n  OPTIONAL { ?assertion mpkg:sourceDataset ?dataset }\n}\nGROUP BY ?dataset ?sourceField\nORDER BY DESC(?nAssertions)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 12,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/dataset/abo",
+          "brand",
+          "400"
+        ],
+        [
+          "https://w3id.org/mpkg/data/dataset/abo",
+          "height",
+          "303"
+        ],
+        [
+          "https://w3id.org/mpkg/data/dataset/abo",
+          "length",
+          "303"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ11": {
+      "question": "Which images belong to a product, and which is primary?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product ?primary (COUNT(DISTINCT ?other) AS ?nAdditional)\nWHERE {\n  ?product a mpkg:Product ;\n           mpkg:hasPrimaryImage ?primary .\n  OPTIONAL {\n    ?product sdo:image ?other .\n    FILTER (?other != ?primary)\n  }\n}\nGROUP BY ?product ?primary\nLIMIT 200",
+      "compiles": true,
+      "n_results": 200,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B000063CB3",
+          "https://w3id.org/mpkg/data/image/51r1bq2dnsl",
+          "0"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B000BIU1XC",
+          "https://w3id.org/mpkg/data/image/51630e0zyml",
+          "2"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B000BIVK5A",
+          "https://w3id.org/mpkg/data/image/5134z44dhwl",
+          "4"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ12": {
+      "question": "Which products have more than one image?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product (COUNT(DISTINCT ?image) AS ?nImages)\nWHERE {\n  ?product a mpkg:Product ;\n           sdo:image ?image .\n}\nGROUP BY ?product\nHAVING (COUNT(DISTINCT ?image) > 1)\nORDER BY DESC(?nImages)\nLIMIT 200",
+      "compiles": true,
+      "n_results": 200,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B00VRMBZG8",
+          "15"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B07X24F91Y",
+          "13"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B00MJEYM5O",
+          "11"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ13": {
+      "question": "Which listings denote the same product across marketplaces?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product (COUNT(DISTINCT ?listing) AS ?nListings)\n       (GROUP_CONCAT(DISTINCT ?domain; separator=\" | \") AS ?domains)\nWHERE {\n  ?product a mpkg:Product .\n  { ?product mpkg:retainedListing ?listing }\n  UNION\n  { ?product mpkg:discardedListing ?listing }\n  OPTIONAL { ?listing sdo:name ?domain }\n}\nGROUP BY ?product\nHAVING (COUNT(DISTINCT ?listing) > 1)\nORDER BY DESC(?nListings)\nLIMIT 200",
+      "compiles": true,
+      "n_results": 9,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B00EZ1ZTFG",
+          "3",
+          "primenow.amazon.com | amazon.de | amazon.sg"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B00BGNB9CS",
+          "2",
+          "amazon.co.jp | amazon.ca"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B0745QYWP1",
+          "2",
+          "amazon.com/go | amazon.ca"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ14": {
+      "question": "Which listing was retained, which discarded, and on what ground?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product ?retained ?discarded ?reason\nWHERE {\n  ?product mpkg:retainedListing ?retained ;\n           mpkg:discardedListing ?discarded .\n  OPTIONAL { ?discarded mpkg:deduplicationReason ?reason }\n}\nORDER BY ?product\nLIMIT 200",
+      "compiles": true,
+      "n_results": 10,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B00BGNB9CS",
+          "https://w3id.org/mpkg/data/listing/B00BGNB9CS/amazon-co-jp",
+          "https://w3id.org/mpkg/data/listing/B00BGNB9CS/amazon-ca",
+          "Protocol 4: locale variant not selected; retained amazon.co.jp"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B00EZ1ZTFG",
+          "https://w3id.org/mpkg/data/listing/B00EZ1ZTFG/primenow-amazon-com",
+          "https://w3id.org/mpkg/data/listing/B00EZ1ZTFG/amazon-de",
+          "Protocol 4: locale variant not selected; retained primenow.amazon.com"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B00EZ1ZTFG",
+          "https://w3id.org/mpkg/data/listing/B00EZ1ZTFG/primenow-amazon-com",
+          "https://w3id.org/mpkg/data/listing/B00EZ1ZTFG/amazon-sg",
+          "Protocol 4: locale variant not selected; retained primenow.amazon.com"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ15": {
+      "question": "Which WDC offers denote the same product, and what is the evidence?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product ?offer ?evidence\nWHERE {\n  ?product a mpkg:Product .\n  { ?product sdo:sameAs ?offer } UNION { ?product sdo:isSimilarTo ?offer }\n  OPTIONAL { ?product mpkg:matchEvidence ?evidence }\n}\nORDER BY ?product\nLIMIT 200",
+      "compiles": true,
+      "n_results": 0,
+      "sample": [],
+      "answerable": false
+    },
+    "CQ16": {
+      "question": "Which products have reviews, and how many?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product (COUNT(?review) AS ?nReviews)\nWHERE {\n  ?product a mpkg:Product ;\n           sdo:review ?review .\n}\nGROUP BY ?product\nORDER BY DESC(?nReviews)\nLIMIT 200",
+      "compiles": true,
+      "n_results": 200,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B002VPE21A",
+          "20"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B005FTM8Y2",
+          "20"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B006ZT4VA0",
+          "20"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ17": {
+      "question": "Which attributes are most mentioned in reviews of a product type?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?type ?propertyName (COUNT(*) AS ?nMentions)\nWHERE {\n  ?product a mpkg:Product ;\n           mpkg:hasProductType ?type ;\n           sdo:review ?review ;\n           sdo:additionalProperty ?assertion .\n  ?assertion sdo:name ?propertyName ;\n             sdo:value ?value .\n  ?review sdo:reviewBody ?text .\n  FILTER (CONTAINS(LCASE(STR(?text)), LCASE(STR(?value))))\n}\nGROUP BY ?type ?propertyName\nORDER BY DESC(?nMentions)\nLIMIT 100",
+      "compiles": true,
+      "n_results": 100,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/type/thermoplastic_filament",
+          "material",
+          "11"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/fruit",
+          "brand",
+          "10"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/bench",
+          "material",
+          "8"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ18": {
+      "question": "Which products have dimensions, and in what units?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?product ?dimension ?value ?unit\nWHERE {\n  ?product a mpkg:Product .\n  { ?product sdo:width ?q  . BIND(\"width\"  AS ?dimension) }\n  UNION\n  { ?product sdo:height ?q . BIND(\"height\" AS ?dimension) }\n  UNION\n  { ?product sdo:depth ?q  . BIND(\"depth\"  AS ?dimension) }\n  UNION\n  { ?product sdo:weight ?q . BIND(\"weight\" AS ?dimension) }\n  ?q sdo:value ?value .\n  OPTIONAL { ?q gr:hasUnitOfMeasurement ?unit }\n}\nORDER BY ?product\nLIMIT 200",
+      "compiles": true,
+      "n_results": 200,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/product/B000FUM4Z4",
+          "width",
+          "10",
+          "inches"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B000FUM4Z4",
+          "height",
+          "3",
+          "inches"
+        ],
+        [
+          "https://w3id.org/mpkg/data/product/B000FUM4Z4",
+          "depth",
+          "22",
+          "inches"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ19": {
+      "question": "Which products are eligible for demonstration content generation?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?type (COUNT(DISTINCT ?product) AS ?nEligible)\nWHERE {\n  ?product a mpkg:EligibleProduct ;\n           mpkg:hasProductType ?type .\n}\nGROUP BY ?type\nORDER BY DESC(?nEligible)\nLIMIT 200",
+      "compiles": true,
+      "n_results": 151,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/type/outdoor_living",
+          "6"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/chair",
+          "6"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/table",
+          "6"
+        ]
+      ],
+      "answerable": true
+    },
+    "CQ20": {
+      "question": "Which product types have fewer than five eligible items?",
+      "sparql": "PREFIX mpkg: <https://w3id.org/mpkg/ontology#>\nPREFIX sdo:  <https://schema.org/>\nPREFIX gr:   <http://purl.org/goodrelations/v1#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?type ?typeLabel (COUNT(DISTINCT ?product) AS ?nEligible)\nWHERE {\n  ?product a mpkg:EligibleProduct ;\n           mpkg:hasProductType ?type .\n  OPTIONAL { ?type skos:prefLabel ?typeLabel }\n}\nGROUP BY ?type ?typeLabel\nHAVING (COUNT(DISTINCT ?product) < 5)\nORDER BY ?nEligible\nLIMIT 500",
+      "compiles": true,
+      "n_results": 117,
+      "sample": [
+        [
+          "https://w3id.org/mpkg/data/type/tools",
+          "TOOLS",
+          "1"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/jewelry_set",
+          "JEWELRY_SET",
+          "1"
+        ],
+        [
+          "https://w3id.org/mpkg/data/type/portable_electronic_device_stand",
+          "PORTABLE_ELECTRONIC_DEVICE_STAND",
+          "1"
+        ]
+      ],
+      "answerable": true
+    }
+  },
+  "mode": "EXECUTE",
+  "graph_file": "mpkg-kg.ttl",
+  "graph_triples": 56451,
+  "n_compiled": 20,
+  "n_answerable": 19,
+  "coverage": 0.95,
+  "unmet": [
+    "CQ15"
+  ]
+}

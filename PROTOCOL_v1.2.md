@@ -1,0 +1,494 @@
+# Study Protocol v1.2
+
+**Title (working):** An Ontology-Grounded Multimodal Product Knowledge Graph for
+Content Generation in Direct Selling: Structured versus Flat Grounding in
+Compute-Constrained Vision-Language Models
+
+**Target venue:** International Journal on Semantic Web and Information Systems (IJSWIS)
+
+**Frozen:** 29 August 2026, prior to any experimental result.
+**Amended:** 30 August 2026 (amendments 001-003, logged in section 14).
+**v1.0 is retained unmodified** in the repository. This file supersedes it for
+execution; both are deposited.
+
+**Status of this document.** Everything below was specified before any model was
+run and before any outcome was observed. All figures cited as dataset facts come
+from the four availability probes run on 29 August 2026 (`probe_report.json`,
+`probe_report_01.json`, `probe_report_02.json`, `probe_report_03.json`), which are
+deposited alongside this file. Any deviation from this protocol must be recorded
+in the amendment log at the end, with its date and reason, and must be disclosed
+in the manuscript.
+
+---
+
+## 1. Research questions
+
+The prior study in this line established that supplying product metadata to a
+small vision-language model improves generated product-demonstration content
+relative to prompt engineering alone. That result concerned the *presence* of
+grounding. It said nothing about its *structure*.
+
+**RQ1.** Does ontologically structured grounding outperform flat metadata
+grounding for product-demonstration content generation by compute-constrained
+vision-language models?
+
+**RQ2.** Does an ontology-mediated representation improve product entity
+resolution across heterogeneous e-commerce schemas relative to string-similarity
+and embedding baselines?
+
+**RQ3.** Does reasoning over the ontology recover product attributes that are
+absent from the raw metadata record, and does that recovery translate into
+measurable gains in generated content?
+
+**RQ4 (secondary, exploratory).** Can attribute salience derived from customer
+review text be used to adapt generated content, evaluated offline?
+
+## 2. Hypotheses
+
+Each hypothesis states the direction expected and the observation that would
+falsify it. Null results are reported with the same prominence as positive ones.
+
+- **H1.** Knowledge-graph grounding yields higher attribute coverage than flat
+  metadata grounding, at matched output length.
+  *Falsified if* the paired contrast is non-significant after correction, or if
+  the effect is negative.
+
+- **H2.** Knowledge-graph grounding yields a lower unsupported-claim rate than
+  flat metadata grounding.
+  *Falsified if* non-significant after correction, or negative.
+
+- **H3.** Ontology-mediated entity resolution achieves higher F1 than both a
+  string-similarity baseline and an embedding baseline on the WDC Products gold
+  splits, with the margin larger on unseen-entity splits than on seen splits.
+  *Falsified if* it fails to beat either baseline, or if the seen/unseen pattern
+  does not hold.
+
+- **H4 (EXPLORATORY as of amendment 003, 30 August 2026).** Attributes
+  recovered by reasoning but absent from the raw record appear in generated text
+  at a rate above zero, and their inclusion is associated with higher attribute
+  coverage.
+
+  H4 is **no longer a confirmatory hypothesis**. The recovery population is 15
+  products of 400 (3.75%), measured after population and before any generation
+  run. At n = 15 a paired test at alpha 0.05 has 80% power only for d = 0.78 or
+  larger, and 19% power at d = 0.30. Reporting a null at that power would be
+  uninformative, and reporting a significant result would be fragile.
+
+  H4 is therefore reported **descriptively**: the recovery count, the rate at
+  which recovered attributes appear in C3 output, and the subgroup size, with
+  no inferential claim and no p-value. It is excluded from the multiplicity
+  correction in section 9 because no confirmatory test is performed on it.
+
+No hypothesis is stated for RQ4. It is exploratory and reported as such.
+
+## 3. Datasets
+
+All three are public. Provenance, size, and license were verified on 29 August 2026.
+
+### 3.1 Amazon Berkeley Objects (ABO)
+
+- Source: `https://amazon-berkeley-objects.s3.amazonaws.com/archives/abo-listings.tar` (87.5 MB) and `abo-images-small.tar` (3.25 GB)
+- License: CC BY 4.0. Attribution required to Amazon.com for the data, and to
+  Guillaumin, Dideriksen, Deng, Arora (Amazon.com), Collins and Malik (UC Berkeley)
+  for the dataset construction. This attribution goes in the manuscript.
+- Verified contents: 16 shards, 147,702 records, 145,615 unique `item_id` values,
+  576 distinct `product_type` values.
+- Field fill rates (whole corpus): `item_id`, `item_name`, `product_type`,
+  `country`, `marketplace`, `domain_name` 100%; `brand` 99.96%; `main_image_id`
+  99.61%; `node` 95.29%; `other_image_id` 93.42%; `bullet_point` 89.08%;
+  `item_keywords` 85.83%; `model_number` 84.01%; `color` 78.66%; `item_weight`
+  71.90%; `model_name` 55.23%; `material` 36.28%; `item_dimensions` 29.34%;
+  `style` 29.24%; `color_code` 12.35%; `product_description` 2.87%.
+- Consequence: textual grounding derives from bullet points and structured
+  attributes. Prose descriptions exist for under 3% of records and are therefore
+  not a usable grounding source. This is stated in the manuscript.
+
+### 3.2 Amazon Reviews 2023
+
+- Source: Hugging Face `McAuley-Lab/Amazon-Reviews-2023`, 912 files.
+- Used files: `asin2category.json` (1.25 GB, 35,393,189 keys) and selected
+  `raw/review_categories/*.jsonl`.
+- Review record fields: `rating`, `title`, `text`, `images`, `asin`,
+  `parent_asin`, `user_id`, `timestamp`, `helpful_vote`, `verified_purchase`.
+
+### 3.3 WDC Products
+
+- Source: `https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/`
+- 2022 benchmark: `20pair.zip`, `50pair.zip`, `80pair.zip`, corresponding `multi`
+  variants, `val_pair.zip`, `val_multi.zip`.
+- 2020 v2 benchmark: labeled training sets for computers, cameras, watches, shoes.
+- Gold-standard match labels ship with the benchmark. No labels are created by
+  the authors for RQ2, and none are needed.
+
+### 3.4 Vocabularies reused
+
+- `schema.org/Product` (verified reachable)
+- GoodRelations, `http://purl.org/goodrelations/v1` (verified, RDF/XML, 186,700 bytes)
+
+GS1 Web Vocabulary returned HTTP 403 on 29 August 2026 and is therefore **not**
+used and **not** claimed. If it becomes dereferenceable before submission, adding
+it requires a protocol amendment.
+
+## 4. Record deduplication
+
+ABO contains 145,615 unique `item_id` values across 147,702 records: 1,932 ids
+occur more than once (1,794 twice, 125 three times, 9 four times, 4 five times),
+accounting for 2,087 extra records.
+
+Diagnosis: duplicate groups differ on `domain_name` (1,932 of 1,932 groups),
+`country` (1,859), `item_name` (1,765), `main_image_id` (694), `marketplace` (143),
+and `product_type` (89). These are marketplace and locale variants of one product.
+
+Because `main_image_id` differs in 694 groups, variants are not visually identical
+and would leak near-duplicate items across experimental conditions if retained.
+
+**Rule, applied before sampling and applied identically everywhere:**
+
+1. Retain the record with `country == "US"` and `domain_name == "amazon.com"`.
+2. If absent, retain the record with `country == "US"` and any domain, preferring
+   the lexicographically first domain.
+3. If still absent, retain the record with the most `en_US`-tagged
+   `bullet_point` entries.
+4. If still tied, retain the lexicographically first `domain_name`.
+
+The count discarded at each step is reported.
+
+## 5. Sampling design
+
+### 5.1 Why stratification is mandatory
+
+ABO is severely imbalanced: `CELLULAR_PHONE_CASE` accounts for 64,853 of 147,702
+records (43.91%) and `SHOES` for 12,965 (8.78%). Imbalance is uniform across
+shards (dominant-category share between 43.0% and 44.6% in all 16), so shards are
+random with respect to category and stratification must be by product type.
+
+### 5.2 Frame
+
+The sampling frame is the 18,279 deduplicated ABO items whose `item_id` is present
+in `asin2category.json` (12.55% of unique ids). Using one frame for all four
+studies keeps the sample coherent across RQ1 to RQ4.
+
+This frame is substantially better balanced than ABO overall. Its Amazon-category
+distribution is Grocery and Gourmet Food 3,893; Home and Kitchen 3,576; Clothing,
+Shoes and Jewelry 3,117; Tools and Home Improvement 1,868; Health and Household
+1,649; Electronics 717; with a long tail. Cell Phones and Accessories accounts for
+only 155 items, so ABO's dominant category is largely absent from the frame.
+
+### 5.3 Rule
+
+- Target n = 400 products.
+- Stratify by ABO `product_type`.
+- **No single `product_type` may exceed 15% of the sample (60 items).**
+- Product types with fewer than 5 eligible items in the frame are excluded.
+- Within stratum, sample without replacement using a seeded RNG (seed 20260829).
+- Items must have a resolvable `main_image_id` and at least one `en_US`
+  `bullet_point`.
+- The realized stratum distribution is reported as a table in the manuscript.
+
+**Allocation rule (added by amendment 001).** Within the cap, the target is
+distributed across strata in rounds. Each round allocates the remaining budget
+in proportion to each stratum's unfilled capacity, with a floor of one item per
+stratum per round, then closes any stratum that has reached its cap or
+exhausted its eligible items. Because 158 strata qualify and the target is 400,
+this floor dominates and the resulting allocation is close to uniform rather
+than proportional to stratum size. That consequence was not anticipated when
+v1.0 was written and is recorded here rather than corrected, for the reasons
+given in amendment 001.
+
+### 5.4 Justification of n = 400
+
+Paired t-test, alpha 0.05 two-sided, Bonferroni-corrected across three pairwise
+condition contrasts (alpha 0.0167): power at n = 400 is 0.944 for d = 0.20 and
+0.724 for d = 0.15. Prior effects in this line for grounding versus prompting ran
+d = 1.14 to 2.03. The structured-versus-flat contrast is expected to be smaller,
+and n = 400 retains high power well below any plausible attenuation. Three
+conditions and three models gives 3,600 generations.
+
+## 6. Ontology
+
+### 6.1 Scope
+
+The ontology covers products, their attributes, their media, and their offer
+context, sufficient to answer the competency questions in 6.2 and no more. Classes
+and properties are reused from schema.org and GoodRelations wherever an adequate
+term exists. New terms are introduced only where reuse fails, and each new term is
+justified in the manuscript by naming the term that was considered and why it was
+inadequate.
+
+### 6.2 Competency questions
+
+Twenty competency questions are authored before construction and are answered by
+SPARQL queries over the populated graph. Each is recorded with its query and its
+result count. Questions that the ontology cannot answer are reported, not removed.
+Draft themes: attribute retrieval by product; attribute recovery by inference;
+category hierarchy traversal; material and colour normalisation; cross-schema
+identity; media association; provenance of every asserted attribute.
+
+### 6.3 Evaluation
+
+- Consistency: HermiT via owlready2 (verified working, Java 21.0.11).
+- Pitfalls: OOPS! REST API (verified reachable).
+- Structural metrics: class and property counts, depth, reuse ratio.
+- Competency-question coverage: proportion answerable, with counts.
+
+### 6.4 Declared limitation
+
+The ontology is authored by the research team without an external domain-expert
+panel. This is stated in the limitations section, not omitted. Reuse of
+established vocabularies and automated pitfall scanning partially compensate and
+are described as partial compensation, not as a substitute.
+
+## 7. Experimental conditions (RQ1, RQ3)
+
+Three conditions, applied to the same 400 products, with the same three models.
+
+- **C1 Prompt-only.** Image plus a scaffolded prompt. No product metadata.
+- **C2 Flat grounding.** Image plus the raw ABO metadata record serialised as
+  flat key-value text.
+- **C3 Knowledge-graph grounding.** Image plus attributes retrieved from the
+  populated graph, including attributes derived by reasoning that are absent from
+  the raw record.
+
+**Length control.** C2 and C3 carry different token budgets by construction.
+Output length is controlled by identical `max_new_tokens` and by reporting all
+primary metrics both raw and normalised by output length. A contrast that
+survives only unnormalised is reported as such.
+
+**Models.** Three small vision-language models spanning roughly 0.5B to 4B
+parameters, matching the compute-constrained framing. Exact checkpoints and
+revision hashes are pinned in `environment.lock` and reported. Each model is
+smoke-tested before the main run, since the environment carries `transformers`
+5.15.1, a major version above the prior study.
+
+**Decoding.** Greedy, temperature 0, fixed seed. Deterministic decoding removes
+sampling variance as a confound. One generation per product per condition
+per model.
+
+## 8. Metrics
+
+- **Attribute coverage.** Proportion of ground-truth product attributes from the
+  deduplicated ABO record that appear in the generated text.
+- **Unsupported-claim rate.** Proportion of extracted attribute assertions in the
+  generated text with no support in the product record or graph.
+- **Task compliance.** Binary, whether the output is a product description rather
+  than a refusal, a repetition, or an empty string.
+- **Output length.** Tokens, for the length-control analysis.
+- **Inference-recovered attribute usage (RQ3).** Count and rate of attributes
+  present only via reasoning that appear in C3 output. Computed over the 15-product
+  recovery subgroup and reported descriptively (amendment 003).
+  Note the distinction, which the manuscript must preserve: 33 products carry an
+  English fabric type and all 33 gain a fabric-derived material link, but only 15
+  lacked an asserted material. **15 is the recovery figure. 33 is not.**
+- **Entity resolution (RQ2).** Precision, recall, F1 on WDC gold splits, reported
+  separately for seen and unseen splits.
+
+**Metric robustness.** The prior study drew reviewer criticism for lexical
+matching against a small lexicon. Every coverage and factuality metric is computed
+under at least two matching strategies (exact lexical, and normalised or
+embedding-based), and results are reported under both. A conclusion that holds
+under only one strategy is reported as unstable.
+
+## 9. Statistical analysis plan
+
+- Primary contrasts are paired at the product level: C3 versus C2, C3 versus C1,
+  C2 versus C1, computed within each model.
+- Paired t-test where the paired-difference distribution is acceptably normal by
+  Shapiro-Wilk; Wilcoxon signed-rank otherwise. The decision rule is applied per
+  contrast and the choice is reported.
+- Effect size: Cohen's d for paired data, with 95% bootstrap confidence intervals
+  (10,000 resamples, seed 20260829).
+- Multiplicity: Bonferroni across the three pairwise contrasts within each model
+  family. Cross-model comparisons are descriptive only.
+- Per-group results are reported alongside pooled results so that any
+  category-driven effect is visible. The reporting group is the **Amazon
+  Reviews 2023 category** carried by every sampled product through the frame
+  definition in section 5.2, NOT the ABO `product_type` sampling stratum
+  (amendment 002). Groups with fewer than 10 sampled products, and the map's
+  `Unknown` label, are pooled into an `other` group which is reported with its
+  size and excluded from per-group estimates. On the drawn sample this gives 8
+  reporting groups covering 356 of 400 products (89%).
+- Sampling stratum and reporting group are deliberately different levels. The
+  sample is stratified finely to maximise category diversity; it is reported
+  coarsely because 151 strata averaging 2.6 products cannot support per-stratum
+  estimates.
+- No optional stopping. The full 400-product run completes before any inferential
+  test is computed.
+
+## 10. Personalization study (RQ4), scope and limits
+
+Verified feasibility: within a truncated 4,000,000-line scan of each of five
+review categories, users with five or more reviews on frame items numbered 1,263
+(Grocery and Gourmet Food), 177 (Health and Household), 109 (Home and Kitchen),
+109 (Tools and Home Improvement) and 27 (Clothing, Shoes and Jewelry), totalling
+1,685. All scans were truncated, so these are lower bounds.
+
+Three constraints are stated in the manuscript, not discovered by reviewers:
+
+1. **Category concentration.** 75% of usable users come from Grocery, where mean
+   review length is 145 characters. Results are reported per category and no
+   pooled claim is made across categories.
+2. **Non-random truncation.** Counts derive from a fixed prefix of each file, not
+   a random sample. The production run either scans files fully or samples at
+   random offsets, and which was done is reported.
+3. **Construct validity.** Reviews are written after purchase. Attributes a
+   reviewer mentions are not necessarily attributes a prospective buyer wanted
+   surfaced. This is an offline proxy for adaptation relevance and is labelled as
+   such in the abstract, not only in the limitations.
+
+RQ4 is a secondary contribution. If it fails, the paper stands on RQ1 to RQ3.
+
+## 11. What this study does not claim
+
+Recorded in advance so that framing cannot drift:
+
+- No augmented or virtual reality system is built, deployed, or evaluated. Direct
+  selling and AR-assisted demonstration are application framing only.
+- No human raters, no user study, no primary data collection, no ethics approval
+  required or obtained.
+- No claim about live commercial deployment, conversion, or sales outcomes.
+- No claim of generalisation beyond the ABO product domain and the WDC benchmark
+  categories.
+- No claim about GS1 vocabulary alignment.
+
+## 12. Relationship to prior work by the same authors
+
+This study is distinct from the authors' prior work on metadata grounding versus
+prompt engineering in compute-constrained vision-language models. That study asked
+whether grounding helps. This one asks whether the representational structure of
+the grounding matters, and adds an ontology, a populated knowledge graph, and a
+cross-schema interoperability evaluation that the prior study did not contain.
+The prior study is cited explicitly, its findings are stated as the premise for
+RQ1, and the sample here is drawn under a different frame and a different
+stratification rule so that no product sample is shared. This paragraph, or its
+equivalent, appears in the manuscript.
+
+## 13. Reproducibility and artifacts
+
+Deposited with a DOI (Zenodo) at submission:
+
+- The OWL ontology file and its documentation
+- All 20 competency questions with their SPARQL queries and result counts
+- The populated knowledge graph serialisation
+- `linked_asins.json` and the realised 400-product sample with its seed
+- All raw generations, all scored outputs
+- Every analysis script, including the four availability probes
+- `environment.lock` pinning package and model checkpoint versions
+- This protocol, unmodified, plus its amendment log
+- A `results_manifest.json` emitted by script, containing every number cited in
+  the manuscript
+
+**No number appears in the manuscript that is not present in
+`results_manifest.json`.** No citation enters the bibliography without a
+resolvable DOI verified at the time of writing.
+
+## 14. Amendment log
+
+| ID | Date | Section | Change | Reason |
+|----|------|---------|--------|--------|
+| 001 | 2026-08-30 | 5.3 | Allocation rule stated explicitly; sample retained as drawn | v1.0 fixed the cap, minimum and seed but left the allocation rule unspecified. The implementation floors each stratum at one item per round, which with 158 qualifying strata yields near-uniform rather than proportional allocation. |
+| 002 | 2026-08-30 | 9 | Per-group reporting moved from ABO `product_type` to the external Amazon Reviews category; `other` group defined | 400 products over 151 strata averages 2.6 per stratum, so per-stratum estimates are not possible. Three groupings were tested; see below. |
+
+### Amendment 001, detail
+
+The sample was **not** redrawn. Redrawing after seeing the realised
+distribution would substitute a distribution chosen with knowledge of the data
+for one produced by a preregistered rule, which is a worse failure than the
+one being fixed. What the near-uniform allocation cost is per-stratum
+reporting, addressed in amendment 002. What it bought is category diversity:
+the largest stratum is 1.5% of the sample against a 15% cap, and
+`CELLULAR_PHONE_CASE` is 0.25% against 43.91% corpus-wide.
+
+The consequence for representativeness is stated in the manuscript: the sample
+is deliberately not proportional to the frame. `GROCERY` is 2,874 of 9,345
+eligible items (30.7%) but receives 6 places (1.5%). Pooled estimates are
+therefore estimates over a diversity-weighted sample, not over the ABO
+population, and no population-level claim is made.
+
+### Amendment 002, detail
+
+Three groupings were tested against criteria fixed before each run: at least 5
+groups of at least 10 products, covering at least 60% of the sample. The
+thresholds were never changed.
+
+1. **ABO node path, first segment.** Returned VIABLE (12 groups, 278 products,
+   69.5%), but the check was defective: `Products` (47), `Departments` (28),
+   `カテゴリー別` (16) and `Categories` (5) are container segments, not
+   categories. 4 of the 12 groups were meaningless. The pass was rejected.
+2. **ABO node path, container segments skipped, non-Latin trees excluded.**
+   Groups became meaningful but coverage fell to 58%, below the unchanged 60%
+   threshold. NOT VIABLE. Two further artifacts appeared: `Women` (22) and
+   `Men` (5) are apparel department segments, and 52 products were
+   unassignable (41 with no `node`, 11 never leaving a container). The ABO node
+   tree was abandoned as a grouping basis.
+3. **Amazon Reviews 2023 category.** 21 categories, 0 products missing a
+   category, 9 groups of at least 10 covering 368 products (92%). After pooling
+   the map's `Unknown` label into `other`, 8 groups covering 356 (89%).
+   VIABLE, and adopted.
+
+**Why selecting among groupings here cannot bias the results.** At the time of
+this amendment no generation had been run and no metric computed. There was no
+outcome for the choice to be steered toward. Had any result existed, the
+correct action would have been to drop per-group reporting rather than search
+for a grouping. The stopping rule was written into the check before it ran: had
+pass 3 failed, section 9 would have dropped the per-group promise instead of a
+fourth attempt.
+
+| 003 | 2026-08-30 | 2, 8, 9 | H4 redesignated exploratory; reported descriptively with no inferential test | Recovery population is 15 of 400 (3.75%), measured after population and before any generation run. Underpowered for any effect below d = 0.78. |
+| — | 2026-08-30 | (correction, not a protocol change) | `coverage` block of `population_report.json` superseded by `coverage_audit.json` | Counters divided occurrence counts by product count and labelled the result a rate. Normalised colour was reported as 0.9025 where product-level coverage is 0.2275 (91 of 400). |
+
+### Amendment 003, detail
+
+Measured from the populated graph, independently confirmed by CQ8 returning
+exactly 15 rows:
+
+| quantity | value |
+|---|---|
+| products with an English fabric type | 33 |
+| of those, already asserting a material | 18 |
+| **recovery population (H4)** | **15** (3.75% of the sample) |
+| fabric-derived material links, all products | 33 |
+
+Power at n = 15, paired, alpha 0.05, two-sided: smallest detectable effect at
+80% power is d = 0.78; power is 0.19 at d = 0.30 and 0.44 at d = 0.50.
+
+The cause is in the source data, not the design. `fabric_type` has 8.5% fill in
+the drawn sample, and most products that carry one also assert a material
+directly, leaving little for the entailment to recover. The predicted risk was
+recorded in v1.1 before population, and the threshold for acting on it was set
+in advance at 30.
+
+The alternative would have been to enlarge the sample until the subgroup
+reached 30. That was rejected: it would mean choosing a sample size to make one
+underpowered subgroup testable, after seeing that subgroup's size, which is
+sample-size hacking regardless of intent. H1 to H3 are unaffected and retain
+n = 400.
+
+### Data correction, detail
+
+`coverage_audit.json` recomputes coverage from the graph as the number of
+distinct products carrying at least one value. It supersedes the `coverage`
+block of `population_report.json` for every figure cited in the manuscript.
+Both files are deposited; the superseded one is not deleted.
+
+Corrected product-level coverage on the drawn sample: colour surface string
+44.75%, colour normalised 22.75%, material surface 28.75%, material normalised
+32.5%, fabric type 8.25%, each dimension and weight 75.75%, keywords 89.75%,
+discarded listings 2.25% (9 products).
+
+Consequence for competency questions: CQ5 and CQ6 are answerable only for the
+22.75% of products carrying a normalised colour. This is a property of ABO,
+which supplies `standardized_values` on a minority of colour entries, and is
+reported as a coverage limit rather than an ontology defect.
+
+### Pending, not yet an amendment
+
+**RESOLVED by amendment 003 on 30 August 2026.** The recovery population was
+counted at 15 and H4 was redesignated exploratory before any generation run, as
+this note required.
+
+One expectation recorded here was wrong and is corrected for the record: the
+fabric-type values were expected to be predominantly non-English. In the drawn
+sample 33 of 34 carry an `en_US` value. The small recovery population is caused
+by products asserting a material directly, not by language filtering.
+
+Nothing else is currently pending.

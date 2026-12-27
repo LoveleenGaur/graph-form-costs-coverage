@@ -1,0 +1,123 @@
+{
+  "generated_utc": "2026-08-30T23:17:37.475495+00:00",
+  "n_files": 29,
+  "total_bytes": 7494713,
+  "files": {
+    "_subset.owl": {
+      "bytes": 101237,
+      "sha256": "2c3a24858541a969ab5e62ed59cfe39a4f15978d659be67961d49bda4a4a3b90"
+    },
+    "coverage_audit.json": {
+      "bytes": 5561,
+      "sha256": "606de0ea6d8cac9639e1556a2524ba45e8645f79658a3f1c771f5278339d3864"
+    },
+    "cq_coverage_report.json": {
+      "bytes": 25138,
+      "sha256": "69353695c082c7b58bab36325d3a01221fe823d11ebef695990c886ac5553908"
+    },
+    "field_structures.json": {
+      "bytes": 21309,
+      "sha256": "2fae9d54b29473322db3d7f622c3f8ca5329bb4d5fbc856157773ee1560b8503"
+    },
+    "frame_eligible.json": {
+      "bytes": 134470,
+      "sha256": "2ba67cfc25231c242bbca859a2600a2b30c49669724c21e23884b2741fbe3097"
+    },
+    "grouping_check.json": {
+      "bytes": 2168,
+      "sha256": "936c6441342646ba59baff7e47eb1f5ee6b80ef43d4afc749afa210c169756ac"
+    },
+    "grouping_check_v2.json": {
+      "bytes": 2623,
+      "sha256": "ceaaffbb48c619153beb72d61475b34bec8d9cd10513590109ee210920eaf07f"
+    },
+    "grouping_check_v3.json": {
+      "bytes": 1283,
+      "sha256": "cc51014455ea608c6d60fee2ca5e36934c6af29d2199515b6fb73402cd5afcdc"
+    },
+    "integrity_report.json": {
+      "bytes": 349,
+      "sha256": "8091b4d052532157ec07072103c5cab223f84fef8e4af8ad5c197383ea59029f"
+    },
+    "linked_asins.json": {
+      "bytes": 711943,
+      "sha256": "b39690b0f91f05b06dcc36521fa22eb58eb6356003e8557919cf4629e7e32f59"
+    },
+    "mpkg-kg.ttl": {
+      "bytes": 2183695,
+      "sha256": "938bed84568eb1e6a48a3baa873211880804d15f3d7fb3a9758e3e73420765db"
+    },
+    "mpkg-ontology-for-oops.rdf": {
+      "bytes": 13658,
+      "sha256": "e4ae65b609016e63f70e2e5226c58be8068964c775812373e5b7b7bc35adfba3"
+    },
+    "mpkg-ontology.owl": {
+      "bytes": 13704,
+      "sha256": "2902b1282af1e1b6e811a1c2ad31435973ee70b34586b5316138ec21b4c10e0c"
+    },
+    "mpkg-ontology.ttl": {
+      "bytes": 7490,
+      "sha256": "b27575ed57356d8cc0dacba29a3f8d8926b631758ed14a1cd027af33430c70f9"
+    },
+    "mpkg-reasoning-bundle.owl": {
+      "bytes": 405336,
+      "sha256": "e122877ca4aef2d8322552b613bcebf4c2298510f09004137558647f3ec7e77b"
+    },
+    "ontology_build_report.json": {
+      "bytes": 7208,
+      "sha256": "92f233363010cd6c4f191467ea90442337b9c76824080918923cd0113010615f"
+    },
+    "ontology_evaluation_report.json": {
+      "bytes": 3795,
+      "sha256": "2900524fd0ac0a764f9840a981dffad2c613e55ac510b3f6d0a9753fc237639f"
+    },
+    "oops_response.rdf": {
+      "bytes": 526,
+      "sha256": "9f1aa08e3ce12be0bfd62f0556e951fe75422b143112166645d6e335980d2c00"
+    },
+    "population_report.json": {
+      "bytes": 2250,
+      "sha256": "61500e1d9ea28463136a210873e8817f479b6982db1831e1dc2bf89a9f8a637d"
+    },
+    "probe_report.json": {
+      "bytes": 4844,
+      "sha256": "bfd398b1bc213db781a7e7ae8de98a84bbd69e65875df3bca5ff6edcfb458f76"
+    },
+    "probe_report_01.json": {
+      "bytes": 16610,
+      "sha256": "5c37cd78c6294c7fe2ed0c7a4cdfe429ac03bf783f7a2ddbfbe2515bafc168f7"
+    },
+    "probe_report_02.json": {
+      "bytes": 12744,
+      "sha256": "92b602683ae8ec149ac74ad2df66006753527c761267b261655f7edcc039c0d8"
+    },
+    "probe_report_03.json": {
+      "bytes": 7753,
+      "sha256": "bdf0f6ba3851d64b7639ba16bdc0f48c9b15f92a424bd5a5d435d26898bce13f"
+    },
+    "reasoning_repair_report.json": {
+      "bytes": 1758,
+      "sha256": "cbec44e5af9adb485108cffb0f8b53e5984839cfec7fb0c857d61fc42ed6bf99"
+    },
+    "sample_400.json": {
+      "bytes": 3760525,
+      "sha256": "314b92367170bb8fdf670cb223d423cfb9694d226b4831932ba268cfd332c1bb"
+    },
+    "sampling_report.json": {
+      "bytes": 4835,
+      "sha256": "71e75ff5725070bb6c9b26f88633487d80a745342e1fa1d2a00e4ada6f856a86"
+    },
+    "stratum_table.md": {
+      "bytes": 5058,
+      "sha256": "25cdce0675bfc9605f1bc7de1db05a810ef923e79bcf8733167f26be5f91de3a"
+    },
+    "term_reuse_report.json": {
+      "bytes": 33635,
+      "sha256": "6f66e87b2020cd87552451300d4da4433b83f67422aa38a8eb40df78d9d2faeb"
+    },
+    "term_reuse_table.md": {
+      "bytes": 3208,
+      "sha256": "51353e460aa6538cdb31bf4be271666efa788157da0912ea7ecaa473add6a39d"
+    }
+  }
+}

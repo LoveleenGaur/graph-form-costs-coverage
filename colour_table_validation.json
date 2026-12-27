@@ -1,0 +1,2720 @@
+{
+  "generated_utc": "2026-09-01T19:29:08.256072+00:00",
+  "method": "Each ABO product may carry colour entries in several languages, each with its own standardized_values. Co-occurrence of a non-English term and an English canonical colour on the same product is treated as evidence that they describe the same colour. Aggregated over the full corpus this validates the translation table without requiring a reader of each language.",
+  "records_read": 147702,
+  "products_with_multiple_values": 8548,
+  "confirmed": 125,
+  "contradicted_or_weak": 3,
+  "no_evidence": 55,
+  "entries": {
+    "altin": {
+      "mapped_to": "gold",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "altın": {
+      "mapped_to": "gold",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "amarelo": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 38,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 38
+      },
+      "verdict": "confirmed"
+    },
+    "amarillo": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 38,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 38
+      },
+      "verdict": "confirmed"
+    },
+    "arancione": {
+      "mapped_to": "orange",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "argent": {
+      "mapped_to": "silver",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "argento": {
+      "mapped_to": "silver",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "avorio": {
+      "mapped_to": "ivory",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "azul": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 483,
+      "contradiction": 1,
+      "ratio": 0.998,
+      "top_cooccurring": {
+        "blue": 483,
+        "yellow": 1
+      },
+      "verdict": "confirmed"
+    },
+    "bege": {
+      "mapped_to": "beige",
+      "script": "Latin",
+      "support": 336,
+      "contradiction": 1,
+      "ratio": 0.997,
+      "top_cooccurring": {
+        "beige": 336,
+        "tan": 1
+      },
+      "verdict": "confirmed"
+    },
+    "beis": {
+      "mapped_to": "beige",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "beyaz": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 2,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 2
+      },
+      "verdict": "confirmed"
+    },
+    "bialy": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "bianco": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "biały": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 10,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 10
+      },
+      "verdict": "confirmed"
+    },
+    "blanc": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "blanco": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 143,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 143
+      },
+      "verdict": "confirmed"
+    },
+    "blau": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 142,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 142
+      },
+      "verdict": "confirmed"
+    },
+    "blauw": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 15,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 15
+      },
+      "verdict": "confirmed"
+    },
+    "bleu": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "blu": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "branco": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 136,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 136
+      },
+      "verdict": "confirmed"
+    },
+    "braun": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 97,
+      "contradiction": 6,
+      "ratio": 0.942,
+      "top_cooccurring": {
+        "brown": 97,
+        "beige": 5,
+        "red": 1
+      },
+      "verdict": "confirmed"
+    },
+    "bruin": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 16,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "brown": 16
+      },
+      "verdict": "confirmed"
+    },
+    "brun": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "brązowy": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 17,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "brown": 17
+      },
+      "verdict": "confirmed"
+    },
+    "cerna": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "cinza": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 234,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gray": 234
+      },
+      "verdict": "confirmed"
+    },
+    "czarny": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 34,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 34
+      },
+      "verdict": "confirmed"
+    },
+    "czerwony": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 7,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "red": 7
+      },
+      "verdict": "confirmed"
+    },
+    "dorado": {
+      "mapped_to": "gold",
+      "script": "Latin",
+      "support": 60,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gold": 60
+      },
+      "verdict": "confirmed"
+    },
+    "dourado": {
+      "mapped_to": "gold",
+      "script": "Latin",
+      "support": 50,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gold": 50
+      },
+      "verdict": "confirmed"
+    },
+    "elfenbein": {
+      "mapped_to": "ivory",
+      "script": "Latin",
+      "support": 40,
+      "contradiction": 5,
+      "ratio": 0.889,
+      "top_cooccurring": {
+        "ivory": 40,
+        "off-white": 3,
+        "beige": 1,
+        "brown": 1
+      },
+      "verdict": "confirmed"
+    },
+    "geel": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 1,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 1
+      },
+      "verdict": "confirmed"
+    },
+    "gelb": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 14,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 14
+      },
+      "verdict": "confirmed"
+    },
+    "giallo": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "grau": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 37,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gray": 37
+      },
+      "verdict": "confirmed"
+    },
+    "grey": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 9,
+      "ratio": 0.0,
+      "top_cooccurring": {
+        "brown": 5,
+        "beige": 4
+      },
+      "verdict": "CONTRADICTED"
+    },
+    "gri": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "grigio": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "grijs": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "gris": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 249,
+      "contradiction": 1,
+      "ratio": 0.996,
+      "top_cooccurring": {
+        "gray": 249,
+        "green": 1
+      },
+      "verdict": "confirmed"
+    },
+    "groen": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 6,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 6
+      },
+      "verdict": "confirmed"
+    },
+    "grun": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "grün": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 43,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 43
+      },
+      "verdict": "confirmed"
+    },
+    "jaune": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "kahverengi": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 4,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "brown": 4
+      },
+      "verdict": "confirmed"
+    },
+    "kirmizi": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "kırmızı": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 6,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "red": 6
+      },
+      "verdict": "confirmed"
+    },
+    "laranja": {
+      "mapped_to": "orange",
+      "script": "Latin",
+      "support": 16,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "orange": 16
+      },
+      "verdict": "confirmed"
+    },
+    "marfil": {
+      "mapped_to": "ivory",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "marfim": {
+      "mapped_to": "ivory",
+      "script": "Latin",
+      "support": 157,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "ivory": 157
+      },
+      "verdict": "confirmed"
+    },
+    "marfíl": {
+      "mapped_to": "ivory",
+      "script": "Latin",
+      "support": 177,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "ivory": 177
+      },
+      "verdict": "confirmed"
+    },
+    "marrom": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 314,
+      "contradiction": 7,
+      "ratio": 0.978,
+      "top_cooccurring": {
+        "brown": 314,
+        "beige": 6,
+        "red": 1
+      },
+      "verdict": "confirmed"
+    },
+    "marron": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "marrone": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "marrón": {
+      "mapped_to": "brown",
+      "script": "Latin",
+      "support": 360,
+      "contradiction": 6,
+      "ratio": 0.984,
+      "top_cooccurring": {
+        "brown": 360,
+        "beige": 5,
+        "red": 1
+      },
+      "verdict": "confirmed"
+    },
+    "mavi": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 6,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 6
+      },
+      "verdict": "confirmed"
+    },
+    "mor": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 4,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 4
+      },
+      "verdict": "confirmed"
+    },
+    "morado": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 20,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 20
+      },
+      "verdict": "confirmed"
+    },
+    "musta": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "naranja": {
+      "mapped_to": "orange",
+      "script": "Latin",
+      "support": 15,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "orange": 15
+      },
+      "verdict": "confirmed"
+    },
+    "negro": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 560,
+      "contradiction": 1,
+      "ratio": 0.998,
+      "top_cooccurring": {
+        "black": 560,
+        "brown": 1
+      },
+      "verdict": "confirmed"
+    },
+    "nero": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 2,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 2
+      },
+      "verdict": "confirmed"
+    },
+    "niebieski": {
+      "mapped_to": "blue",
+      "script": "Latin",
+      "support": 16,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 16
+      },
+      "verdict": "confirmed"
+    },
+    "noir": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 1,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 1
+      },
+      "verdict": "confirmed"
+    },
+    "oranje": {
+      "mapped_to": "orange",
+      "script": "Latin",
+      "support": 2,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "orange": 2
+      },
+      "verdict": "confirmed"
+    },
+    "oro": {
+      "mapped_to": "gold",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "paars": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 5,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 5
+      },
+      "verdict": "confirmed"
+    },
+    "pembe": {
+      "mapped_to": "pink",
+      "script": "Latin",
+      "support": 7,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "pink": 7
+      },
+      "verdict": "confirmed"
+    },
+    "plata": {
+      "mapped_to": "silver",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "prata": {
+      "mapped_to": "silver",
+      "script": "Latin",
+      "support": 88,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 88
+      },
+      "verdict": "confirmed"
+    },
+    "preto": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 484,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 484
+      },
+      "verdict": "confirmed"
+    },
+    "rojo": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 76,
+      "contradiction": 1,
+      "ratio": 0.987,
+      "top_cooccurring": {
+        "red": 76,
+        "pink": 1
+      },
+      "verdict": "confirmed"
+    },
+    "rood": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 7,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "red": 7
+      },
+      "verdict": "confirmed"
+    },
+    "rosa": {
+      "mapped_to": "pink",
+      "script": "Latin",
+      "support": 32,
+      "contradiction": 2,
+      "ratio": 0.941,
+      "top_cooccurring": {
+        "pink": 32,
+        "orange": 2
+      },
+      "verdict": "confirmed"
+    },
+    "rose": {
+      "mapped_to": "pink",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "rosso": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "rot": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 48,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "red": 48
+      },
+      "verdict": "confirmed"
+    },
+    "rouge": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "roxa": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 13,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 13
+      },
+      "verdict": "confirmed"
+    },
+    "roxo": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 5,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 5
+      },
+      "verdict": "confirmed"
+    },
+    "roze": {
+      "mapped_to": "pink",
+      "script": "Latin",
+      "support": 8,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "pink": 8
+      },
+      "verdict": "confirmed"
+    },
+    "sari": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "sarı": {
+      "mapped_to": "yellow",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "schwarz": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 216,
+      "contradiction": 1,
+      "ratio": 0.995,
+      "top_cooccurring": {
+        "black": 216,
+        "white": 1
+      },
+      "verdict": "confirmed"
+    },
+    "silber": {
+      "mapped_to": "silver",
+      "script": "Latin",
+      "support": 29,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 29
+      },
+      "verdict": "confirmed"
+    },
+    "siyah": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 34,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 34
+      },
+      "verdict": "confirmed"
+    },
+    "svart": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "szary": {
+      "mapped_to": "gray",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "turuncu": {
+      "mapped_to": "orange",
+      "script": "Latin",
+      "support": 1,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "orange": 1
+      },
+      "verdict": "confirmed"
+    },
+    "verde": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 130,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 130
+      },
+      "verdict": "confirmed"
+    },
+    "vermelho": {
+      "mapped_to": "red",
+      "script": "Latin",
+      "support": 77,
+      "contradiction": 1,
+      "ratio": 0.987,
+      "top_cooccurring": {
+        "red": 77,
+        "pink": 1
+      },
+      "verdict": "confirmed"
+    },
+    "vert": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "viola": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "violett": {
+      "mapped_to": "purple",
+      "script": "Latin",
+      "support": 9,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 9
+      },
+      "verdict": "confirmed"
+    },
+    "vit": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "weiss": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "weiß": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 42,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 42
+      },
+      "verdict": "confirmed"
+    },
+    "wit": {
+      "mapped_to": "white",
+      "script": "Latin",
+      "support": 10,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 10
+      },
+      "verdict": "confirmed"
+    },
+    "yesil": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "yeşil": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 6,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 6
+      },
+      "verdict": "confirmed"
+    },
+    "zielony": {
+      "mapped_to": "green",
+      "script": "Latin",
+      "support": 6,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 6
+      },
+      "verdict": "confirmed"
+    },
+    "zilver": {
+      "mapped_to": "silver",
+      "script": "Latin",
+      "support": 2,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 2
+      },
+      "verdict": "confirmed"
+    },
+    "zwart": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 37,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 37
+      },
+      "verdict": "confirmed"
+    },
+    "černá": {
+      "mapped_to": "black",
+      "script": "Latin",
+      "support": 39,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 39
+      },
+      "verdict": "confirmed"
+    },
+    "אדום": {
+      "mapped_to": "red",
+      "script": "Hebrew",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "אפור": {
+      "mapped_to": "gray",
+      "script": "Hebrew",
+      "support": 240,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gray": 240
+      },
+      "verdict": "confirmed"
+    },
+    "בז'": {
+      "mapped_to": "beige",
+      "script": "Hebrew",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ורוד": {
+      "mapped_to": "pink",
+      "script": "Hebrew",
+      "support": 28,
+      "contradiction": 2,
+      "ratio": 0.933,
+      "top_cooccurring": {
+        "pink": 28,
+        "orange": 2
+      },
+      "verdict": "confirmed"
+    },
+    "זהב": {
+      "mapped_to": "gold",
+      "script": "Hebrew",
+      "support": 61,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gold": 61
+      },
+      "verdict": "confirmed"
+    },
+    "חום": {
+      "mapped_to": "brown",
+      "script": "Hebrew",
+      "support": 366,
+      "contradiction": 10,
+      "ratio": 0.973,
+      "top_cooccurring": {
+        "brown": 366,
+        "beige": 8,
+        "tan": 1,
+        "red": 1
+      },
+      "verdict": "confirmed"
+    },
+    "חום בהיר": {
+      "mapped_to": "light brown",
+      "script": "Hebrew",
+      "support": 0,
+      "contradiction": 376,
+      "ratio": 0.0,
+      "top_cooccurring": {
+        "beige": 375,
+        "blue": 1
+      },
+      "verdict": "CONTRADICTED"
+    },
+    "ירוק": {
+      "mapped_to": "green",
+      "script": "Hebrew",
+      "support": 115,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 115
+      },
+      "verdict": "confirmed"
+    },
+    "כחול": {
+      "mapped_to": "blue",
+      "script": "Hebrew",
+      "support": 437,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 437
+      },
+      "verdict": "confirmed"
+    },
+    "כסוף": {
+      "mapped_to": "silver",
+      "script": "Hebrew",
+      "support": 95,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 95
+      },
+      "verdict": "confirmed"
+    },
+    "לבן": {
+      "mapped_to": "white",
+      "script": "Hebrew",
+      "support": 144,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 144
+      },
+      "verdict": "confirmed"
+    },
+    "סגול": {
+      "mapped_to": "purple",
+      "script": "Hebrew",
+      "support": 20,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 20
+      },
+      "verdict": "confirmed"
+    },
+    "צהוב": {
+      "mapped_to": "yellow",
+      "script": "Hebrew",
+      "support": 38,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 38
+      },
+      "verdict": "confirmed"
+    },
+    "שחור": {
+      "mapped_to": "black",
+      "script": "Hebrew",
+      "support": 576,
+      "contradiction": 1,
+      "ratio": 0.998,
+      "top_cooccurring": {
+        "black": 576,
+        "brown": 1
+      },
+      "verdict": "confirmed"
+    },
+    "שנהב": {
+      "mapped_to": "ivory",
+      "script": "Hebrew",
+      "support": 175,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "ivory": 175
+      },
+      "verdict": "confirmed"
+    },
+    "أبيض": {
+      "mapped_to": "white",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "أحمر": {
+      "mapped_to": "red",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "أخضر": {
+      "mapped_to": "green",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "أزرق": {
+      "mapped_to": "blue",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "أسود": {
+      "mapped_to": "black",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ابيض": {
+      "mapped_to": "white",
+      "script": "Arabic",
+      "support": 118,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 118
+      },
+      "verdict": "confirmed"
+    },
+    "احمر": {
+      "mapped_to": "red",
+      "script": "Arabic",
+      "support": 62,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "red": 62
+      },
+      "verdict": "confirmed"
+    },
+    "اخضر": {
+      "mapped_to": "green",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ازرق": {
+      "mapped_to": "blue",
+      "script": "Arabic",
+      "support": 337,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 337
+      },
+      "verdict": "confirmed"
+    },
+    "اسود": {
+      "mapped_to": "black",
+      "script": "Arabic",
+      "support": 461,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 461
+      },
+      "verdict": "confirmed"
+    },
+    "بلو ازور": {
+      "mapped_to": "blue",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 277,
+      "ratio": 0.0,
+      "top_cooccurring": {
+        "beige": 277
+      },
+      "verdict": "CONTRADICTED"
+    },
+    "بنفسجي": {
+      "mapped_to": "purple",
+      "script": "Arabic",
+      "support": 13,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 13
+      },
+      "verdict": "confirmed"
+    },
+    "بني": {
+      "mapped_to": "brown",
+      "script": "Arabic",
+      "support": 253,
+      "contradiction": 5,
+      "ratio": 0.981,
+      "top_cooccurring": {
+        "brown": 253,
+        "beige": 5
+      },
+      "verdict": "confirmed"
+    },
+    "بيج": {
+      "mapped_to": "beige",
+      "script": "Arabic",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ذهبي": {
+      "mapped_to": "gold",
+      "script": "Arabic",
+      "support": 51,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gold": 51
+      },
+      "verdict": "confirmed"
+    },
+    "رمادي": {
+      "mapped_to": "gray",
+      "script": "Arabic",
+      "support": 192,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gray": 192
+      },
+      "verdict": "confirmed"
+    },
+    "عاجي": {
+      "mapped_to": "ivory",
+      "script": "Arabic",
+      "support": 129,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "ivory": 129
+      },
+      "verdict": "confirmed"
+    },
+    "فضي": {
+      "mapped_to": "silver",
+      "script": "Arabic",
+      "support": 73,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 73
+      },
+      "verdict": "confirmed"
+    },
+    "アイボリー": {
+      "mapped_to": "ivory",
+      "script": "Japanese",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "グリーン": {
+      "mapped_to": "green",
+      "script": "Japanese",
+      "support": 2,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 2
+      },
+      "verdict": "confirmed"
+    },
+    "グレー": {
+      "mapped_to": "gray",
+      "script": "Japanese",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ブラウン": {
+      "mapped_to": "brown",
+      "script": "Japanese",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ブラック": {
+      "mapped_to": "black",
+      "script": "Japanese",
+      "support": 7,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 7
+      },
+      "verdict": "confirmed"
+    },
+    "ブルー": {
+      "mapped_to": "blue",
+      "script": "Japanese",
+      "support": 4,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 4
+      },
+      "verdict": "confirmed"
+    },
+    "ベージュ": {
+      "mapped_to": "beige",
+      "script": "Japanese",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "ホワイト": {
+      "mapped_to": "white",
+      "script": "Japanese",
+      "support": 9,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 9
+      },
+      "verdict": "confirmed"
+    },
+    "レッド": {
+      "mapped_to": "red",
+      "script": "Japanese",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "咖啡色": {
+      "mapped_to": "brown",
+      "script": "Chinese",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    },
+    "棕色": {
+      "mapped_to": "brown",
+      "script": "Chinese",
+      "support": 332,
+      "contradiction": 9,
+      "ratio": 0.974,
+      "top_cooccurring": {
+        "brown": 332,
+        "beige": 8,
+        "red": 1
+      },
+      "verdict": "confirmed"
+    },
+    "橙色": {
+      "mapped_to": "orange",
+      "script": "Chinese",
+      "support": 16,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "orange": 16
+      },
+      "verdict": "confirmed"
+    },
+    "灰色": {
+      "mapped_to": "gray",
+      "script": "Chinese",
+      "support": 246,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gray": 246
+      },
+      "verdict": "confirmed"
+    },
+    "白色": {
+      "mapped_to": "white",
+      "script": "Chinese",
+      "support": 156,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 156
+      },
+      "verdict": "confirmed"
+    },
+    "米色": {
+      "mapped_to": "beige",
+      "script": "Chinese",
+      "support": 343,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "beige": 343
+      },
+      "verdict": "confirmed"
+    },
+    "粉色": {
+      "mapped_to": "pink",
+      "script": "Chinese",
+      "support": 1,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "pink": 1
+      },
+      "verdict": "confirmed"
+    },
+    "紅色": {
+      "mapped_to": "red",
+      "script": "Chinese",
+      "support": 71,
+      "contradiction": 1,
+      "ratio": 0.986,
+      "top_cooccurring": {
+        "red": 71,
+        "pink": 1
+      },
+      "verdict": "confirmed"
+    },
+    "紫色": {
+      "mapped_to": "purple",
+      "script": "Chinese",
+      "support": 18,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 18
+      },
+      "verdict": "confirmed"
+    },
+    "綠色": {
+      "mapped_to": "green",
+      "script": "Chinese",
+      "support": 95,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 95
+      },
+      "verdict": "confirmed"
+    },
+    "红色": {
+      "mapped_to": "red",
+      "script": "Chinese",
+      "support": 80,
+      "contradiction": 1,
+      "ratio": 0.988,
+      "top_cooccurring": {
+        "red": 80,
+        "pink": 1
+      },
+      "verdict": "confirmed"
+    },
+    "绿色": {
+      "mapped_to": "green",
+      "script": "Chinese",
+      "support": 106,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 106
+      },
+      "verdict": "confirmed"
+    },
+    "蓝色": {
+      "mapped_to": "blue",
+      "script": "Chinese",
+      "support": 424,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 424
+      },
+      "verdict": "confirmed"
+    },
+    "藍色": {
+      "mapped_to": "blue",
+      "script": "Chinese",
+      "support": 391,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 391
+      },
+      "verdict": "confirmed"
+    },
+    "象牙色": {
+      "mapped_to": "ivory",
+      "script": "Chinese",
+      "support": 165,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "ivory": 165
+      },
+      "verdict": "confirmed"
+    },
+    "金色": {
+      "mapped_to": "gold",
+      "script": "Chinese",
+      "support": 64,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gold": 64
+      },
+      "verdict": "confirmed"
+    },
+    "銀色": {
+      "mapped_to": "silver",
+      "script": "Chinese",
+      "support": 90,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 90
+      },
+      "verdict": "confirmed"
+    },
+    "银色": {
+      "mapped_to": "silver",
+      "script": "Chinese",
+      "support": 92,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 92
+      },
+      "verdict": "confirmed"
+    },
+    "黃色": {
+      "mapped_to": "yellow",
+      "script": "Chinese",
+      "support": 38,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 38
+      },
+      "verdict": "confirmed"
+    },
+    "黄色": {
+      "mapped_to": "yellow",
+      "script": "Chinese",
+      "support": 38,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "yellow": 38
+      },
+      "verdict": "confirmed"
+    },
+    "黑色": {
+      "mapped_to": "black",
+      "script": "Chinese",
+      "support": 539,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 539
+      },
+      "verdict": "confirmed"
+    },
+    "골드": {
+      "mapped_to": "gold",
+      "script": "Korean",
+      "support": 56,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gold": 56
+      },
+      "verdict": "confirmed"
+    },
+    "그레이": {
+      "mapped_to": "gray",
+      "script": "Korean",
+      "support": 234,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "gray": 234
+      },
+      "verdict": "confirmed"
+    },
+    "그린": {
+      "mapped_to": "green",
+      "script": "Korean",
+      "support": 88,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "green": 88
+      },
+      "verdict": "confirmed"
+    },
+    "레드": {
+      "mapped_to": "red",
+      "script": "Korean",
+      "support": 74,
+      "contradiction": 1,
+      "ratio": 0.987,
+      "top_cooccurring": {
+        "red": 74,
+        "pink": 1
+      },
+      "verdict": "confirmed"
+    },
+    "베이지": {
+      "mapped_to": "beige",
+      "script": "Korean",
+      "support": 330,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "beige": 330
+      },
+      "verdict": "confirmed"
+    },
+    "브라운": {
+      "mapped_to": "brown",
+      "script": "Korean",
+      "support": 315,
+      "contradiction": 9,
+      "ratio": 0.972,
+      "top_cooccurring": {
+        "brown": 315,
+        "beige": 7,
+        "red": 1,
+        "bronze": 1
+      },
+      "verdict": "confirmed"
+    },
+    "블랙": {
+      "mapped_to": "black",
+      "script": "Korean",
+      "support": 467,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "black": 467
+      },
+      "verdict": "confirmed"
+    },
+    "블루": {
+      "mapped_to": "blue",
+      "script": "Korean",
+      "support": 391,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "blue": 391
+      },
+      "verdict": "confirmed"
+    },
+    "실버": {
+      "mapped_to": "silver",
+      "script": "Korean",
+      "support": 85,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "silver": 85
+      },
+      "verdict": "confirmed"
+    },
+    "아이보리": {
+      "mapped_to": "ivory",
+      "script": "Korean",
+      "support": 147,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "ivory": 147
+      },
+      "verdict": "confirmed"
+    },
+    "퍼플": {
+      "mapped_to": "purple",
+      "script": "Korean",
+      "support": 17,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "purple": 17
+      },
+      "verdict": "confirmed"
+    },
+    "핑크": {
+      "mapped_to": "pink",
+      "script": "Korean",
+      "support": 24,
+      "contradiction": 2,
+      "ratio": 0.923,
+      "top_cooccurring": {
+        "pink": 24,
+        "orange": 2
+      },
+      "verdict": "confirmed"
+    },
+    "하얀색": {
+      "mapped_to": "white",
+      "script": "Korean",
+      "support": 139,
+      "contradiction": 0,
+      "ratio": 1.0,
+      "top_cooccurring": {
+        "white": 139
+      },
+      "verdict": "confirmed"
+    },
+    "화이트": {
+      "mapped_to": "white",
+      "script": "Korean",
+      "support": 0,
+      "contradiction": 0,
+      "ratio": null,
+      "top_cooccurring": {},
+      "verdict": "no evidence"
+    }
+  },
+  "proposed_additions": {
+    "भूरा": {
+      "suggested": "brown",
+      "support": 625,
+      "total": 627,
+      "ratio": 0.997,
+      "script": "Other"
+    },
+    "ബഹുവർണ്ണം": {
+      "suggested": "black",
+      "support": 310,
+      "total": 352,
+      "ratio": 0.881,
+      "script": "Other"
+    },
+    "काला": {
+      "suggested": "black",
+      "support": 871,
+      "total": 879,
+      "ratio": 0.991,
+      "script": "Other"
+    },
+    "వెండి": {
+      "suggested": "silver",
+      "support": 40,
+      "total": 40,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "சில்வர்": {
+      "suggested": "silver",
+      "support": 45,
+      "total": 45,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "रुपहला": {
+      "suggested": "silver",
+      "support": 121,
+      "total": 121,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ಬೆಳ್ಳಿ": {
+      "suggested": "silver",
+      "support": 31,
+      "total": 31,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "വെള്ളി": {
+      "suggested": "silver",
+      "support": 69,
+      "total": 69,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "नीला": {
+      "suggested": "blue",
+      "support": 572,
+      "total": 573,
+      "ratio": 0.998,
+      "script": "Other"
+    },
+    "പിങ്ക്": {
+      "suggested": "pink",
+      "support": 92,
+      "total": 92,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ग्रे(स्लेटी)": {
+      "suggested": "gray",
+      "support": 22,
+      "total": 23,
+      "ratio": 0.957,
+      "script": "Other"
+    },
+    "옐로우": {
+      "suggested": "yellow",
+      "support": 37,
+      "total": 37,
+      "ratio": 1.0,
+      "script": "Korean"
+    },
+    "אדום (red)": {
+      "suggested": "red",
+      "support": 89,
+      "total": 89,
+      "ratio": 1.0,
+      "script": "Hebrew"
+    },
+    "തവിട്ട്": {
+      "suggested": "brown",
+      "support": 211,
+      "total": 211,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "നീല": {
+      "suggested": "blue",
+      "support": 266,
+      "total": 266,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "నీలం": {
+      "suggested": "blue",
+      "support": 135,
+      "total": 135,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "నలుపు": {
+      "suggested": "black",
+      "support": 152,
+      "total": 152,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "க்ரீன்": {
+      "suggested": "green",
+      "support": 6,
+      "total": 6,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "പച്ച": {
+      "suggested": "green",
+      "support": 99,
+      "total": 99,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "हरा": {
+      "suggested": "green",
+      "support": 157,
+      "total": 157,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ಕಪ್ಪು": {
+      "suggested": "black",
+      "support": 39,
+      "total": 39,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ఆకుపచ్చ": {
+      "suggested": "green",
+      "support": 45,
+      "total": 45,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "beżowy": {
+      "suggested": "beige",
+      "support": 34,
+      "total": 36,
+      "ratio": 0.944,
+      "script": "Latin"
+    },
+    "béžová": {
+      "suggested": "beige",
+      "support": 36,
+      "total": 36,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "बहु(मल्टी)": {
+      "suggested": "multi",
+      "support": 125,
+      "total": 125,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "सफ़ेद": {
+      "suggested": "white",
+      "support": 246,
+      "total": 246,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "plateado": {
+      "suggested": "silver",
+      "support": 100,
+      "total": 100,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "różowy": {
+      "suggested": "pink",
+      "support": 8,
+      "total": 8,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "tmavorůžová": {
+      "suggested": "pink",
+      "support": 7,
+      "total": 7,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "బ్రౌన్": {
+      "suggested": "brown",
+      "support": 87,
+      "total": 87,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "متعدد": {
+      "suggested": "multi",
+      "support": 230,
+      "total": 230,
+      "ratio": 1.0,
+      "script": "Arabic"
+    },
+    "mehrfarbig": {
+      "suggested": "multi",
+      "support": 262,
+      "total": 263,
+      "ratio": 0.996,
+      "script": "Latin"
+    },
+    "“multi”": {
+      "suggested": "multi",
+      "support": 280,
+      "total": 280,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "ಕಿತ್ತಳೆ": {
+      "suggested": "orange",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ഓറഞ്ച്": {
+      "suggested": "orange",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "नारंगी": {
+      "suggested": "orange",
+      "support": 29,
+      "total": 29,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "నారింజ": {
+      "suggested": "orange",
+      "support": 11,
+      "total": 11,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ஆரஞ்ச்": {
+      "suggested": "orange",
+      "support": 5,
+      "total": 5,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "വെള്ള": {
+      "suggested": "white",
+      "support": 121,
+      "total": 121,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "लाल": {
+      "suggested": "red",
+      "support": 239,
+      "total": 239,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ചുവപ്പ്": {
+      "suggested": "red",
+      "support": 111,
+      "total": 111,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "جريه مارل": {
+      "suggested": "green",
+      "support": 93,
+      "total": 93,
+      "ratio": 1.0,
+      "script": "Arabic"
+    },
+    "اصفر": {
+      "suggested": "yellow",
+      "support": 30,
+      "total": 30,
+      "ratio": 1.0,
+      "script": "Arabic"
+    },
+    "बेज (हल्का बादामी)": {
+      "suggested": "beige",
+      "support": 93,
+      "total": 93,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "മൾട്ടി (ബഹു)": {
+      "suggested": "multi",
+      "support": 116,
+      "total": 116,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "പർപ്പിൾ": {
+      "suggested": "purple",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ఊదా": {
+      "suggested": "purple",
+      "support": 12,
+      "total": 12,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "बैंगनी": {
+      "suggested": "purple",
+      "support": 22,
+      "total": 22,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "गुलाबी": {
+      "suggested": "pink",
+      "support": 152,
+      "total": 152,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ബഹു വർണം": {
+      "suggested": "white",
+      "support": 24,
+      "total": 34,
+      "ratio": 0.706,
+      "script": "Other"
+    },
+    "पीला": {
+      "suggested": "yellow",
+      "support": 36,
+      "total": 36,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "വ്യക്തമായ": {
+      "suggested": "clear",
+      "support": 8,
+      "total": 8,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "క్లియర్(clear)": {
+      "suggested": "clear",
+      "support": 5,
+      "total": 5,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "क्लियर": {
+      "suggested": "clear",
+      "support": 19,
+      "total": 19,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ಕಂದು": {
+      "suggested": "brown",
+      "support": 31,
+      "total": 31,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "பிரவுன்": {
+      "suggested": "brown",
+      "support": 39,
+      "total": 39,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "మల్టీ": {
+      "suggested": "multi",
+      "support": 66,
+      "total": 66,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "சிகப்பு": {
+      "suggested": "red",
+      "support": 12,
+      "total": 12,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "లేత గోధుమ": {
+      "suggested": "beige",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "modrá": {
+      "suggested": "blue",
+      "support": 21,
+      "total": 21,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "सुनहरा": {
+      "suggested": "gold",
+      "support": 28,
+      "total": 28,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "motivation 114": {
+      "suggested": "multi",
+      "support": 17,
+      "total": 17,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "மல்டி": {
+      "suggested": "multi",
+      "support": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "粉紅色": {
+      "suggested": "pink",
+      "support": 27,
+      "total": 29,
+      "ratio": 0.931,
+      "script": "Chinese"
+    },
+    "粉红色": {
+      "suggested": "pink",
+      "support": 27,
+      "total": 29,
+      "ratio": 0.931,
+      "script": "Chinese"
+    },
+    "زهري": {
+      "suggested": "pink",
+      "support": 21,
+      "total": 23,
+      "ratio": 0.913,
+      "script": "Arabic"
+    },
+    "நீலம்": {
+      "suggested": "blue",
+      "support": 35,
+      "total": 35,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ನೀಲಿ": {
+      "suggested": "blue",
+      "support": 21,
+      "total": 21,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "கருப்பு": {
+      "suggested": "black",
+      "support": 23,
+      "total": 23,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "കറുപ്പ്": {
+      "suggested": "black",
+      "support": 23,
+      "total": 23,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "గులాబి": {
+      "suggested": "pink",
+      "support": 32,
+      "total": 32,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ಹಸಿರು": {
+      "suggested": "green",
+      "support": 11,
+      "total": 11,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "பச்சை": {
+      "suggested": "green",
+      "support": 11,
+      "total": 11,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "transparent": {
+      "suggested": "black",
+      "support": 10,
+      "total": 12,
+      "ratio": 0.833,
+      "script": "Latin"
+    },
+    "červená": {
+      "suggested": "red",
+      "support": 7,
+      "total": 7,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "bílá": {
+      "suggested": "white",
+      "support": 10,
+      "total": 10,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "透明": {
+      "suggested": "clear",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Chinese"
+    },
+    "transparente": {
+      "suggested": "clear",
+      "support": 5,
+      "total": 5,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "오렌지": {
+      "suggested": "orange",
+      "support": 14,
+      "total": 14,
+      "ratio": 1.0,
+      "script": "Korean"
+    },
+    "כתום": {
+      "suggested": "orange",
+      "support": 15,
+      "total": 15,
+      "ratio": 1.0,
+      "script": "Hebrew"
+    },
+    "برتقالي": {
+      "suggested": "orange",
+      "support": 13,
+      "total": 13,
+      "ratio": 1.0,
+      "script": "Arabic"
+    },
+    "橘色": {
+      "suggested": "orange",
+      "support": 15,
+      "total": 15,
+      "ratio": 1.0,
+      "script": "Chinese"
+    },
+    "മഞ്ഞ": {
+      "suggested": "yellow",
+      "support": 28,
+      "total": 28,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "സ്വർണ്ണ": {
+      "suggested": "gold",
+      "support": 7,
+      "total": 7,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ಕ್ಲಿಯರ್ (clear)": {
+      "suggested": "clear",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "கிளியர்": {
+      "suggested": "clear",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "బంగారం": {
+      "suggested": "gold",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ಗುಲಾಬಿ": {
+      "suggested": "pink",
+      "support": 5,
+      "total": 5,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "பிங்க்": {
+      "suggested": "pink",
+      "support": 9,
+      "total": 9,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "zlatá": {
+      "suggested": "gold",
+      "support": 8,
+      "total": 8,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "goud": {
+      "suggested": "gold",
+      "support": 9,
+      "total": 9,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "złoto": {
+      "suggested": "gold",
+      "support": 8,
+      "total": 8,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "fialová": {
+      "suggested": "purple",
+      "support": 5,
+      "total": 5,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "purpurowy": {
+      "suggested": "purple",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "oranžová": {
+      "suggested": "orange",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "வெள்ளை": {
+      "suggested": "white",
+      "support": 10,
+      "total": 10,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "hnědá": {
+      "suggested": "brown",
+      "support": 19,
+      "total": 19,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "ಬೀಜ್": {
+      "suggested": "beige",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "आइवरी (हाथीदांत का रंग)": {
+      "suggested": "ivory",
+      "support": 8,
+      "total": 9,
+      "ratio": 0.889,
+      "script": "Other"
+    },
+    "പലതരം": {
+      "suggested": "multi",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "투명": {
+      "suggested": "clear",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Korean"
+    },
+    "كولومبيا بلو": {
+      "suggested": "clear",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Arabic"
+    },
+    "שקוף": {
+      "suggested": "clear",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Hebrew"
+    },
+    "白": {
+      "suggested": "white",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Chinese"
+    },
+    "పసుపురంగు": {
+      "suggested": "yellow",
+      "support": 13,
+      "total": 13,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "பர்பல்": {
+      "suggested": "purple",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "zelená": {
+      "suggested": "green",
+      "support": 6,
+      "total": 6,
+      "ratio": 1.0,
+      "script": "Latin"
+    },
+    "ചാരനിറം": {
+      "suggested": "gray",
+      "support": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "ನೇರಳೆ": {
+      "suggested": "purple",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Other"
+    },
+    "బూడిద రంగు": {
+      "suggested": "gray",
+      "support": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "script": "Other"
+    }
+  }
+}

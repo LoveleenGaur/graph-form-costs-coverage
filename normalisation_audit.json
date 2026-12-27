@@ -1,0 +1,118 @@
+{
+  "generated_utc": "2026-08-31T05:53:31.058313+00:00",
+  "colour": {
+    "concepts": 18,
+    "distinct_surface_strings": 97,
+    "products_with_normalised_colour": 91,
+    "mean_surfaces_per_concept": 4.611,
+    "concepts_with_multiple_surfaces": 13,
+    "non_english_concept_labels": [],
+    "n_non_english": 0,
+    "examples": {
+      "brown": [
+        "brown",
+        "cognac suede",
+        "glass",
+        "khaki/brown",
+        "light wood",
+        "natural"
+      ],
+      "gray": [
+        "gray",
+        "grey",
+        "grey storm",
+        "grey tweed",
+        "mushroom",
+        "stone grey"
+      ],
+      "blue": [
+        "blue",
+        "denim",
+        "lagoon",
+        "navy",
+        "ocean blue"
+      ],
+      "black": [
+        "black",
+        "black (black black)",
+        "black and white",
+        "black/brown",
+        "charcoal",
+        "glass"
+      ],
+      "하얀색": [
+        "amber",
+        "beige",
+        "black",
+        "black and white",
+        "blue",
+        "brass"
+      ],
+      "yellow": [
+        "amber",
+        "yellow"
+      ],
+      "white": [
+        "cloud dancer ivory",
+        "dove",
+        "white",
+        "white (off white off white)",
+        "white/brown"
+      ],
+      "silver": [
+        "silver"
+      ],
+      "pink": [
+        "blush champagne satin",
+        "petal blush"
+      ],
+      "beige": [
+        "beige",
+        "caribean sand beige",
+        "natural",
+        "natural+black iron",
+        "sand",
+        "twine"
+      ]
+    }
+  },
+  "material": {
+    "concepts": 39,
+    "mean_surfaces_per_concept": 1.788,
+    "composite_labels": 0,
+    "atomic_labels": 39,
+    "composite_rate": 0.0,
+    "composite_examples": [],
+    "atomic_examples": [
+      "acrylic",
+      "alloy steel",
+      "aluminum",
+      "brass",
+      "canvas",
+      "cast iron",
+      "ceramic",
+      "clay",
+      "cotton",
+      "engineered wood",
+      "fabric",
+      "faux leather",
+      "feathers",
+      "foam",
+      "glass",
+      "hardwood",
+      "iron",
+      "laminate",
+      "leather",
+      "linen"
+    ]
+  },
+  "verdict": {
+    "colour_normalisation_effective": true,
+    "material_normalisation_effective": true,
+    "criteria": {
+      "mean_surfaces_per_concept": ">= 1.3",
+      "colour_non_english_labels": "0",
+      "material_composite_label_rate": "< 0.10"
+    }
+  }
+}

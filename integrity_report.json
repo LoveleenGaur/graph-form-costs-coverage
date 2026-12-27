@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2026-08-30T22:27:25.050386+00:00",
+  "ontology_triples": 120,
+  "bundle_triples": 3353,
+  "ground_triples_checked": 109,
+  "ground_triples_missing": 0,
+  "missing_ground_examples": [],
+  "bnode_structures_in_ontology": 2,
+  "bnode_structures_missing": 0,
+  "naive_check_false_positives_against_self": 8,
+  "verdict": "INTACT"
+}

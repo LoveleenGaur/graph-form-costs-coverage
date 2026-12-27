@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-08-31T11:05:30.456274+00:00",
+  "products": 400,
+  "images_needed": 398,
+  "products_without_image_id": [],
+  "verified_ok": 400,
+  "failed": [],
+  "n_failed": 0,
+  "dimensions": {
+    "width_min": 58,
+    "width_median": 256,
+    "width_max": 256,
+    "height_min": 67,
+    "height_median": 256,
+    "height_max": 256
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "generated_utc": "2026-08-31T06:08:24.153065+00:00",
+  "scope": "translations merged; shades not merged",
+  "fixes": [
+    "unicode-safe concept IRIs; the previous run collapsed all non-Latin colour terms into one concept with an empty slug",
+    "translation table extended to CJK, Korean, Arabic and Hebrew",
+    "material vocabulary extended with teak, rattan, wicker, pine, sisal, nitrile, pla, plush, synthetic, gold"
+  ],
+  "colour": {
+    "before": {
+      "concepts": 88,
+      "true_mean_surfaces_per_concept": 1.875
+    },
+    "after": {
+      "concepts": 17,
+      "mean_surfaces_per_concept": 9.235,
+      "status_counts": {
+        "already_canonical": 96,
+        "translated": 263,
+        "unmapped": 2
+      },
+      "unmapped_rate": 0.0055,
+      "unmapped_terms": {
+        "جريه مارل": 1,
+        "옐로우": 1
+      },
+      "n_unmapped_distinct": 2,
+      "products_with_colour": 91
+    },
+    "iri_collisions": 0
+  },
+  "material": {
+    "source_strings": 115,
+    "products_with_material": 115,
+    "canonical_concepts_used": 40,
+    "strings_split_into_multiple": 7,
+    "n_unmatched_distinct": 1,
+    "unmatched_tokens": {
+      "fresh weave dune": 1
+    }
+  },
+  "graph": {
+    "triples_before": 56451,
+    "triples_after": 56451,
+    "fabric_products": 31,
+    "material_links_added_by_entailment": 39,
+    "h4_recovery_population": 15
+  }
+}

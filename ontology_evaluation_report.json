@@ -1,0 +1,57 @@
+{
+  "generated_utc": "2026-08-30T22:23:59.526958+00:00",
+  "import_resolution": {
+    "http://purl.org/goodrelations/v1": {
+      "canonical_iri": "http://purl.org/goodrelations/v1",
+      "merged": true,
+      "fetched_from": "http://purl.org/goodrelations/v1",
+      "n_triples": 1834,
+      "n_owl_Class": 98,
+      "n_owl_ObjectProperty": 53,
+      "n_owl_DatatypeProperty": 49,
+      "n_rdf_Property": 0,
+      "decision": "merged: carries OWL declarations"
+    },
+    "http://www.w3.org/2004/02/skos/core#": {
+      "canonical_iri": "http://www.w3.org/2004/02/skos/core#",
+      "merged": true,
+      "fetched_from": "http://www.w3.org/2004/02/skos/core#",
+      "n_triples": 252,
+      "n_owl_Class": 5,
+      "n_owl_ObjectProperty": 17,
+      "n_owl_DatatypeProperty": 1,
+      "n_rdf_Property": 28,
+      "decision": "merged: carries OWL declarations"
+    },
+    "http://www.w3.org/ns/prov#": {
+      "canonical_iri": "http://www.w3.org/ns/prov#",
+      "merged": true,
+      "fetched_from": "http://www.w3.org/ns/prov-o#",
+      "n_triples": 1146,
+      "n_owl_Class": 39,
+      "n_owl_ObjectProperty": 44,
+      "n_owl_DatatypeProperty": 6,
+      "n_rdf_Property": 0,
+      "decision": "merged: carries OWL declarations"
+    }
+  },
+  "declarations_emitted": {
+    "https://schema.org/ImageObject": "class",
+    "https://schema.org/brand": "property_unknown",
+    "https://schema.org/image": "object_property",
+    "https://schema.org/Product": "class",
+    "https://schema.org/PropertyValue": "class",
+    "https://schema.org/Offer": "class"
+  },
+  "reasoner": {
+    "engine": "HermiT",
+    "consistent": false,
+    "error": "OwlReadyJavaError: Java error message is:\n[0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate\n[0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate\nException in thread \"main\" org.semanticweb.HermiT.datatypes.UnsupportedDatatypeException: HermiT supports all and only the datatypes of the OWL 2 datatype map, see \nhttp://www.w3.org/TR/owl2-syntax/#Datatype_Maps. \nThe datatype 'http://www.w3.org/2001/XMLSchema#time' is not part of the OWL 2 datatype map and \nno custom datatype definition is given; \ntherefore, HermiT cannot handle this datatype.\n\tat org.semanticweb.HermiT.datatypes.DatatypeRegistry.getDatatypeHandlerFor(Unknown Source)\n\tat org.semanticweb.HermiT.datatypes.DatatypeRegistry.getDatatypeHandlerFor(Unknown Source)\n\tat org.semanticweb.HermiT.datatypes.DatatypeRegistry.validateDatatypeRestriction(Unknown Source)\n\tat org.semanticweb.HermiT.structural.OWLClausification$DataRangeConverter.visit(Unknown Source)\n\tat uk.ac.manchester.cs.owl.owlapi.OWLDatatypeImpl.accept(OWLDatatypeImpl.java:343)\n\tat org.semanticweb.HermiT.structural.OWLClausification$DataRangeConverter.convertDataRange(Unknown Source)\n\tat org.semanticweb.HermiT.structural.OWLClausification$NormalizedAxiomClausifier.visit(Unknown Source)\n\tat uk.ac.manchester.cs.owl.owlapi.OWLDataAllValuesFromImpl.accept(OWLDataAllValuesFromImpl.java:99)\n\tat org.semanticweb.HermiT.structural.OWLClausification.clausify(Unknown Source)\n\tat org.semanticweb.HermiT.structural.OWLClausification.preprocessAndClausify(Unknown Source)\n\tat org.semanticweb.HermiT.Reasoner.loadOntology(Reasoner.java:117)\n\tat org.semanticweb.HermiT.Reasoner.<init>(Reasoner.java:108)\n\tat org.semanticweb.HermiT.Reasoner.<init>(Reasoner.java:86)\n\tat org.semanticweb.HermiT.cli.CommandLine.main(CommandLine.java:830)\n"
+  },
+  "oops": {
+    "http_status": 200,
+    "response_chars": 526,
+    "saved_to": "oops_response.rdf",
+    "mentions_pitfall": 0
+  }
+}
